@@ -840,6 +840,13 @@ FILMS = {
     "portugal": ("VHPKV-lRcyM", "When van life builds a community", "20:07"),
 }
 
+FILM_HOOKS = {
+    "spain": "Blisters, sunrises and a hundred stories along the way. Press play and walk the Camino with us.",
+    "netherlands": "Headwinds, canals and conversations at every stop. Press play and ride across Friesland with us.",
+    "greece": "Ferries, island squares and stories that cross borders. Press play and hop the Cyclades with us.",
+    "portugal": "Vans, dusty roads and a community built mile after mile. Press play and join the road trip.",
+}
+
 PLAY_SVG = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>'
 
 
@@ -853,7 +860,7 @@ def film_section(k):
     <div class="wrap">
       <div class="section-head" style="margin-bottom:32px">
         <h2 class="display h2">Watch the film</h2>
-        <p class="lead muted">The whole chapter, filmed and edited by the AltVenturers team on the road.</p>
+        <p class="lead muted">{e(FILM_HOOKS[k])}</p>
       </div>
       <figure class="film">
         <div class="film-screen" data-film="{vid}">
