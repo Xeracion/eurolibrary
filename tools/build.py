@@ -853,7 +853,7 @@ def film_section(k):
     <div class="wrap">
       <div class="section-head" style="margin-bottom:32px">
         <h2 class="display h2">Watch the film</h2>
-        <p class="lead muted">The whole chapter in {dur.split(':')[0]} minutes, filmed and edited by the AltVenturers team on the road.</p>
+        <p class="lead muted">The whole chapter, filmed and edited by the AltVenturers team on the road.</p>
       </div>
       <figure class="film">
         <div class="film-screen" data-film="{vid}">
@@ -861,7 +861,7 @@ def film_section(k):
           <a class="film-play" href="{yt}" target="_blank" rel="noopener" aria-label="Play the film {e(title)}">{PLAY_SVG}</a>
         </div>
         <figcaption>
-          <span class="film-meta"><strong>{e(title)}</strong><small>{dur} · AltVenturers on YouTube</small></span>
+          <span class="film-meta"><strong>{e(title)}</strong></span>
           <a class="film-yt" href="{yt}" target="_blank" rel="noopener">Watch on YouTube<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
         </figcaption>
       </figure>
