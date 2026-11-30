@@ -832,6 +832,60 @@ def _snippet(c):
             f"Chapter {c['no']} of the Eurolibrary Erasmus+ project.")
 
 
+# Películas de cada capítulo en el canal de AltVenturers (youtube.com/@AltVenturers2023)
+FILMS = {
+    "spain": ("mP5j6yOUZos", "Camino de Santiago: discovering our limits", "14:22"),
+    "netherlands": ("ouKNXBqEmc8", "Biking 250 km to find an answer", "21:42"),
+    "greece": ("GI1Jg1oFhfE", "Island hopping to cross borders", "19:00"),
+    "portugal": ("VHPKV-lRcyM", "When van life builds a community", "20:07"),
+}
+
+PLAY_SVG = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>'
+
+
+def film_section(k):
+    if k not in FILMS:
+        return ""
+    vid, title, dur = FILMS[k]
+    c = CH[k]
+    yt = f"https://www.youtube.com/watch?v={vid}"
+    return f"""  <section class="film-sec" id="film">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:32px">
+        <h2 class="display h2">Watch the film</h2>
+        <p class="lead muted">The whole chapter in {dur.split(':')[0]} minutes, filmed and edited by the AltVenturers team on the road.</p>
+      </div>
+      <figure class="film">
+        <div class="film-screen" data-film="{vid}">
+          <img src="assets/video/{k}.jpg" alt="{e(title)}: cover of the film about {e(c['name'])}" loading="lazy" width="1280" height="720">
+          <a class="film-play" href="{yt}" target="_blank" rel="noopener" aria-label="Play the film {e(title)}">{PLAY_SVG}</a>
+        </div>
+        <figcaption>
+          <span class="film-meta"><strong>{e(title)}</strong><small>{dur} · AltVenturers on YouTube</small></span>
+          <a class="film-yt" href="{yt}" target="_blank" rel="noopener">Watch on YouTube<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+<script>
+document.querySelectorAll('[data-film]').forEach(function(box){{
+  var a=box.querySelector('.film-play');
+  a.addEventListener('click',function(ev){{
+    ev.preventDefault();
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+box.dataset.film+'?autoplay=1&rel=0&modestbranding=1';
+    f.title=a.getAttribute('aria-label').replace('Play the film ','');
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen=true;
+    box.classList.add('playing');
+    box.appendChild(f);
+    f.focus();
+  }});
+}});
+</script>
+"""
+
+
 def chapter(k):
     c = CH[k]
     order = CHAPTERS
@@ -956,6 +1010,7 @@ def chapter(k):
     </div>
   </section>
 
+{film_section(k)}
 {gallery_section}
 {results_section}
   <section style="padding-top:0">

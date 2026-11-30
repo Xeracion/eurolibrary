@@ -817,3 +817,22 @@ html{scroll-behavior:smooth}
 .ap-s{font:600 13px var(--font-body);border:1px solid var(--lavender);border-radius:999px;background:var(--white);padding:5px 10px;cursor:pointer;min-width:46px}
 .ap-e{grid-column:1/-1;font-size:13px;color:#b3261e}
 @media (max-width:560px){.ap{grid-template-columns:auto 1fr auto;padding:10px}.ap-t{grid-column:2/-1;grid-row:2;justify-self:start}.ap-s{grid-column:3;grid-row:1}}
+/* películas de cada capítulo */
+.film{margin:0;max-width:960px;margin-inline:auto}
+.film-screen{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:var(--ink);box-shadow:0 30px 60px -30px rgba(27,25,23,.45),0 0 0 1px rgba(27,25,23,.06)}
+.film-screen img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease,filter .6s ease}
+.film-screen::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,rgba(27,25,23,0) 30%,rgba(27,25,23,.35) 100%);pointer-events:none;transition:opacity .4s}
+.film-play{position:absolute;inset:0;display:grid;place-items:center;color:#fff;z-index:1}
+.film-play svg{box-sizing:content-box;padding:22px 20px 22px 24px;border-radius:50%;background:var(--orange);box-shadow:0 12px 30px -8px rgba(197,83,26,.6),0 0 0 10px rgba(255,255,255,.22);transition:transform .25s ease,box-shadow .25s ease}
+.film-screen:hover img{transform:scale(1.025)}
+.film-play:hover svg,.film-play:focus-visible svg{transform:scale(1.08);box-shadow:0 14px 34px -8px rgba(197,83,26,.7),0 0 0 14px rgba(255,255,255,.28)}
+.film-play:focus-visible{outline:none}
+.film-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.film-screen.playing img,.film-screen.playing .film-play,.film-screen.playing::after{opacity:0;pointer-events:none}
+.film figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px;flex-wrap:wrap}
+.film-meta{display:flex;flex-direction:column;gap:2px}
+.film-meta strong{font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;line-height:1.2}
+.film-meta small{color:var(--ash);font-size:14px}
+.film-yt{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.film-yt:hover{color:var(--orange)}
+@media (max-width:560px){.film-screen{border-radius:14px}.film-play svg{padding:16px 14px 16px 18px}.film-meta strong{font-size:19px}}

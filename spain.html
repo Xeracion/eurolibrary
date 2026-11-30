@@ -116,6 +116,41 @@
     </div>
   </section>
 
+  <section class="film-sec" id="film">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:32px">
+        <h2 class="display h2">Watch the film</h2>
+        <p class="lead muted">The whole chapter in 14 minutes, filmed and edited by the AltVenturers team on the road.</p>
+      </div>
+      <figure class="film">
+        <div class="film-screen" data-film="mP5j6yOUZos">
+          <img src="assets/video/spain.jpg" alt="Camino de Santiago: discovering our limits: cover of the film about Buen Camino" loading="lazy" width="1280" height="720">
+          <a class="film-play" href="https://www.youtube.com/watch?v=mP5j6yOUZos" target="_blank" rel="noopener" aria-label="Play the film Camino de Santiago: discovering our limits"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></a>
+        </div>
+        <figcaption>
+          <span class="film-meta"><strong>Camino de Santiago: discovering our limits</strong><small>14:22 · AltVenturers on YouTube</small></span>
+          <a class="film-yt" href="https://www.youtube.com/watch?v=mP5j6yOUZos" target="_blank" rel="noopener">Watch on YouTube<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+<script>
+document.querySelectorAll('[data-film]').forEach(function(box){
+  var a=box.querySelector('.film-play');
+  a.addEventListener('click',function(ev){
+    ev.preventDefault();
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+box.dataset.film+'?autoplay=1&rel=0&modestbranding=1';
+    f.title=a.getAttribute('aria-label').replace('Play the film ','');
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen=true;
+    box.classList.add('playing');
+    box.appendChild(f);
+    f.focus();
+  });
+});
+</script>
+
   <section id="photos" style="padding-top:0">
     <div class="wrap">
       <div class="section-head" style="margin-bottom:32px">

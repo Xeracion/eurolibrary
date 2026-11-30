@@ -350,3 +350,7 @@ Para comprobar el resultado hay que compartir la dirección de producción, no u
 
 * Se elimina de la portada el aviso "All five mobilities are completed and applications are closed..." y las cinco tarjetas de capítulo que había justo debajo. Los capítulos siguen accesibles desde el botón "Explore the five chapters" y desde el menú "Mobilities".
 * Diagnóstico de la vista previa sin imagen: al consultar `eurolibrary.eu` desde fuera, incluso presentándose como Facebook, X, WhatsApp o LinkedIn, Vercel responde con `429` y `x-vercel-mitigated: challenge`, es decir, el Firewall de Vercel muestra una pantalla de verificación en lugar de la página. Un rastreador de redes no puede superarla, así que no lee ni las etiquetas ni la imagen. No se arregla desde el código: hay que cambiar la protección en el panel de Vercel (Project, Firewall: desactivar Attack Challenge Mode y la Bot Protection, o añadir una regla que permita los agentes de usuario de los rastreadores sociales).
+
+## Ronda 27: películas de cada capítulo
+
+Sección "Watch the film" en Spain, Netherlands, Greece y Portugal, entre la idea del capítulo y la ruta. Vídeos del canal de AltVenturers (`FILMS` en `tools/build.py`). Portada local en `assets/video/`; el reproductor de YouTube (dominio youtube-nocookie) solo se carga al pulsar play, sin cookies antes del clic. Bulgaria no tiene película publicada todavía: cuando exista, añadir su id a `FILMS` y su portada a `assets/video/bulgaria.jpg`.
