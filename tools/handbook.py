@@ -334,7 +334,8 @@ def localise(html, lang, size=None):
     out = out.replace('<html lang="en">', f'<html lang="{lang}">', 1)
     # las traducciones ocupan más que el inglés: un punto menos de cuerpo para seguir en 50 páginas
     if size:
-        out = out.replace("</style>", f"body{{font-size:{size}pt}}</style>", 1)
+        size, lh = size if isinstance(size, tuple) else (size, 1.5)
+        out = out.replace("</style>", f"body{{font-size:{size}pt;line-height:{lh}}}</style>", 1)
     missing = {m for m in missing if not m.startswith("@@")}
     foot = tr.get(i18n.sid("The Human Library handbook"))
     if foot:
@@ -366,7 +367,7 @@ def make(lang):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     tmp_pdf = out + ".tmp"
     # las traducciones ocupan más que el inglés: se baja el cuerpo de letra hasta caber en 50 páginas
-    sizes = [None] if lang == "en" else [9.0, 8.8, 8.6, 8.4]
+    sizes = [None] if lang == "en" else [9.0, 8.8, 8.6, (8.6, 1.42), (8.4, 1.42), (8.2, 1.4)]
     for size in sizes:
         html, missing = localise(build({}), lang, size)
         render(html, tmp_pdf)
@@ -384,7 +385,7 @@ def make(lang):
     base = cover[:-4] + "-tmp"
     subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-r", "60", "-jpeg", "-jpegopt", "quality=82", "-singlefile", out, base], check=True)
     os.replace(base + ".jpg", cover)
-    print(f"escrito {out}: {n} páginas" + (f", cuerpo {size} pt" if size else "") + (f", {len(missing)} textos sin traducir" if missing else ""))
+    print(f"escrito {out}: {n} páginas" + (f", cuerpo {size}" if size else "") + (f", {len(missing)} textos sin traducir" if missing else ""))
 
 
 def main():

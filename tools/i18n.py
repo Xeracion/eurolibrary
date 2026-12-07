@@ -374,7 +374,7 @@ def translate(doc, lang, tr):
         # DM Serif Display no tiene griego ni cirílico: Noto Serif Display pone esas letras
         out = out.replace('<!--I18N-FONT-->', "", 1)
         out = re.sub(r'(<link href="https://fonts\.googleapis\.com/css2\?family=DM\+Serif\+Display[^>]*>)',
-                     r'\1\n<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@400&display=swap" rel="stylesheet">'
+                     r'\1\n<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@600&display=swap" rel="stylesheet">'
                      "\n<style>:root{--font-display:'DM Serif Display','Noto Serif Display',Georgia,serif}</style>", out, count=1)
     out = js_strings(out, tr)
     out = out.replace("toLocaleString('en-GB')", f"toLocaleString('{NUM[lang]}')")
