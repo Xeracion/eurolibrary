@@ -372,3 +372,15 @@ Cómo funciona (`tools/i18n.py`, se ejecuta al final de `tools/build.py`):
 - El manual en PDF y la lista de comprobación siguen solo en inglés; las páginas traducidas lo indican.
 
 Pendiente de revisión: las traducciones las ha hecho Claude. Conviene que una persona nativa de cada socio las revise, sobre todo griego y búlgaro, y la terminología de la Human Library en cada país.
+
+## Ronda 29: manual en seis idiomas
+
+El manual en PDF existe ahora en inglés, español, portugués, neerlandés, griego y búlgaro (`assets/downloads/eurolibrary-human-library-handbook-<idioma>.pdf`, con su portada `handbook-cover-<idioma>.jpg`). Cada versión de la guía en la web enlaza a su PDF.
+
+- `python3 tools/handbook.py` genera el inglés; `--lang es` uno; `--all` todos. `--extract` vuelca los textos a `tools/i18n/handbook/en.txt`.
+- Traducciones en `tools/i18n/handbook/<idioma>.txt` (mismo formato que la web). Las frases que ya existen en la web se reutilizan de `tools/i18n/<idioma>.txt`.
+- Las traducciones ocupan más que el inglés: el generador baja el cuerpo de letra (de 9 a 8,2 pt) y el interlineado hasta que el PDF cabe en 50 páginas. Resultado: español, portugués y neerlandés a 8,6 pt; búlgaro a 8,6 pt con interlineado algo menor; griego a 8,2 pt.
+- Griego y cirílico usan Inter y Noto Serif Display (subconjuntos en `tools/fonts`, listados en `extra.txt`).
+- Los logos de financiación de la UE siguen siendo la imagen en inglés.
+
+Pendiente: revisión nativa de las cinco traducciones del manual, sobre todo los textos de consentimiento del anexo A14, que además deben revisarse legalmente en cada país.

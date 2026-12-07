@@ -168,9 +168,9 @@ a29e5fa928	De Human Library gids | Eurolibrary: foto en titel op een donkere kaa
 74589d132e	Wat een Human Library is, waarom het werkt en hoe je er een organiseert, stap voor stap. We leerden het door er twintig te organiseren in vijf landen, en we schreven alles op wat we op de eerste dag hadden willen weten.
 4c5cfb4c00	Begin met plannen
 24022b59a7	Download het handboek (PDF)
-0366135b87	Cover van The Human Library handbook
+0366135b87	Cover van Het Human Library handboek
 1e2d23fe52	Het volledige handboek
-1a3b03a048	Alles op deze pagina en nog veel meer, in een methodisch handboek van 50 pagina's voor organisatoren: de methode, de voorbereiding, de dag zelf en zeventien printklare sjablonen, van de oproep voor boeken tot de toestemmingsformulieren. In het Engels.
+1a3b03a048	Alles op deze pagina en nog veel meer, in een methodisch handboek van 50 pagina's voor organisatoren: de methode, de voorbereiding, de dag zelf en zeventien printklare sjablonen, van de oproep voor boeken tot de toestemmingsformulieren.
 4afd7bd5e5	<b>14</b> hoofdstukken
 a892ef8e06	<b>17</b> sjablonen
 ec28214889	<b>50</b> pagina's, A4

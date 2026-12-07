@@ -168,9 +168,9 @@ a29e5fa928	Guía de la Biblioteca Humana | Eurolibrary: foto y título sobre una
 74589d132e	Qué es una Biblioteca Humana, por qué funciona y cómo organizar una, paso a paso. Lo aprendimos organizando veinte en cinco países, y escribimos todo lo que nos habría gustado saber el primer día.
 4c5cfb4c00	Empieza a planificar
 24022b59a7	Descarga el manual (PDF)
-0366135b87	Portada de The Human Library handbook
+0366135b87	Portada de El manual de la Biblioteca Humana
 1e2d23fe52	El manual completo
-1a3b03a048	Todo lo de esta página y mucho más, en un manual metodológico de 50 páginas para organizadores: el método, la preparación, el día del evento y diecisiete plantillas listas para imprimir, desde la convocatoria de libros hasta los formularios de consentimiento. En inglés.
+1a3b03a048	Todo lo de esta página y mucho más, en un manual metodológico de 50 páginas para organizadores: el método, la preparación, el día del evento y diecisiete plantillas listas para imprimir, desde la convocatoria de libros hasta los formularios de consentimiento.
 4afd7bd5e5	<b>14</b> capítulos
 a892ef8e06	<b>17</b> plantillas
 ec28214889	<b>50</b> páginas, A4
