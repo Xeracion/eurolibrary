@@ -356,3 +356,19 @@ Para comprobar el resultado hay que compartir la dirección de producción, no u
 Sección "Watch the film" en Spain, Netherlands, Greece y Portugal, entre la idea del capítulo y la ruta. Vídeos del canal de AltVenturers (`FILMS` en `tools/build.py`). Portada local en `assets/video/`; el reproductor de YouTube (dominio youtube-nocookie) solo se carga al pulsar play, sin cookies antes del clic. Bulgaria añadida después (cK6HWvzQ8pU). Cada película tiene su frase de invitación en `FILM_HOOKS`; ya no se muestran duración ni canal.
 
 About: documental "A library on the go" (RQmNf8N4mQ4) tras la cabecera, con el mismo componente de película (`FILMS["about"]`); el botón de play va más abajo para no tapar el título de la portada.
+
+## Ronda 28: web en seis idiomas
+
+Versiones en español, portugués, neerlandés, griego y búlgaro en /es, /pt, /nl, /el y /bg, con selector de idioma en el menú (desplegable en escritorio, fila de códigos en el menú móvil).
+
+Cómo funciona (`tools/i18n.py`, se ejecuta al final de `tools/build.py`):
+- Las páginas en inglés son la fuente. `python3 tools/i18n.py --extract` escribe todos los textos en `tools/i18n/en.txt` (id y texto).
+- Cada idioma tiene su fichero `tools/i18n/<idioma>.txt` con el mismo id y la traducción. Un texto sin traducir se queda en inglés; el build dice cuántos faltan por idioma.
+- Si cambia un texto en inglés, cambia su id: hay que volver a extraer y traducir esa línea en los cinco ficheros.
+- Los títulos y resúmenes de los episodios del podcast no se traducen (`translate="no"`), porque el audio está en inglés. Las fechas de los episodios sí se traducen.
+- Nombres propios de los capítulos (The Balkan Express, Buen Camino...) y títulos de las películas se mantienen en inglés.
+- Cada página lleva enlaces hreflang a sus versiones, y canonical, og:url y og:locale propios.
+- Griego y búlgaro cargan Noto Serif Display para las letras que DM Serif Display no tiene.
+- El manual en PDF y la lista de comprobación siguen solo en inglés; las páginas traducidas lo indican.
+
+Pendiente de revisión: las traducciones las ha hecho Claude. Conviene que una persona nativa de cada socio las revise, sobre todo griego y búlgaro, y la terminología de la Human Library en cada país.

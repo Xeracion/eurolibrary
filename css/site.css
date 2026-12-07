@@ -655,7 +655,7 @@ html:not(.js) .role-panel{border-top:1px solid var(--mist);padding-top:16px;marg
 .timer .btn-ghost:hover{background:rgba(250,242,236,.14)}
 .cl-bar-wrap{margin-bottom:24px}
 .meter-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;font-size:15px}
-.cl-actions{display:flex;gap:8px}
+.cl-actions{display:flex;gap:8px;flex-wrap:wrap}
 .meter{height:10px;border-radius:999px;background:var(--mist);overflow:hidden}
 .meter span{display:block;height:100%;width:0;background:var(--orange);border-radius:999px;transition:width .3s}
 .meter.low span{background:var(--lavender)}
@@ -831,7 +831,7 @@ html{scroll-behavior:smooth}
 .film-screen.playing img,.film-screen.playing .film-play,.film-screen.playing::after{opacity:0;pointer-events:none}
 .film figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:16px;flex-wrap:wrap}
 .film-meta{display:flex;flex-direction:column;gap:2px}
-.film-meta strong{font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;line-height:1.2}
+.film-meta strong{font-family:var(--font-display);font-weight:400;font-size:22px;line-height:1.2}
 .film-meta small{color:var(--ash);font-size:14px}
 .film-yt{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
 .film-yt:hover{color:var(--orange)}
