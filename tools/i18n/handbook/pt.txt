@@ -1,0 +1,877 @@
+# Manual em português (Portugal). Formato: id<TAB>tradução. As frases que também estão no site vêm de tools/i18n/pt.txt.
+0c5eccd794	O manual da Biblioteca Humana
+d7d7e9aa11	Manual metodológico
+0bc55ea915	Como organizar uma Biblioteca Humana com jovens e comunidades locais: o método, a preparação, o próprio dia e materiais prontos a usar.
+28ad8ae8f7	Primeira edição, 2026
+49ea034ff7	Eurolibrary, um projeto Erasmus+. Financiado pela União Europeia. Os pontos de vista e as opiniões expressos são, no entanto, apenas dos seus autores e não refletem necessariamente os da União Europeia ou da Agência de Execução Europeia da Educação e da Cultura (EACEA). Nem a União Europeia nem a EACEA podem ser consideradas responsáveis por eles.
+4820c0d947	Publicado com a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0).
+99d058010d	Sobre a Eurolibrary e este manual
+6cbe4cee02	A Eurolibrary foi um projeto Erasmus+ que levou jovens a cinco países para construir uma biblioteca viva feita de pessoas. Entre junho e novembro de 2025, cinco mobilidades de comboio, a pé, de bicicleta, de ferry e de autocaravana juntaram participantes da Bulgária, Grécia, Países Baixos, Portugal e Espanha. Em cada uma organizaram Bibliotecas Humanas com as comunidades locais: em praças, em ilhas, em cafés e em escolas.
+f44bd781bf	Este manual é o legado do projeto para quem vem a seguir: técnicos de juventude, professores, bibliotecários, dinamizadores comunitários e jovens que querem organizar a sua própria Biblioteca Humana. Reúne o que é o método, o que aprendemos ao organizar vinte, e um conjunto de materiais prontos a usar.
+1ba799439b	mobilidades em 5 países
+4c26b2f26d	jovens participantes
+fb83940f33	Como usar este manual
+62fa0525ae	Não precisas de o ler do princípio ao fim. Escolhe a entrada que te serve melhor.
+956a41f2ca	Se queres
+8dc3261b77	Começa por
+e322cd9e5c	Perceber o que é uma Biblioteca Humana
+daa794264a	Parte 1, capítulos 1 a 4
+5a64d74897	Planear o teu primeiro evento do zero
+2ece0c6985	Parte 2, capítulos 5 a 9, e depois a lista do anexo A1
+64e51acbb4	Conduzir o próprio dia
+51d91374f3	Parte 3, capítulos 10 e 11, e o guião do anexo A2
+e7c14d35a2	Avaliar e partilhar o que aconteceu
+2781020021	Parte 4, capítulos 12 a 14
+b54937e6e9	Copiar formulários, guiões e modelos
+0473ed0cbb	Os anexos, de A1 a A17: imprime-os ou adapta-os
+21ba8c6472	Cada página dos anexos foi pensada para ser copiada. Adapta o texto à tua língua, ao teu público e ao teu espaço, e pede à tua organização que reveja os textos de consentimento antes de os usares.
+8efce45230	A parceria Eurolibrary
+67c75f9465	A Eurolibrary foi coordenada pela Asociación Xeración (Espanha), em conjunto com AltVenturers, De Kracht van Sport (Países Baixos), The Future Now Association (Bulgária) e GAIA Alentejo (Portugal). Foi financiada pelo programa Erasmus+ da União Europeia.
+0dc318dbae	Os modelos dos anexos foram feitos para serem copiados e adaptados. Se os reutilizares, cita a Eurolibrary. eurolibrary.eu
+f5cbdf6bfb	Índice
+3e8848c47b	Parte 1<small>Compreender</small>
+6b7deb6f73	O que é uma Biblioteca Humana?
+b439493eb8	Segurança, ética e inclusão
+850f898a96	Parte 2<small>Preparar</small>
+6fa9677df5	Planeia a tua Biblioteca Humana
+312e31766c	Escolhe e prepara o espaço
+f232b51535	Recruta e prepara os livros
+0c1e80d750	Forma a equipa e atrai leitores
+7729fdaf2d	O modelo Eurolibrary
+2b972d2a92	Parte 3<small>Conduzir</small>
+c033a2890c	O dia do evento
+b22d5ba9c2	Caixa de ferramentas de facilitação
+c618815662	Parte 4<small>Avaliar e partilhar</small>
+ca8b66b4f8	Avalia e relata
+3af86ca23d	Da biblioteca a um podcast
+b3e0c6f184	Lições aprendidas e perguntas frequentes
+e6dfe999ff	Anexos<small>Materiais e recursos</small>
+a398ac60f8	Lista de planeamento
+a01109fd97	Guião do evento
+2184a1f81f	Chamada de livros
+97e4ed2f42	Ficha do livro
+2e647ef491	Folha para escrever a sinopse
+6e1a7b086c	Programa de formação para livros
+b11ad62904	Modelo de catálogo
+24ac353a02	Guião de boas-vindas do bibliotecário
+8476aaf1df	Acordos de grupo
+b12b95a971	Cartão de inscrição do leitor
+fd69db8dda	Registo de empréstimos
+b31db73be8	Formulário de avaliação do leitor
+32682e20a3	Formulário de balanço do livro
+2d470849ca	Modelos de consentimento
+7a40f9eefb	Matriz de riscos e contingências
+fc292740f7	Lista de orçamento
+dee3e187aa	Kit de divulgação
+1b5f768cb5	Recursos e glossário
+7712ff4949	Parte 1 · Compreender
+c51fa34d62	A ideia num minuto
+c656cd6c5f	Uma Biblioteca Humana funciona como uma biblioteca normal, com uma diferença: os livros são pessoas. Um leitor escolhe um título do catálogo e o bibliotecário apresenta-lhe a pessoa por trás dele. Durante uns vinte minutos conversam, a dois ou num grupo muito pequeno. Depois, o livro volta para a estante.
+d7d3a55a58	As pessoas que se oferecem como livros partilham uma parte da sua vida que os outros costumam julgar ou interpretar mal: a migração, um problema de saúde mental, uma deficiência, uma profissão invulgar ou uma escolha de vida que levanta sobrancelhas. Os leitores chegam com curiosidade, fazem perguntas honestas e escutam. Ninguém tem de concordar. O objetivo é compreender.
+8e4876eb0d	Numa frase
+8442162b09	Uma Biblioteca Humana é um espaço seguro e estruturado onde pessoas que normalmente não se cruzariam podem ter uma conversa honesta, para que uma pessoa real substitua um estereótipo.
+524237067b	A primeira Biblioteca Humana realizou-se em 2000 num festival de música na Dinamarca, promovida por uma associação contra a discriminação. Entre concertos, o público podia sentar-se com pessoas que costumavam ser rotuladas pelos outros. A ideia espalhou-se. Em 2003 o Conselho da Europa apoiou o método e, desde então, organizaram-se Bibliotecas Humanas em todos os continentes. A Human Library Organisation, que nasceu desse primeiro evento, partilha orientações em humanlibrary.org.
+2c603ee899	<b>Reduzir o preconceito.</b> A investigação sobre o contacto entre grupos, que começou com o psicólogo Gordon Allport nos anos 50, sugere que um contacto significativo e respeitoso pode mudar atitudes. Uma Biblioteca Humana cria esse tipo de contacto em pouco tempo.
+bfe986b48b	<b>Criar empatia.</b> Ouvir a história de alguém na primeira pessoa é diferente de ler sobre um grupo.
+a089adb6c1	<b>Dar voz.</b> Os livros decidem o que partilhar, e ser ouvido dá força.
+ffc401ba29	<b>Treinar a escuta.</b> Os leitores praticam perguntar sem julgar, e os livros contar sem tentar convencer.
+754f74ab61	O que não é
+bd3006f538	Uma Biblioteca Humana não é
+eaebe47425	Porque
+5f4861144c	Um debate
+c6a57e4585	Os livros não defendem uma posição nem tentam convencer ninguém. Partilham a sua própria história.
+e070ce0294	Uma palestra ou um painel
+5fbbd80fa3	As conversas são a dois, ou com dois leitores por livro no máximo, para continuarem pessoais.
+97805f2922	Terapia ou aconselhamento
+c4c802fb0b	Os livros escolhem o que partilhar e nunca se espera que revelem mais do que querem. Ninguém é tratado.
+46fd60796f	Um espetáculo ou um zoo
+3b1c11ca7f	Os livros são convidados com direitos, não peças em exposição. Os leitores não são espetadores.
+dc79081b4c	«As pessoas merecem ser ouvidas.»
+e4966a7874	Ideias-chave
+1aacda98c9	Uma Biblioteca Humana é um espaço estruturado de conversa onde as pessoas são os livros.
+5ea34582fb	Os empréstimos são curtos, voluntários e seguros: o livro decide o que partilhar.
+fca4748869	O objetivo é compreender, não concordar nem convencer.
+8c163b7fc3	Funciona em praças, escolas, bibliotecas, cafés e até na estrada.
+de6fd0a5e5	Cinco papéis
+c341d8c118	Cada Biblioteca Humana é construída por pessoas em cinco papéis. Num evento pequeno, uma pessoa pode juntar dois papéis, mas um livro nunca deve ser também o bibliotecário durante o mesmo empréstimo.
+4a7fdd8c17	Livros
+b2641802e6	Pessoas que partilham uma parte da sua história. Escrevem uma sinopse curta para o catálogo, falam na primeira pessoa e mantêm o direito de recusar qualquer pergunta ou de terminar um empréstimo a qualquer momento. Não precisam de ser especialistas nem de representar um grupo inteiro: falam apenas por si.
+bff628cf03	Leitores
+9f3587b595	Pessoas do público que requisitam um livro. Inscrevem-se, aceitam as regras, escutam com curiosidade e fazem perguntas honestas e respeitosas. Um leitor pode requisitar vários livros durante o evento.
+a5b270b764	Bibliotecários
+7fdf88b953	Quem organiza e apresenta o evento. Montam os espaços, recebem os leitores, explicam as regras, distribuem o catálogo, apresentam leitor e livro, controlam o tempo de cada empréstimo, mantêm o registo de empréstimos e cuidam do conforto de todos.
+51b0613ac0	Dicionários
+2b01c90f1a	Intérpretes para os empréstimos em que livro e leitor não partilham uma língua, ou em que um deles é surdo. Mantêm a conversa a fluir e não acrescentam opiniões.
+baadb0701e	Promotores
+5967fc6b2f	A equipa que convida as pessoas a entrar. Num espaço público ninguém garante que as pessoas passem, por isso os promotores explicam a ideia de forma divertida: flash mobs, abraços grátis, setas de papel ou setas humanas. Também podem dinamizar atividades para as crianças enquanto os pais leem.
+6ad02ea44f	Regra prática para o tamanho da equipa
+3ea61487a2	Prevê pelo menos seis livros para uma biblioteca pequena, para que os leitores possam escolher a sério. Conta com um bibliotecário por cada três ou quatro livros, uma pessoa na receção e um ou dois promotores se o local for um espaço público. Na Eurolibrary, grupos de cerca de vinte e cinco participantes dividiam-se em livros, bibliotecários e promotores, e trocavam de papel entre eventos.
+c9aa3dc8c3	Um leitor passa por três espaços, por ordem.
+c8a0b5ccbe	Planta de uma Biblioteca Humana: entrada, receção, estante e espaço de leitura
+c5bf99fd80	1 Receção
+3ec4987177	balcão
+8d4304b8b4	cartaz de regras
+7922af579c	folha de inscrições
+42733d497a	roll up
+9210270391	3 Espaço de leitura
+975eb99a06	mesa 1
+f4148346ee	mesa 2
+850a9b7641	mesa 3
+b215b9c9e1	mesa 4
+8885804be6	2 Estante
+4147005b97	os livros esperam, água,
+934931a73f	longe dos ouvidos
+124847ddd3	Entrada à esquerda. O canto calmo pode ficar junto à estante.
+6d8c9b124d	Espaço
+86845bebad	Do que precisa
+0c58ae9744	Boas-vindas, regras, inscrição e catálogo.
+5b973262b7	Um balcão, o catálogo impresso e um código QR, uma folha de inscrições e canetas, as regras num cartaz.
+d18d8e453f	Onde os livros esperam entre empréstimos, longe dos leitores.
+223e3745b5	Cadeiras, água e petiscos, um canto calmo, longe do alcance das mesas de leitura.
+51a82619c6	Onde acontecem os empréstimos.
+510ea01adb	Mesas para duas ou três pessoas, poltronas ou cadeiras, toalhas de papel para notas, café e petiscos, um temporizador.
+3bc66a5e2b	Cinco papéis: livros, leitores, bibliotecários, dicionários e promotores.
+0497d448f4	Três espaços, por esta ordem: receção, estante e espaço de leitura.
+38a264e831	Começa com pelo menos seis livros e um bibliotecário por cada três ou quatro livros.
+aec06da489	Desde que um leitor chega até o livro voltar à estante, cada empréstimo segue os mesmos oito passos. Manter a sequência previsível é o que faz com que a parte imprevisível, a conversa, seja vivida com segurança.
+dc416e1088	Passo
+d208fde745	O que acontece
+7d531617dd	Quem
+a5cd80b0d9	O leitor chega à receção. O bibliotecário cumprimenta-o e explica as regras. O leitor inscreve-se e aceita-as.
+199be44fb2	O leitor recebe o catálogo: cada livro com um título e uma sinopse curta. Escolhe a história que quer ler.
+4fef7e3bae	Livro, leitor
+9cc93ab99f	O bibliotecário avisa quando o empréstimo termina. A conversa pode acabar mais cedo. A duração é totalmente ajustável.
+4484681e6f	O leitor agradece ao livro. Livro e leitor ficam de novo disponíveis. O leitor pode pedir um novo empréstimo.
+dd72c87334	O bibliotecário pede uma avaliação curta e, com consentimento, um contacto para os próximos eventos. O empréstimo fica registado.
+26fca1e8c2	Entre vinte e trinta minutos funciona bem, e um empréstimo nunca deve passar dos trinta. É tempo suficiente para uma conversa a sério e curto o bastante para um livro fazer vários empréstimos sem se cansar. Define a duração antes do evento e deixa os bibliotecários controlar o tempo. Uma conversa pode sempre acabar mais cedo.
+8c9b76269d	A conversa, 20 minutos
+e48a3570c5	2 min: apresentar
+f14528183e	22 min: o tempo acabou
+b00b26b9b6	25 min: devolver
+effb392b15	30 min: avaliação feita
+b706173cbf	As seis regras da biblioteca
+78e1790e29	Regra
+46cfb3934a	Na prática
+fe594f7d2a	Entre 20 e 30 minutos, nunca mais de 30. Pode acabar mais cedo.
+bd9d35a72c	Oito passos, sempre pela mesma ordem, das boas-vindas à avaliação.
+657cafa514	Vinte a trinta minutos, nunca mais de trinta.
+6b0a77a406	As seis regras vão num cartaz na receção.
+186a52cc8a	O método funciona porque as pessoas se sentem seguras. A segurança não é um pormenor: é tarefa de toda a equipa. Este capítulo apresenta os princípios que seguimos e os passos práticos por trás deles.
+1a86e28b33	Cinco princípios
+44b06cd27b	1. Voluntário e informado
+980a128648	Ninguém é pressionado a ser livro. Os voluntários sabem o que o evento implica, o que os leitores podem perguntar e o que podem recusar, antes de dizerem que sim.
+74f07a9a3d	2. O controlo é do livro
+b9d3dc8477	Os livros decidem o que contar, o que saltar e quando parar. Ninguém tem de justificar um não.
+67f40636e1	3. Respeito e confidencialidade
+402f8514f4	O que se diz no espaço de leitura fica lá. Fotos, gravações e notas precisam de autorização explícita.
+ba5affb77b	4. Cuidado antes, durante e depois
+731c02eaf1	Preparação, um bibliotecário à vista e um momento de balanço no fim: o cuidado não termina quando o empréstimo acaba.
+fe51a88b0a	Cuidar dos livros
+00ddd3d109	<b>Escolhe uma história que consigas contar com calma.</b> Escolhe uma parte da tua vida que já tenhas processado o suficiente para partilhar. Não precisas de contar tudo.
+66b7e45aa0	<b>Define os teus limites antes.</b> Escreve os temas de que não vais falar e uma frase para quando uma pergunta for demasiado, como «Prefiro não ir por aí».
+a4a2c5219d	<b>Pratica com os colegas.</b> Contar a história em voz alta antes do evento, e ouvir perguntas, elimina a maioria das surpresas.
+acb1a099b3	<b>Descansa entre empréstimos.</b> Planeia pausas e deixa os livros saltarem uma ronda. Várias conversas emotivas seguidas cansam.
+d9d6f1fbbe	<b>Balanço.</b> Oferece uma conversa curta depois do evento, ou pequenos grupos de reflexão. Na Eurolibrary formámos grupos internacionais de quatro ou cinco participantes, uma espécie de família do projeto, como pessoas a quem recorrer.
+f4b02e2fd6	Se uma história despertar emoções fortes
+17be6e5850	Pausa o empréstimo, agradece ao leitor e leva o livro para o canto calmo. Oferece água e companhia, não conselhos. Lembra-lhe que pode parar por hoje. Sabe de antemão quem pode ajudar e como contactar serviços de apoio locais, se for preciso. Uma Biblioteca Humana não é terapia, e não se espera que quem organiza faça de terapeuta.
+91c8f92a73	Cuidar dos leitores
+55e4465470	Os leitores também correm um risco: podem ouvir algo que os desafie ou que toque a sua própria experiência. Explica as regras com clareza, lembra-lhes que também podem terminar o empréstimo e diz-lhes onde fica o canto calmo. Pede-lhes que deixem as discussões à porta: a curiosidade é bem-vinda, o debate não.
+bd431ca5b4	Trabalhar com escolas e jovens
+af34af98bb	Combina o formato com os professores antecipadamente e confirma quem é responsável pelos alunos em cada momento.
+de946e05c2	Verifica as regras nacionais e da escola sobre consentimento. Como boa prática, pede autorização aos pais ou encarregados de educação antes de fotografar ou gravar menores de 18 anos.
+82d4926cdc	Mantém os grupos pequenos. Garante que há sempre um bibliotecário e um professor à vista das mesas de leitura.
+6755e5b8ea	Prepara os livros para a idade do público e combinem antecipadamente os temas que exigem cuidado especial.
+add9779066	Dados, fotos e gravações
+a6cc02dec3	Isto é uma orientação geral, não aconselhamento jurídico. Verifica as regras que se aplicam no teu país e na tua organização.
+32ea387199	<b>Pede consentimento e diz porquê.</b> Explica o que vais fazer com as fotos, gravações ou contactos, e deixa as pessoas dizer que não.
+2cc9141583	<b>Recolhe só o necessário.</b> Um email chega para enviar uma newsletter. Não recolhas mais.
+b545673057	<b>Guarda em segurança e apaga.</b> Armazena os dados de forma segura, partilha-os só com quem precisa e apaga-os quando já tiverem cumprido a sua função.
+ada1166980	<b>Nunca graves um empréstimo sem o acordo das duas pessoas.</b> Os livros podem retirar o consentimento mais tarde.
+1280f741b7	Inclusão e acessibilidade
+5fa1b68bb0	Escolhe um local sem degraus, com casas de banho acessíveis e boa acústica, e informa os leitores com antecedência.
+17c3961e4c	Oferece uma zona calma e evita música muito alta.
+e8c6a0b561	Garante intérpretes de língua gestual ou dicionários quando for preciso, e escreve o catálogo em linguagem clara.
+ff05922f31	Cuidado com as palavras que usas. Pergunta às pessoas como querem ser descritas e evita termos que as rotulem.
+624b32120f	A participação é voluntária e informada, e o controlo fica com o livro.
+5a1b6a0bc4	Prepara, supervisiona e faz o balanço: o cuidado não para quando o empréstimo acaba.
+e25f3cc11e	Pede consentimento para fotos, gravações e contactos, e recolhe o mínimo de dados.
+c331c14d74	Planeia a acessibilidade e a segurança dos jovens desde o início.
+da07312a22	Parte 2 · Preparar
+c742856dc6	Antes de reservares um local, decide o que queres que a Biblioteca Humana faça e que formato serve esse objetivo. Um propósito claro facilita todas as escolhas seguintes.
+631dca2ade	Começa pelo propósito
+d26bbfc96b	Responde a quatro perguntas numa reunião de planeamento curta e escreve as respostas numa única página.
+002ff59811	Pergunta
+543bb779a6	Exemplo de resposta
+9d768aa461	Porque é que fazemos isto?
+f7926cab1a	Para desafiar o preconceito sobre a migração entre os jovens da nossa cidade.
+2ed8b01544	Quem são os leitores?
+5642820cfe	Alunos do secundário e quem passa pela praça.
+413d516a4d	Quem são os livros?
+ad71dca6f7	Jovens que viveram a migração e que querem partilhar a sua história.
+cf72782f91	Como seria um sucesso?
+3ebdc3d4b0	Os leitores dizem que aprenderam algo novo, e os livros sentem-se orgulhosos e respeitados.
+39a731a859	Escolhe um formato
+6d7ae87f78	Ideal para
+c935c520ee	Atenção a
+fc89bb01c5	Evento em espaço público
+cdcaa7970c	Chegar a quem normalmente não viria: praças, parques, mercados, festivais.
+694bceb0ce	O tempo, o ruído e a pouca afluência. Precisas de promotores e de um plano B.
+6d928b9919	Sessão numa escola
+8cb09aef5e	Públicos jovens e ligação ao currículo. Os alunos são um público cativo mas curioso.
+b0d7922eae	Proteção de menores e consentimento. Combina tudo antes com os professores.
+299a6810be	Biblioteca, centro cultural ou café
+138f15a9fa	Um espaço calmo e interior, com público próprio.
+3021cdf104	Pode atrair só quem já está convencido. Convida novos públicos de propósito.
+7a8b3b6b07	Biblioteca itinerante
+637804a9e8	Levar o método para a estrada, como fez a Eurolibrary de comboio, a pé, de bicicleta, de ferry e de autocaravana.
+1fa7cfecdc	A logística é exigente. Mantém um número realista de paragens.
+ba28e8f921	Online ou híbrido
+4eb1a575e1	Pessoas que não podem viajar. Os empréstimos acontecem numa videochamada.
+ff1415fb36	Menos calor humano e riscos de segurança. Usa um link privado e uma sala de espera.
+27b06d3283	Define um calendário
+d8a0e66b62	Conta com pelo menos seis a oito semanas para um primeiro evento. O plano que usámos em cada mobilidade, e uma versão em lista, estão no capítulo 9 e no anexo A1. Trabalha de trás para a frente a partir da data do evento e dá um responsável a cada tarefa.
+9b1b47c78d	Uma escala realista para uma primeira biblioteca
+89bfc32297	Seis a dez livros, duas a quatro horas de abertura, um bibliotecário por cada três ou quatro livros e um local que já conheces. Podes crescer depois. Uma biblioteca pequena e bem conduzida é melhor do que uma grande e caótica.
+28f9245856	Pensa no orçamento
+742ec37291	Uma Biblioteca Humana é barata, mas não é gratuita. O anexo A16 lista as rubricas habituais. As principais são o local (muitas vezes gratuito em parceria com uma escola ou biblioteca), impressão, lanche, sinalética e crachás, divulgação, interpretação e seguro, se for exigido.
+faf626c3dc	Define o propósito e o público antes de escolheres o formato.
+60c094332b	Começa pequeno: seis a dez livros, algumas horas e um local que conheces.
+c816404f27	Trabalha de trás para a frente a partir da data e dá um responsável a cada tarefa.
+0f977cf171	Capítulo 6
+cafee24674	O local molda o ambiente mais do que qualquer outra coisa. Os leitores precisam de se sentir bem-vindos, e os livros protegidos.
+e540a6e560	O que procurar
+5c8283a4ba	Critério
+750c2096f3	Porque importa
+b7ede8318e	Movimento
+72a34b579d	Em espaços públicos precisas de pessoas que já passem por lá. Praças, mercados, cafés e átrios de estação funcionam bem.
+a8fbb45be7	Abrigo
+1e2c12cc2c	Um telhado ou uma alternativa interior protege da chuva, do vento e do calor. Na Eurolibrary, a chuva e o vento forte obrigaram a mudar eventos mais do que uma vez.
+aea8773cd5	Acústica e privacidade
+d87ef9e1dc	As mesas precisam de distância suficiente para não se ouvirem umas às outras, e a estante deve ficar longe do alcance. Evita locais com música alta.
+d660049bc1	Acessibilidade
+4504f97fd0	Acesso sem degraus, casas de banho e sinalética clara. Informa as pessoas com antecedência.
+77893a11e0	Espaço para três zonas
+3c91bdf001	Receção, estante e espaço de leitura, com um percurso claro de uma para a outra.
+d06d555709	Autorizações
+1426d269e5	Pergunta cedo ao responsável do local ou à câmara municipal. Verifica as regras sobre ruído, mobiliário, comida e sinalética.
+0eee171eee	Montar as três zonas
+1237925006	<b>Receção à entrada.</b> Visível da rua. Aqui ficam um banner ou roll up, o cartaz das regras e o catálogo.
+5200f5c782	<b>Estante longe das mesas.</b> Um canto calmo com cadeiras, água e petiscos, de preferência atrás de um biombo ou de uma parede.
+b2b92eea3f	<b>Mesas de leitura espaçadas.</b> Mesas pequenas para duas ou três pessoas, toalhas de papel para notas e um número em cada mesa para o bibliotecário encontrar cada empréstimo.
+57404119e4	Um plano B para cada local
+6ce4a903cb	Sabe o que vais fazer se chover, se o local fechar mais cedo ou se quase ninguém vier, e partilha o plano com a equipa. O anexo A15 tem uma matriz de riscos.
+54725442ad	Dos nossos eventos
+b979207159	Organizámos Bibliotecas Humanas em comboios e ferries, em praças, cafés, museus e recreios de escolas. Os melhores locais foram aqueles onde as pessoas já paravam: uma praça com sombra ao fim do dia, uma esplanada, o intervalo numa escola. Os mais difíceis foram as praças expostas ao vento forte.
+c6352516ef	Escolhe locais onde as pessoas já param, com abrigo e um plano B.
+d6e54f4b1c	Três zonas com um percurso claro, e uma estante longe do alcance.
+68041a3336	Verifica cedo a acessibilidade e as autorizações.
+9763d3df80	Capítulo 7
+34fb23633f	Os livros são o coração da biblioteca. Recruta-os com cuidado, prepara-os bem e protege-os, e o resto do evento trata de si mesmo.
+5f02306bce	Quem pode ser um livro?
+9efd308b47	Qualquer pessoa disposta a contar uma parte da sua história com honestidade e que tenha espaço emocional para o fazer. Os livros são muitas vezes pessoas rotuladas ou estereotipadas, mas também podem ser pessoas que simplesmente viveram algo de que os outros raramente ouvem falar. Não precisam de saber falar em público nem de representar um grupo.
+99e4ad9f05	Na Eurolibrary os livros eram os próprios jovens participantes, escolhidos em torno do tema de cada mobilidade: empreendedorismo na Bulgária, saúde mental em Espanha, vida saudável nos Países Baixos, migração na Grécia e sustentabilidade em Portugal. Os catálogos iam de histórias de vencer a ansiedade a refazer a vida noutro país, lançar um primeiro negócio ou encontrar a identidade através do desporto.
+27c43c5d63	Recrutar
+df41dce6cf	Publica uma chamada de livros (anexo A3) através da tua organização, das redes sociais e de parceiros de confiança.
+6cd2fda0e5	Convida diretamente. Muitas pessoas dizem que sim quando o pedido é pessoal e lhes explicam o que implica.
+9e6d053669	Procura diversidade de experiências, origens e idades, para que os leitores possam escolher a sério.
+049baa966e	Fala com cada voluntário antes de o aceitar. Confirma a motivação e a disponibilidade, e explica as regras.
+4c70385ebb	Preparar: uma formação de duas horas
+e2e5ba2129	Uma formação curta antes do evento dá confiança aos livros. O anexo A6 tem um programa completo. O essencial é:
+82dd2cdf36	Bloco
+cf4f1fe5d0	Objetivo
+1951064c32	Boas-vindas e expectativas (15 min)
+e48b06d126	Criar confiança, explicar o método e responder a dúvidas.
+713896919c	As regras e o direito de dizer não (15 min)
+ad15e13c37	Praticar frases para recusar uma pergunta ou terminar um empréstimo.
+4a6e905817	Encontra a tua história (30 min)
+ad97143610	Escolher, a pares, uma parte da tua vida para partilhar.
+09a1fb0cfb	Contá-la e ouvir perguntas (40 min)
+2428413907	Praticar uma versão de cinco minutos e receber três perguntas honestas.
+e82003b133	Escrever a sinopse (15 min)
+775399c4ad	Redigir o título e a sinopse curta para o catálogo.
+a0266e4ffc	Fecho e cuidado (5 min)
+d5d133ce28	Explicar o balanço final e como contactar a equipa.
+36eabc926e	Estruturar uma história
+274b7a76ef	Uma história contada na primeira pessoa, com uma forma simples, é mais fácil de ouvir e de contar. Uma estrutura útil tem quatro partes.
+7c6896a9e0	1. Antes
+8e3b6b08ef	De onde partiste e o que as pessoas pensavam de ti.
+5b7a6adba9	2. O ponto de viragem
+d7e83a381b	O momento, ou a escolha, que mudou alguma coisa.
+46ef4b6d26	3. O que aconteceu
+b7760f0d8c	O que foi difícil, o que ajudou e o que fizeste.
+f3b1317533	4. O que aprendi
+78b543129b	O que dirias ao teu eu mais novo, ou a alguém na mesma situação.
+d3f48bd291	Escreve a sinopse
+5690eaac00	Cada livro tem um título e uma sinopse curta, entre 50 e 150 palavras: o equivalente à contracapa de um livro. É o aperitivo que os leitores folheiam antes de decidir. Uma boa sinopse responde a estas perguntas:
+256f93f8e2	Que desafios tiveste de superar, na escola, no trabalho ou nas tuas relações?
+f7ed9cc6ea	O que fizeste de surpreendente que possa interessar aos outros?
+1c7e05d97e	Junta as respostas em poucas frases que convidem os leitores a saber mais. Usa a folha do anexo A5.
+d4c2302c4a	Monta o catálogo
+9b30894855	Uma entrada por livro, com título e sinopse. Evita rótulos que transformem pessoas em categorias.
+09a8dd815d	Reúne as entradas uma semana antes do evento, como fez a Eurolibrary, e revê-as com cada livro.
+862c8cb4a1	Disponibiliza uma versão digital com um código QR e algumas cópias impressas. Mantém a mesma ordem nas duas.
+60e36c99be	Atualiza o catálogo durante o evento se um livro não estiver disponível. O anexo A7 mostra um modelo.
+6cbacde8b9	«Ouvir tantas histórias de superação de grandes problemas foi muito inspirador!»
+2fccb7f72b	Qualquer pessoa disposta a contar com honestidade uma parte da sua história pode ser um livro.
+1f11cb6e4b	Uma formação de duas horas dá confiança: limites, o direito de dizer não e um pequeno ensaio.
+168c483c09	Cada livro tem um título e uma sinopse de 50 a 150 palavras, revista com o livro.
+5680792407	Fecha o catálogo uma semana antes do evento.
+196676329e	Capítulo 8
+13678a4a12	Um bom conjunto de livros não chega: também precisas de uma equipa que conduza a biblioteca com calma e de leitores que entrem pela porta.
+d3b2b3684d	Prepara os bibliotecários e os dicionários
+dc62d27db9	Os bibliotecários são os anfitriões do evento. Explica-lhes as regras, o percurso de um empréstimo (capítulo 3) e como lidar com momentos difíceis (capítulo 10). Ensaiem um empréstimo completo da receção à avaliação, com alguém a fazer de leitor que faz uma pergunta difícil. O anexo A8 tem um guião de boas-vindas. Os dicionários devem receber o catálogo cedo para prepararem o vocabulário.
+e3502f949c	Atrair leitores
+823ad15299	A tarefa mais difícil numa Biblioteca Humana é trazer leitores suficientes. Algumas coisas ajudam:
+e807d640e6	<b>Vai onde as pessoas estão.</b> Uma praça, o intervalo numa escola, um mercado, um festival cultural.
+7ab1827004	<b>Faz parceria com quem tem público.</b> Uma escola, uma biblioteca, um centro de juventude ou uma associação local podem convidar os seus membros.
+49d2bfd4f7	<b>Convida pessoalmente.</b> Quem é convidado em pessoa tem muito mais probabilidade de vir do que quem vê um cartaz.
+4d1b3fac3c	<b>Divulga no próprio dia.</b> A divulgação mais eficaz é a que se faz no momento do evento, por promotores que explicam a ideia.
+71fe59478c	Divulgação que funciona
+879f0b1bef	Canal
+4cf1b54b00	Dicas
+e983c2773d	Cartazes e folhetos
+3cc23dd056	Curtos, vistosos, com o local e a hora, e um código QR para o catálogo. Coloca-os onde os teus leitores já estão.
+7e89cf439c	Redes sociais
+aaf46b5533	Anuncia uma semana antes e na véspera. Mostra a cara dos livros que aceitaram aparecer e cita um título do catálogo.
+31180a4437	Media locais e parceiros
+6be18e017a	Envia uma nota de imprensa curta a jornais, rádios locais e newsletters municipais. Pede aos parceiros que a partilhem.
+7066a52086	No próprio dia
+4c92afd823	Os promotores convidam quem passa. Setas de papel, sinalética, um roll up e abraços grátis atraem as pessoas.
+24cd90aee4	Divulgação divertida
+c606d6af7f	A divulgação tem de ser original, atrativa e divertida. Exemplos que funcionam: flash mobs, abraços grátis, setas de papel ou setas humanas a apontar para a biblioteca, um cartaz com uma pergunta, pinturas faciais para as crianças enquanto os pais leem e um aviso a giz no passeio.
+7d79ed5a15	Receber os leitores
+a06a85df6e	Os leitores chegam muitas vezes nervosos: não sabem o que lhes vão pedir. Um bibliotecário simpático, uma explicação clara das regras e uma primeira sugestão de livro podem transformar a hesitação em curiosidade. Sugere alguns títulos que combinem com os seus interesses e diz-lhes que podem mudar de ideias.
+e023048876	Atividades para quem não está a ler
+3469b2100e	Num evento longo, nem toda a gente está a ler ou a ser lida ao mesmo tempo. Planeia algo para os restantes: jogos com crianças, divulgação, vídeos curtos, um canto de reflexão ou uma parede onde os leitores podem deixar uma mensagem. Na Eurolibrary, os participantes que não eram livros dinamizavam jogos, convidavam quem passava e filmavam vídeos curtos, por isso todos tinham um papel.
+476ba34da3	«Uma experiência humana poderosa de ligação, crescimento e vulnerabilidade partilhada.»
+040001e69f	Prepara os bibliotecários e ensaiem um empréstimo completo.
+41a2f54c41	Convida pessoalmente e divulga no próprio dia: os promotores enchem a biblioteca.
+3709b6c212	Dá um papel a todos, incluindo a quem não está a ler.
+a40a8c9d3f	Capítulo 9
+a323ec4ff0	Este capítulo descreve o modelo que seguimos em cada uma das cinco mobilidades da Eurolibrary. Podes usá-lo tal como está para um intercâmbio de vários dias, ou aproveitar partes para um único evento.
+8c3ba3b67e	Calendário de preparação
+769bb19e61	Quando
+97211a8888	O quê
+4f15d24826	3 semanas antes
+0655a7fb13	<b>Reunião com todo o grupo</b> (60 a 90 minutos). Quebra-gelos, o projeto, o método da Biblioteca Humana e os seus papéis, o programa e a logística. Divisão em equipas nacionais, que combinam a data da sua reunião.
+bf721ef56b	Organização de acolhimento
+3bfcc0d2d1	2 semanas antes
+644491968c	<b>Reunião do grupo nacional</b> (1 a 2 horas, online ou presencial). Aprofundar o método, a ética e a estrutura da história. Ajudar cada participante a escolher uma história e a definir limites emocionais. Partilhar rascunhos e dar feedback entre pares.
+fc9b30438f	Organizações de envio
+efb33729dd	1 semana antes
+3f642b691f	<b>Entrega das histórias.</b> Cada organização reúne títulos e descrições curtas. A organização de acolhimento monta o catálogo, digital com um código QR e com algumas cópias impressas.
+006d7174e2	Organizações de acolhimento e de envio
+9af73e9ca5	Durante a mobilidade
+987b9ced08	Dia
+fe7f55b8bf	Foco
+dc3decbb93	Pormenores
+1d3921b314	Dia 1
+2ee19d24a9	Quebrar o gelo e criar equipa
+88cfb7aa45	Jogos de nomes, jogos de movimento, atividades sobre valores e de confiança. O grupo constrói os seus acordos: respeito, confidencialidade, pontualidade e apoio. Formam-se pequenos grupos internacionais de quatro ou cinco, a família do projeto. Uma visão geral da semana.
+90000e2aac	Dias 2 a 5
+45a285b5b7	O núcleo do projeto
+ce10c3127d	Pelo menos quatro Bibliotecas Humanas, em praças, escolas, bibliotecas, centros comunitários ou outros espaços públicos, organizadas com locais e parceiros locais. Em paralelo, gravações do podcast, redes sociais e apoio audiovisual.
+1e343505d0	Dia 6
+411d6f4d19	Reflexão, avaliação e encerramento
+9a81ac3d6c	Reflexão coletiva, uma breve apresentação do Youthpass, formulários de avaliação, ideias para a próxima mobilidade. A equipa verifica as listas de presenças e as gravações.
+36ecc7ea20	Cinco mobilidades, cinco cenários
+46b005909e	Capítulo
+79b6394930	Onde e como
+a797e30923	Tema
+6626f92268	Bulgária, 23 a 30 de junho de 2025. Mais de 500 km de comboio.
+da86aae716	Espanha, 26 de julho a 2 de agosto de 2025. A pé, mais de 20 km por dia.
+18c9801c5a	Países Baixos, 1 a 8 de setembro de 2025. Mais de 150 km de bicicleta.
+a46fd6b1d4	Grécia, 2 a 9 de outubro de 2025. Ferries por três ilhas das Cíclades.
+6d31bdad09	Portugal, 2 a 9 de novembro de 2025. Uma viagem de autocaravana.
+965a11d7a8	O que repetiríamos
+187a49315f	Começar com quebra-gelos e acordos de grupo antes da primeira biblioteca.
+74b67dfcbb	Fechar o catálogo uma semana antes do evento.
+1e2dae3de3	Deixar os participantes rodar entre livro, bibliotecário e promotor.
+61b0c0fde2	Escolher locais onde as pessoas já se juntam e fazer parceria com escolas locais.
+aa0a76b6b5	O que mudaríamos
+aeedb78b8f	Planear menos deslocações e mais descanso. Na Grécia os participantes sugeriram menos mudanças de ilha ou mais tempo para recuperar.
+b9bf93c553	Ter um plano B para o tempo, sobretudo em praças e em percursos de bicicleta ou ferry.
+946f0ff4c6	Explicar mais cedo aos parceiros locais o que os leitores vão viver.
+a200234f88	Três semanas, duas semanas, uma semana: todo o grupo, equipas nacionais, catálogo.
+4642eaadc0	O primeiro dia é para o grupo, do segundo ao quinto para as bibliotecas, o sexto para a reflexão.
+1a0c5ee3d3	O tempo, o descanso e avisar cedo os parceiros foram as nossas principais lições.
+51878d23f8	Capítulo 10
+ae5c3c8972	Parte 3 · Conduzir
+232146d472	O dia chegou. Este capítulo dá-te um alinhamento, os papéis durante o evento e um guia curto para os momentos que costumam correr mal.
+abdc340145	Alinhamento de uma biblioteca de três horas
+6c82e6dd86	Hora
+3157564dbe	3 horas antes
+ff7fcc913b	Montar as três zonas, decorar, começar a divulgação à volta do local. Última reunião da equipa.
+30c8410356	1 hora antes
+4d18b59711	Os livros chegam e conhecem os bibliotecários. Verificação do catálogo. Briefing: papéis, sinais e o plano B.
+9957de773f	15 min antes
+03d7ae826e	A receção abre. Os promotores ocupam os seus lugares. Os livros instalam-se na estante.
+894e746177	Abertura
+ded8ec6f81	A biblioteca abre. O bibliotecário dá umas breves boas-vindas aos primeiros leitores.
+d50985d564	A cada 20 a 30 min
+d6e17c5920	Uma nova ronda de empréstimos. Os livros descansam entre rondas.
+fa1b411494	Aos 90 min
+b169cc1784	Pausa curta. Água, petiscos e ver como se sentem os livros.
+4f5dc6d49f	Às 2 h 30
+0489a25d2e	Último aviso para empréstimos. Lembra os leitores de deixarem o formulário de avaliação.
+1e9e583846	Às 3 h
+36b9959873	Fecho. Agradecer a todos. Balanço curto com livros e bibliotecários.
+79ba5e1b3f	Depois
+6f11817dd3	Arrumar, recolher os formulários e o registo de empréstimos, e agradecer ao local.
+a93d5904e4	Papéis durante o evento
+c3f104d136	Papel
+97e44e07f8	Tarefas principais no dia
+96a3d1c6ec	Bibliotecário da receção
+9edaae9f10	Recebe os leitores, explica as regras, entrega o catálogo e a folha de inscrições, indica o percurso.
+66934ae5e5	Bibliotecário de sala
+7983a31194	Chama o livro, apresenta, controla o tempo do empréstimo, vigia as mesas de leitura.
+6288b0c844	Guardião dos livros
+d04abacaa1	Fica na estante, recebe os livros que regressam, oferece água e um momento de calma.
+cbca297d82	Convida quem passa, distribui folhetos, responde a perguntas e encaminha as pessoas para a receção.
+80fd4346a6	Fica perto da receção e intervém quando é preciso uma língua.
+0cf151e08e	Fotógrafo
+ad2e701871	Só fotografa quem deu autorização. Respeita as mesas de leitura.
+ea722bd370	Quando algo corre mal
+30f6fed844	Situação
+779b1d581e	O que fazer
+1112004f86	Chegam poucos leitores
+a9166d80f7	Manda os promotores para a rua, aproxima a receção da rua, convida pessoalmente. Não apresses os leitores.
+8594799312	Demasiados leitores ao mesmo tempo
+7079c17a3f	Cria uma fila com senhas, oferece uma conversa rápida com o bibliotecário enquanto esperam e abre uma segunda receção, se possível.
+019f74238f	Um leitor pergunta algo demasiado pessoal
+f9c99a1456	O livro pode recusar. O bibliotecário intervém, agradece ao leitor e oferece-lhe outro livro.
+f7e6fb0adc	Um leitor começa a discutir ou a pregar
+5828585154	O bibliotecário termina o empréstimo com educação e lembra ao leitor que o objetivo é ouvir. Se for preciso, acompanha-o à saída.
+e93735cc70	Um livro emociona-se
+f9859be564	Pausa, oferece água e o canto calmo. Não o pressiones a continuar. Chama o guardião dos livros.
+82086bd589	Chuva, vento ou calor
+1a39028985	Passa ao plano B. Protege primeiro a estante. Mantém secos os catálogos em papel.
+15b378e93a	Ruído
+bd941f5efc	Afasta as mesas do ruído, usa uma sala mais calma ou encurta os empréstimos.
+a7703bd8b9	Problemas técnicos
+e97d30ea8e	Tem cópias em papel do catálogo e das regras.
+06ca8280c8	Monta três horas antes, reúne a equipa uma hora antes e abre à hora.
+1a740bc3b7	Controla o tempo de cada empréstimo, deixa os livros descansar e mantém um registo.
+fb00c8f008	Tem uma resposta pronta para os problemas habituais: o tempo, o ruído, um leitor difícil.
+5c8f725d32	Capítulo 11
+4bb0bc5e05	Ferramentas pequenas e concretas fazem uma grande diferença. Neste capítulo encontras atividades para criar grupo, uma forma de fazer o balanço e perguntas de apoio para os leitores.
+4a4ed629ad	Quebra-gelos para a equipa
+81c0d915fa	Atividade
+1dd6a17cb4	Como funciona
+4efcd94670	Nome e gesto
+7f8ec001f1	Em círculo, cada pessoa diz o seu nome e faz um gesto. O grupo repete.
+7fc26d5cba	Quatro cantos
+e63036203a	Os cantos da sala representam quatro respostas a uma pergunta como «Que tipo de viajante és?». As pessoas movem-se e conversam com o seu canto.
+ec4fe71907	Terreno comum
+76585d002b	A pares, encontrem três coisas em comum que não sejam óbvias. Partilhem-nas com o grupo.
+93f50c7d88	Levanta-te se
+6531f0e46b	Quem facilita lê afirmações. As pessoas levantam-se se concordarem. Silêncio, e depois uma breve reflexão.
+1f466f1228	Círculos de histórias
+08ab615836	Em grupos de quatro, cada pessoa conta uma história de um minuto sobre um tema. Os outros só escutam.
+a298ca8693	Caminhada de confiança
+ffa962f351	A pares, uma pessoa guia a outra, de olhos fechados, pelo local. Troquem. Falem sobre confiança.
+a4416fe2fd	Começa cada mobilidade ou formação combinando em conjunto as regras do grupo. Escreve-as num cartaz e mantém-nas à vista. O anexo A9 tem um modelo. Incluímos sempre respeito, confidencialidade, pontualidade e apoio.
+fea5357166	Grupos de reflexão
+faf4016cd7	Forma no primeiro dia grupos pequenos e mistos de quatro ou cinco pessoas e mantém-nos durante todo o projeto. Reúnem-se todas as noites durante vinte minutos. Alternem quem guia a conversa e mantenham as mesmas perguntas simples.
+6f08ac428f	Perguntas para o grupo de reflexão diário
+af2553e1a8	O que vi, ouvi ou senti hoje?
+2797ba678d	O que me surpreendeu?
+fb3604fd4d	O que foi difícil e o que ajudou?
+ccbc9c65e8	O que quero lembrar e o que quero deixar ir?
+f8c90b187b	De que preciso amanhã?
+1012e2e1a5	Balanço com os livros
+7c9b34ff13	Depois de cada evento, dá aos livros dez a quinze minutos com um bibliotecário. Pergunta como se sentiram e se alguma coisa precisa de acompanhamento.
+8580d7c614	Como foi a experiência para ti?
+0456b0cef1	Há alguma conversa de que queiras falar?
+5ea56fe0f2	Como te sentiste quando disseste não, ou quando quiseste dizer?
+2bf172a82a	O que te ajudaria da próxima vez?
+5a86d65417	Perguntas de apoio para os leitores
+5316e51b7a	Alguns leitores não sabem o que perguntar. Disponibiliza na receção um cartão com perguntas abertas que ajudem:
+61405db6d2	O que gostarias que as pessoas soubessem sobre ti?
+6eef6f9794	Qual foi o momento mais difícil, e o que ajudou?
+ece15f5614	O que costumam as pessoas pensar de ti? Qual é a realidade?
+13ad94045e	O que aprendeste com esta experiência?
+830c280e20	O que dirias a alguém que está a passar pelo mesmo?
+ad8267417f	«Foi uma viagem divertida e dinâmica, centrada na ligação.»
+7cc94a7309	Primeiro cria grupo, com quebra-gelos e acordos partilhados.
+e3b52fa59d	Reúnam-se todos os dias em pequenos grupos de reflexão.
+5402550cde	Faz sempre um balanço com os livros depois de um evento.
+bfe3b92a20	Capítulo 12
+69867dde44	Parte 4 · Avaliar e partilhar
+44ad8ed39a	Uma Biblioteca Humana muda mentalidades em silêncio. Arranja forma de o ver, de melhorar e de mostrar a financiadores, parceiros e à comunidade o que aconteceu.
+7a9571ac50	Decide o que medir
+ba573964a6	Aspeto
+4b496982b5	O que perguntar
+0c81abc87b	Como
+74d2f1bb8c	Participação
+0f0421406e	Quantos empréstimos, leitores e livros houve?
+764ccff6f9	O registo de empréstimos (anexo A11) e a folha de inscrições.
+83a82046d4	Experiência dos leitores
+0d93a66309	Os leitores aprenderam algo novo? A sua visão mudou?
+cfd9d45719	Um formulário curto para leitores (anexo A12).
+d84f502b58	Experiência dos livros
+983c184038	Os livros sentiram-se seguros, ouvidos e respeitados?
+c1592f39c8	Um balanço e um formulário curto (anexo A13).
+6e99c1d3b1	Organização
+893607018d	O que funcionou, o que mudar?
+f4b8faa8e1	Uma reflexão da equipa no fim do evento.
+f38263319f	Alcance
+2ea80a3ee4	Quem soube do evento?
+0bb5054114	Visualizações nas redes, imprensa local, inscrições na newsletter.
+ecf28dbcc3	Recolhe de forma simples
+3a36403b5a	Faz formulários curtos, de cinco a sete perguntas, e deixa as pessoas responder em papel ou com um código QR.
+45bf94e851	Pede consentimento antes de recolher emails e diz o que vais fazer com eles.
+2df9af90b8	Conta o que puderes: empréstimos por livro, empréstimos por hora, leitores por evento.
+1b77acff60	Recolhe citações curtas, com autorização e assinadas com o primeiro nome, para ilustrar os resultados.
+8d82f6a745	Analisa e relata
+e778c92426	Não esperes. Numa semana, passa os dados para uma folha de cálculo simples, leiam juntos as respostas abertas e anotem três coisas que funcionaram e três a mudar. Partilha os resultados com a tua equipa, os parceiros e os livros. Para um primeiro relatório chega um resumo de uma página. O anexo A12 inclui um conjunto curto de perguntas que podes adaptar.
+6ef502c232	Dos nossos resultados
+32d9844247	Os participantes das mobilidades da Eurolibrary avaliaram a experiência entre 4,2 e 5,0 em 5 nos formulários. Destacaram as Bibliotecas Humanas como a atividade preferida, a amizade e a sensação de serem ouvidos. Pediram também mais tempo para descansar entre deslocações. Estes números são agregados a partir dos formulários de cada capítulo e mostram uma tendência, não uma avaliação rigorosa.
+abd5d661a2	Fecha o ciclo
+c5d4bdf9bf	Agradece aos livros, leitores, locais e parceiros, pessoalmente e online.
+34168f2519	Mostra aos leitores o que mudou graças à sua avaliação.
+a87f2f92cb	Convida leitores e livros para o próximo evento.
+731b28f0bb	Decide o que medir antes do evento e faz formulários curtos.
+fa7f9e798f	Conta os empréstimos, recolhe citações com autorização e leiam em equipa as respostas abertas.
+e43edbd9ea	Agradece, partilha e mostra o que mudou graças às avaliações.
+d4b439a784	Capítulo 13
+550633eb67	Uma Biblioteca Humana dura algumas horas, mas as histórias podem durar mais. A Eurolibrary gravou as histórias dos participantes como uma série de podcast, People of EU, para chegarem a quem não pôde estar presente.
+fc649c8a37	Porquê gravar
+3ffd51555d	Uma história gravada chega a pessoas para lá do local e dá aos livros uma voz duradoura, nas suas próprias palavras.
+f6ab6333b4	Uma sala calma com móveis estofados. Evita o eco, o trânsito e o ruído do ar condicionado.
+dd9cf8009a	Um microfone razoável e auscultadores (para começar, basta um telemóvel com um microfone de lapela), e uma pessoa que trate da parte técnica para quem fala se concentrar na história.
+9735513553	Sessões de quinze a vinte minutos por história, com uma folha de inscrição.
+f28018282c	Um formulário de consentimento escrito, assinado antes da gravação (anexo A14).
+6fdcf54086	Grava com cuidado
+197b8cad68	Dá as perguntas antecipadamente a quem vai falar e deixa-o mudar ou saltar qualquer uma.
+e2da43ec6e	Não forces uma história dramática. Curta e honesta é melhor do que longa e ensaiada.
+369fbb3fd2	Deixa as pessoas ouvir a gravação e pedir alterações antes da publicação.
+f4749e0bae	Combinem como querem ser identificadas: primeiro nome, alcunha ou anónimo.
+0a58a8aab3	Edita e publica
+01376f89fa	Edita pouco: tira as pausas longas e o ruído e mantém a voz de quem fala. Acrescenta um título claro e uma descrição curta, uma única frase sobre o tema da história. Publica nas plataformas que o teu público usa e avisa os livros de quando e onde está disponível. A série People of EU está no Spotify e pode ser incorporada num site.
+1669bf4042	Um formato que funcionou
+0f44003ad7	Cada episódio de People of EU é uma história curta, de três a dez minutos, contada por quem a viveu, com um título curto e uma descrição de uma frase que começa por «Uma história sobre».
+2f5bea8a8d	Capítulo 14
+0202b3da93	Parte do que aprendemos cabe numa página. Eis o que diríamos a nós próprios antes da primeira Biblioteca Humana, e as respostas às perguntas que os organizadores mais fazem.
+c5a45229aa	Dez lições
+078e016331	<b>Começa pequeno e faz bem.</b> Seis livros e um bibliotecário por cada três ou quatro livros chegam para um bom primeiro evento.
+90c9ceeec6	<b>Prepara os livros.</b> O tempo dedicado às histórias, aos limites e às sinopses compensa durante o evento.
+fa434fbc86	<b>Torna a segurança visível.</b> Regras num cartaz, um bibliotecário à vista e um canto calmo.
+7e2da630e6	<b>Primeiro cria grupo.</b> Os quebra-gelos e os acordos do primeiro dia melhoraram todas as Bibliotecas Humanas.
+e61ad0d34a	<b>Vai onde as pessoas já estão.</b> Praças à hora certa, escolas no intervalo, uma esplanada.
+a314c1adf7	<b>Divulga no próprio dia.</b> Os cartazes ajudam, mas um promotor que explica a ideia enche a biblioteca.
+ec19341f08	<b>Dá um papel a todos.</b> Livros, bibliotecários, promotores, quem filma: ninguém se deve sentir espetador.
+e4fcc55ff2	<b>Tem um plano B.</b> O tempo e o ruído são os suspeitos do costume.
+3759f638af	<b>Descansa.</b> Livros e bibliotecários precisam de pausas e de um balanço.
+8dd7d0cabf	<b>Dá seguimento.</b> Agradece, partilha e mostra o que mudou.
+af90cef809	Perguntas frequentes
+57c576727d	Pelo menos seis para uma biblioteca pequena, para os leitores poderem escolher a sério. Com mais livros, cada um tem tempo para descansar entre empréstimos.
+d59a55d9c6	E se não vier ninguém?
+066f313956	Manda os promotores para a rua, aproxima a receção da rua, convida as pessoas pessoalmente e tem paciência. Alguns bons empréstimos valem mais do que muitos à pressa.
+adec7af68e	Podemos organizar uma numa escola?
+c7859844f2	Sim. A Eurolibrary fez sessões em escolas locais, onde os alunos ouviram histórias de quem as viveu. Combinem o formato com os professores, mantenham os grupos pequenos e tenham sempre um bibliotecário por perto.
+4ecd5e0391	Escolhe uma língua comum para o evento. Se um livro e um leitor não partilharem nenhuma, ou se um deles for surdo, chama um dicionário.
+52744ba700	Podemos gravar ou fotografar?
+e260d53576	Só com o consentimento de todas as pessoas que aparecem ou falam. Nunca graves um empréstimo sem o acordo das duas pessoas.
+cd2996f6bc	Podemos usar o nome Human Library?
+86618e2d52	A Human Library Organisation partilha recursos e orientações em humanlibrary.org. Consulta as recomendações sobre como apresentar o teu evento antes de o anunciares.
+f0a16c6acc	«A amizade ficou e a ligação que tivemos foi inacreditável.»
+db58c921b9	Anexos
+f9ac677b7d	Materiais e recursos
+cce9c81510	Dezassete páginas prontas a usar para organizadores, e uma lista de recursos. Imprime-as tal como estão, ou copia-as e adapta-as ao teu evento, à tua língua e ao teu público.
+567cd63fc3	<b>A1</b>Lista de planeamento
+af1b37d7d0	<b>A2</b>Guião do evento
+17f6916d13	<b>A3</b>Chamada de livros
+a088f1fe1c	<b>A4</b>Ficha do livro
+c8eb7336ef	<b>A5</b>Folha para escrever a sinopse
+a5e655618e	<b>A6</b>Programa de formação para livros
+f265b2b89a	<b>A7</b>Modelo de catálogo
+e1c54f2c38	<b>A8</b>Guião de boas-vindas do bibliotecário
+8ebacc691d	<b>A9</b>Acordos de grupo
+7e16595ce3	<b>A10</b>Cartão de inscrição do leitor
+e574f42320	<b>A11</b>Registo de empréstimos
+fa3510a42d	<b>A12</b>Formulário de avaliação do leitor
+23f76cb0e8	<b>A13</b>Formulário de balanço do livro
+e5309e80a8	<b>A14</b>Modelos de consentimento
+6c55aeb46e	<b>A15</b>Matriz de riscos e contingências
+af0395a4ae	<b>A16</b>Lista de orçamento
+3e4b23214e	<b>A17</b>Kit de divulgação
+036da5546e	<b>R</b>Recursos e glossário
+89a604c87f	Como adaptá-los
+53666d431f	Substitui o texto entre parênteses retos, acrescenta o teu logótipo e os teus contactos, e pede à tua organização que reveja os textos de consentimento para o teu país. Mantém a ordem e a estrutura, que vêm do que funcionou para nós.
+d086441c41	Anexo A1
+3fe452424e	Usa-a como lista principal. Dá a cada tarefa um responsável e uma data.
+7bb0ddf922	Tarefa
+89ff31225c	Responsável
+e9b450d14b	Feito
+330005a34b	Reunião com todo o grupo: quebra-gelos, o método e a logística
+ed47d2c910	Escolher os locais e pedir autorização
+2196661c40	Decidir se os eventos são abertos ou por convite
+a6593141a3	Reuniões de equipa: ética, estrutura da história, limites
+6f4c41eea1	Formar os grupos de trabalho: livros, bibliotecários, promotores, dicionários
+3e58263bc2	Reunir títulos e sinopses curtas; montar o catálogo
+d68f47ec94	Imprimir catálogo, sinalética, cartazes, crachás; preparar o código QR
+771cdfeacc	Formar livros e bibliotecários
+890a3b921a	Na véspera
+f5d2811dc1	Divulgar online e em listas de email; fazer um ensaio geral
+33b0ca6c4e	Juntar os materiais; organizar petiscos e bebidas
+21413b561a	3 horas antes
+9b47db9fef	Montar os três espaços; começar a divulgação; última reunião de equipa
+29d05c54d5	Confirmar os consentimentos para fotos e para recolher emails
+8106d4a55f	Inscrever leitores, controlar o tempo, manter o registo de empréstimos, deixar os livros descansar
+eec2d86b6e	Agradecer a todos; recolher avaliações; partilhar fotos e podcasts
+798039f0de	Registar o que funcionou e o que mudar
+f0e52453b5	Anexo A2
+271cbdb095	Imprime um por evento e mantém-no na receção.
+ad8919ace0	Evento
+eb9a4bc1c0	Data
+67cd4061d5	Local
+6117e11816	Horário
+7d0249dafd	Bibliotecário responsável
+77064d5265	Telefone
+70440046a3	Notas
+d22870ee33	Montar as três zonas
+1ade177a9d	Os livros chegam e recebem indicações
+2ffa98f62c	A receção abre
+0829322732	1.ª ronda de empréstimos
+7bdb3cf6fa	2.ª ronda de empréstimos
+7c9d6bf311	Pausa
+8310df8ecb	3.ª ronda de empréstimos
+82544c7354	Último aviso
+3bc194695d	Fecho e balanço
+09682f99cb	Plano B
+61689486e9	Contactos de emergência
+8cb25d6686	Anexo A3
+5068b195fe	Um texto que podes copiar para um email, um cartaz ou uma publicação nas redes sociais.
+7d1cd10c3d	Tens uma história para contar?
+89961df163	Estamos a organizar uma Biblioteca Humana a [data] em [local]. Numa Biblioteca Humana as pessoas são os livros, e os visitantes requisitam-nas para uma conversa de cerca de vinte minutos. Procuramos [número] pessoas dispostas a partilhar uma parte da sua vida que os outros costumam julgar ou interpretar mal.
+72540c6efc	Não precisas de saber falar em público. Tu decides o que partilhas, e podes dizer não a qualquer pergunta e parar uma conversa a qualquer momento. Vamos dar-te formação, ajudar-te a escrever uma sinopse curta e estar contigo do princípio ao fim.
+cd424b2331	<b>O que oferecemos:</b> formação, apoio, um balanço no fim e um espaço para seres ouvido.<br><b>O que pedimos:</b> uma conversa honesta sobre a tua própria experiência e cerca de duas horas do teu tempo a [data].
+e0c4bab78d	<b>Para participar:</b> escreve para [email] até [data] com algumas linhas sobre a história que gostarias de partilhar.
+fc2d7a08f1	Indica o tema, se a biblioteca tiver um.
+01479eaef2	Diz o que implica e o que não se espera.
+50c908f2eb	Deixa claro que a participação é voluntária e confidencial.
+f5463e631f	Convida diretamente as pessoas que achas que podem ter interesse.
+f1787e522d	Anexo A4
+5ee7343aca	Para os livros preencherem antes de serem aceites. É confidencial.
+ae22875119	Contacto (email ou telefone)
+828fd62dd4	Título da história, se já o tiveres
+257e7a3d5a	Em poucas linhas, o que gostarias de partilhar?
+081fe0ac57	Há alguma coisa de que não gostarias de falar?
+68cfcfc2da	Precisas de alguma coisa para te sentires à vontade (língua, pausas calmas, acessibilidade)?
+47368fc476	Confirmo que
+bfcc5eddcd	Participo voluntariamente e entendo que posso dizer não a qualquer pergunta e parar uma conversa a qualquer momento.
+5f49d69d2e	Vou partilhar apenas a minha própria história, na primeira pessoa.
+ae168c7c3d	Li e compreendi as regras da biblioteca.
+2f32be1dc7	Assinatura
+d6aafb4144	Anexo A5
+9882beaf7b	Escreve o título e uma sinopse entre 50 e 150 palavras. Curta e honesta.
+5af731cb03	Título provisório
+f987c62fa8	Pensa nisto
+acf581e204	Como te defines? O que dizem os outros sobre ti?
+9150469403	Que desafios tiveste de superar?
+3b50563b37	O que fizeste de surpreendente?
+bd1889db65	A tua sinopse (50 a 150 palavras)
+9b9d2b891e	Verifica: está na primeira pessoa, desperta curiosidade, não conta a história toda, não culpa ninguém e não te rotula.
+c2e2bf92e6	Anexo A6
+30fb58e371	Uma sessão de duas horas a fazer uma a duas semanas antes do evento.
+88306943fe	Método
+1ec3b5286a	Boas-vindas e expectativas
+ab73ebae56	Círculo, nome e uma palavra sobre como te sentes
+47bec61b15	Flipchart
+619cae0f45	O método e as regras
+363d06e239	Apresentação curta, perguntas
+55bd87ebaa	Cartaz das regras
+0b8cde7c05	Praticar frases a pares: «Prefiro não ir por aí.»
+d4610f7dd0	Cartões com frases
+3b6e0bf9d8	A pares, escolher uma parte da vida com as perguntas do anexo A5
+d0a4055f42	Folha A5
+2ee98e9678	Contá-la, ouvir perguntas
+69d0832f09	Trios: história de cinco minutos, três perguntas honestas, feedback
+9d9cec22f3	Temporizador
+b47ee372c9	Escrita individual e depois leitura em voz alta a um colega
+617c8a9610	Fecho e cuidado
+a73ce9a720	Como contactar a equipa, o balanço, o canto calmo
+b0dd615cbb	Contactos
+8b323ef276	Notas para quem facilita
+d51efe4819	Deixa claro que ninguém tem de contar uma história que não esteja pronto para contar.
+9f517e79d3	Dá às pessoas a opção de participar em silêncio ou de passar.
+f7c65dad4b	Atenção à energia: encurta os exercícios se o grupo estiver cansado.
+b2d84a5845	Fecha com uma ronda: uma coisa que levo comigo.
+14c1aa8ef0	Anexo A7
+2fc07ef096	Uma entrada por livro. Substitui o texto de exemplo pelo título e pela sinopse de cada livro.
+7b458f0824	Título do livro
+2b94f85761	Uma sinopse curta de 50 a 150 palavras na primeira pessoa, escrita pelo livro. Convida os leitores a saber mais sem contar a história toda.
+5d4d71baa3	Língua: inglês &middot; Disponível: todo o dia
+a90518b06a	Língua: inglês &middot; Disponível: a partir das 11:00
+98e6738ee4	Língua: inglês e [língua] &middot; Disponível: todo o dia
+eca4ec68e8	Verificação do catálogo
+af3e5d0158	Cada entrada tem um título e uma sinopse aprovada pelo livro.
+2aa32ec454	Sem rótulos nem categorias que reduzam uma pessoa a um grupo.
+6e1e5f7cb4	A mesma ordem na versão impressa e na digital.
+50beca5c30	Um código QR em cada cópia impressa.
+ff534d0884	Uma nota no topo com as regras da biblioteca.
+dab02dfb67	Uma forma de assinalar os livros que não estão disponíveis.
+3d9244ce7f	Anexo A8
+b0c0ae98c5	Lê, adapta e di-lo pelas tuas palavras.
+83c2b6c9e3	Bem-vindo à Biblioteca Humana
+edb33b5b29	Olá e bem-vindo. Nesta biblioteca os livros são pessoas. Cada um tem um título e uma descrição curta neste catálogo. Escolhes um livro e requisita-lo para uma conversa de cerca de vinte minutos.
+2faa28b9e3	<b>As regras são simples.</b> Podes fazer perguntas honestas, e o livro decide o que responder. Um livro pode saltar qualquer pergunta e terminar o empréstimo a qualquer momento. Escuta com curiosidade, sem julgar. O que se diz à mesa fica à mesa. Pedimos-te que não tires fotos nem graves a conversa. Avisamos-te quando o tempo acabar.
+7bb4f1a907	Queres inscrever-te aqui? Depois dá uma vista de olhos ao catálogo e diz-me que história gostavas de ler. Se não tiveres a certeza, ajudo-te a escolher com todo o gosto.
+4b0af00e87	Apresentar um livro e um leitor
+0a01633dce	[Nome do leitor], este é o [nome do livro], que partilha a história «[Título]». [Livro], este é o [leitor], que gostava de ouvir a tua história. Têm cerca de vinte minutos. Aviso-vos quando faltarem cinco minutos. Se precisarem de alguma coisa, façam-me sinal.
+880946d961	Quando o tempo acaba
+f87971cde6	Desculpem interromper, mas o tempo acabou. [Leitor], queres agradecer ao [livro]? [Livro], obrigado. Passem pela receção para nos dizer como correu, ou escolham outro livro.
+4790e594c4	Anexo A9
+992249024d	Construam-nos com o grupo no primeiro dia. Escrevam-nos num cartaz e mantenham-nos à vista.
+b1d211306c	Os nossos acordos
+acedea1d9c	<b>Respeito.</b> Ouvimo-nos sem interromper nem julgar.
+37f7ca5004	<b>Confidencialidade.</b> O que se partilha aqui fica aqui, salvo se a pessoa disser o contrário.
+2ed24e3296	<b>Pontualidade.</b> Começamos e acabamos a horas. O nosso tempo é um presente para o grupo.
+341541e714	<b>Apoio.</b> Cuidamos uns dos outros e pedimos ajuda quando precisamos.
+5b87170261	<b>O direito de passar.</b> Todos podem dizer não, ou fazer uma pausa, sem explicar.
+de9cf53cd9	<b>Curiosidade.</b> Perguntamos para compreender, não para provar que alguém está errado.
+b0898a2d79	Os nossos próprios acordos
+53822489fe	Como usá-los
+e929b2dfab	Lê-os em voz alta no primeiro dia e pergunta se alguém quer acrescentar alguma coisa.
+28caa8a983	Pede a cada pessoa que diga sim à sua maneira: uma palavra, um aceno ou uma assinatura.
+4c2d6ebe7a	Volta a eles quando o grupo estiver cansado ou surgirem tensões.
+f90086e3c4	Mantém-nos na parede do local durante os eventos.
+0885fc5b62	Anexo A10
+f5072a8408	Imprime um por leitor, ou transforma-o num formulário com QR.
+3746e05c67	Lê as regras e assina em baixo para requisitar um livro.
+b95d53f3d3	Vou ouvir com curiosidade e respeito.
+ead9282fb9	Entendo que um livro pode recusar qualquer pergunta e terminar o empréstimo.
+3276ddf633	Não vou gravar, fotografar nem partilhar o que ouvir sem autorização.
+1ba3e70fa5	O que se diz à mesa fica à mesa.
+f6ad7e2b00	Vou devolver o livro com cortesia e amabilidade.
+ebe5161542	Opcional: gostaria de receber notícias de próximos eventos neste email. Aceito que seja usado só para este fim e sei que posso retirar o consentimento a qualquer momento.
+c897092361	Guarda os cartões
+da9e437c0e	Guarda os cartões em segurança, partilha-os só com a equipa e destrói-os depois do evento, a não ser que as pessoas tenham aceitado ser contactadas.
+bb0e5d9418	Anexo A11
+7d0c2ee85b	Mantém um na receção. Ajuda a equilibrar os empréstimos e a fazer o relatório.
+e7f2a7ff32	Leitor(es)
+0424f6e702	Mesa
+0dc6b95e14	Duração (min)
+4dc84dfd8e	No fim do dia: total de empréstimos ______ &nbsp; leitores ______ &nbsp; livros ______ &nbsp; o mais requisitado ______
+255ea94008	Anexo A12
+cd7141a820	Curto. Cinco a sete perguntas chegam.
+fec79e9254	Fala-nos da tua conversa
+32369054f4	1. Como foi a experiência?&nbsp;&nbsp; &#9734; &#9734; &#9734; &#9734; &#9734;
+6680ba3063	2. Aprendeste algo novo? &nbsp;&nbsp; &#9744; Muito &nbsp; &#9744; Alguma coisa &nbsp; &#9744; Nem por isso
+f0843c0d8f	3. A tua visão sobre algo mudou? &nbsp;&nbsp; &#9744; Sim &nbsp; &#9744; Um pouco &nbsp; &#9744; Não
+fcb5061a20	4. Sentiste-te respeitado e seguro? &nbsp;&nbsp; &#9744; Sim &nbsp; &#9744; Quase sempre &nbsp; &#9744; Não
+0fb9340a5d	5. O que vais lembrar da tua conversa?
+3269b32532	6. O que mudarias?
+15d66667eb	7. Virias a outra Biblioteca Humana? &nbsp;&nbsp; &#9744; Sim &nbsp; &#9744; Talvez &nbsp; &#9744; Não
+470c654d53	Podemos citar-te? &#9744; Sim, com o meu primeiro nome &nbsp; &#9744; Sim, anonimamente &nbsp; &#9744; Não
+1207b78718	Ler as respostas
+52cae93571	Conta as respostas às perguntas fechadas e apresenta-as em percentagens simples.
+42b9b6edee	Leiam juntos em equipa as respostas abertas e escolham três citações.
+822c515e7f	Não publiques uma citação sem autorização.
+beb9b53fcf	Regista o que vais mudar no próximo evento.
+8de9954d38	Anexo A13
+34d309c92c	Oferece-o no fim do evento, com uma conversa curta.
+475fe96645	Como foi para ti?
+0650c2bc66	1. Como te sentes depois do evento?&nbsp;&nbsp; &#9744; Ótimo &nbsp; &#9744; Bem &nbsp; &#9744; Cansado &nbsp; &#9744; Sentimentos mistos &nbsp; &#9744; Mal
+a21738919e	2. Sentiste-te seguro e respeitado? &nbsp;&nbsp; &#9744; Sempre &nbsp; &#9744; Quase sempre &nbsp; &#9744; Às vezes &nbsp; &#9744; Não
+c0421d4bd1	3. Usaste o teu direito de dizer não? &nbsp;&nbsp; &#9744; Sim &nbsp; &#9744; Não &nbsp; &#9744; Quis mas não usei
+71484e1c0a	4. Há alguma conversa de que gostarias de falar?
+b58757f1b3	5. O que te ajudou? O que te ajudaria da próxima vez?
+c75e1fe3b7	6. Gostarias de acompanhamento da equipa?
+c018fc1b06	Para o bibliotecário
+5c2ce53e23	Agradece ao livro e reconhece a sua coragem.
+32c92bef21	Pergunta como está. Escuta, sem tentar resolver.
+2c5cb7bee3	Se alguém estiver em sofrimento, não o deixes sozinho e oferece-te para o pôr em contacto com um serviço de apoio.
+fa2700a302	Regista o que for preciso mudar e partilha com a equipa.
+66f011451c	Anexo A14
+d15e8dd413	Pontos de partida para adaptares. Pede à tua organização ou a um consultor jurídico que os reveja para o teu país.
+62717b55e7	Consentimento para fotos e vídeo
+9af980d244	Aceito que [organização] me fotografe e filme em [evento] a [data], e use esse material para [fins, por exemplo o site do projeto, redes sociais e relatórios]. Entendo que posso retirar o meu consentimento a qualquer momento, escrevendo para [email], e que o material deixará então de ser usado.
+709a23220f	Nome
+31c61d7835	Para menores de 18 anos, também tem de assinar um dos pais ou o encarregado de educação: ____________________
+6fdd03a1ab	Consentimento para gravação de áudio e publicação
+49218df960	Aceito gravar a minha história para [projeto]. Entendo que posso ouvir a gravação e pedir alterações antes da publicação, que posso escolher como sou identificado e que posso retirar o meu consentimento escrevendo para [email].
+679854cbf2	Quero ser identificado: &#9744; com o meu primeiro nome &nbsp; &#9744; com uma alcunha: __________ &nbsp; &#9744; anonimamente
+2b714d6665	Consentimento para os contactos
+ea62ad1946	Aceito que [organização] use o meu email para me enviar notícias sobre [projeto] e convites para eventos. Não o partilhará com terceiros, e posso cancelar a subscrição a qualquer momento.
+ebeaff389c	Anexo A15
+95fdaa2164	Preenche-a com a tua equipa antes do evento e partilha-a.
+5a8f23f567	Risco
+ed034a4cf1	Probabilidade
+62036a7016	Impacto
+a39b9d3a47	O que fazemos
+def6428174	Poucos ou nenhuns leitores
+4eb63743a5	Um livro fica sobrecarregado
+d4415c692a	Um leitor porta-se mal
+e6c6054fd3	Um livro cancela à última hora
+f133edb79f	Ruído ou uma interrupção
+5c9a871dc6	Falha técnica
+31a603205f	Uma barreira linguística
+ce2345a376	Classifica a probabilidade e o impacto de 1 (baixo) a 3 (alto). Planeia uma resposta para cada risco com um total de 4 ou mais.
+924ffafeba	Anexo A16
+cc710be4de	Rubricas habituais para uma primeira Biblioteca Humana. Muitas podem ser gratuitas com o parceiro certo.
+ecdda59aea	Rubrica
+2352230ae4	Estimativa
+943c370127	Muitas vezes gratuito com uma escola, biblioteca ou câmara municipal
+f16eadab2a	Impressão
+10eff5c776	Catálogo, cartazes, folhetos, formulários, crachás
+d463ba829e	Sinalética e banner
+b6f71dc409	Roll up, setas de papel, números das mesas
+bed30d8182	Lanche
+85b46963e2	Café, água e petiscos para livros, bibliotecários e leitores
+f73ea7d897	Mobiliário e decoração
+62750570ee	Toalhas de papel, flipcharts, marcadores, balões
+550ae25c2e	Divulgação
+636efa5b94	Os anúncios online são opcionais. Cartazes e convites pessoais funcionam melhor
+15470fd033	Interpretação
+21dd5470c4	Dicionários, língua gestual
+0b73453e9d	Áudio e vídeo
+dee7058dd1	Microfone, auscultadores, armazenamento
+5e31748f6e	Seguro e licenças
+28488de59d	Se exigido pelo local ou pela câmara municipal
+77b4821b67	Lembranças de agradecimento
+e241a77e19	Pequenas lembranças para livros e parceiros
+6c003e19eb	Imprevistos
+7f3483f70d	Dez por cento do total
+ff16f58816	Anexo A17
+aba00a3cce	Textos que podes adaptar para cartazes, redes sociais e imprensa.
+f5263aaa8d	Texto do cartaz
+46862e6c61	<b>Requisita uma pessoa, não um livro.</b><br>Biblioteca Humana &middot; [data] &middot; [hora] &middot; [local]<br>Gratuito. Sem reserva. Vinte minutos de conversa honesta.<br>[logótipo, código QR]
+815a1de818	Publicação nas redes sociais
+cf991cf4da	O que acontece quando ouves mesmo a história de alguém? A [data], [local] abre uma Biblioteca Humana: as pessoas são os livros e podes requisitar uma para uma conversa. Vem com curiosidade, sai com uma nova perspetiva. Gratuito para todos. #BibliotecaHumana #Eurolibrary
+39bbd0197e	Nota de imprensa, primeiras linhas
+1e1e9616cb	[Organização] vai abrir uma Biblioteca Humana a [data] em [local], onde os visitantes podem requisitar uma pessoa para uma conversa de vinte minutos. Voluntários vão partilhar histórias pessoais sobre [tema], com o objetivo de desafiar o preconceito e criar empatia. O evento é gratuito e aberto a todos.
+6354d900c7	Hashtags e identificações
+c3d35bfe15	Usa uma hashtag curta para o evento e identifica os teus parceiros. Acrescenta as menções ao Erasmus+ e ao financiamento da UE se o teu evento for financiado pelo programa.
+14d65bb167	Anexo R
+0591e2257d	Onde aprender mais e onde encontrar quem pode ajudar.
+3a07195c8e	O método
+021493f340	Recurso
+01c1906f4e	O que oferece
+410e5c9ab5	A Human Library Organisation: história do método, orientações para organizadores e uma rede. Consulta as recomendações sobre o uso do nome.
+c4159e5bc4	Conselho da Europa, «Don't judge a book by its cover! The Living Library organiser's guide»
+b244a72525	Um guia detalhado para organizar uma Living Library, publicado pelo Conselho da Europa nos anos 2000. Consulta o site do Conselho da Europa para a edição mais recente.
+12d600862f	Erasmus+ e trabalho com jovens
+5513b659cb	Guia do Programa Erasmus+ e site Erasmus+ da Comissão Europeia
+52468d8da9	Regras de financiamento e prioridades para projetos como a Eurolibrary.
+c0f174619e	A ferramenta de reconhecimento da aprendizagem em projetos Erasmus+. Foi apresentada aos participantes da Eurolibrary no último dia.
+3c28088c72	As cinco mobilidades, fotos, resultados e este manual.
+8d49953f77	People of EU, no Spotify
+879f5892aa	O podcast com as histórias gravadas no projeto.
+b1f28c86dd	Fotos e vídeos das cinco mobilidades.
+7427cf697b	Glossário
+770bce19da	Termo
+19cd7d185c	Significado
+4ef9d76564	Uma pessoa que partilha uma parte da sua história com um leitor.
+d644ab8938	Uma pessoa do público que requisita um livro.
+46eec3cdd4	Quem organiza: recebe os leitores, apresenta os livros e controla o tempo.
+9cbd53c28b	Um intérprete que ajuda livro e leitor a comunicar.
+0140f04dbf	Um voluntário que convida as pessoas a entrar na biblioteca.
+5a24102340	Catálogo
+3f055e988a	A lista de livros, com um título e uma sinopse curta.
+9c74098556	Grupo de reflexão
+1f337e5a76	Um grupo pequeno e estável que se reúne para refletir sobre a experiência.
+8943ac8b96	Abre a tua própria biblioteca.
+d46b0fc8ce	Cada história a que dás espaço é um estereótipo a menos. Visita eurolibrary.eu para ver as cinco mobilidades, ouvir People of EU e acompanhar o projeto.
+0c298eb510	Este manual está publicado com a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0). Podes partilhá-lo e adaptá-lo, mesmo para fins comerciais, desde que cites a Eurolibrary e indiques as alterações. creativecommons.org/licenses/by/4.0
