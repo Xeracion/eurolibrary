@@ -1,0 +1,977 @@
+0c5eccd794	The Human Library handbook
+0db33b34cc	Eurolibrary
+d7d7e9aa11	Methodological handbook
+0bc55ea915	How to organise a Human Library with young people and local communities: the method, the preparation, the day itself and ready to use materials.
+28ad8ae8f7	First edition, 2026
+f8117e9321	Funded by the European Union
+49ea034ff7	Eurolibrary, an Erasmus+ project. Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Education and Culture Executive Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them.
+a281c3923e	CC BY 4.0
+4820c0d947	Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+99d058010d	About Eurolibrary and this handbook
+6cbe4cee02	Eurolibrary was an Erasmus+ project that took young people across five countries to build a living library made of people. Between June and November 2025, five mobilities by train, on foot, by bike, by ferry and by campervan brought together participants from Bulgaria, Greece, the Netherlands, Portugal and Spain. In each one, they ran Human Libraries with local communities, in town squares, on islands, in cafés and in schools.
+f44bd781bf	This handbook is the project's legacy for the people who come next: youth workers, teachers, librarians, community organisers and young people who want to run a Human Library of their own. It brings together what the method is, what we learned by running twenty of them, and a set of ready to use materials.
+1ba799439b	mobilities in 5 countries
+ce15cb2c0a	Human Library events
+85cc669c5f	Human Books in the catalogue
+4c26b2f26d	young participants
+fb83940f33	How to use this handbook
+62fa0525ae	You do not need to read it from start to finish. Choose the way in that suits you.
+956a41f2ca	If you want to
+8dc3261b77	Start with
+e322cd9e5c	Understand what a Human Library is
+daa794264a	Part 1, chapters 1 to 4
+5a64d74897	Plan your first event from scratch
+2ece0c6985	Part 2, chapters 5 to 9, then the checklist in Annex A1
+64e51acbb4	Run the day itself
+51d91374f3	Part 3, chapters 10 and 11, and the run sheet in Annex A2
+e7c14d35a2	Evaluate and share what happened
+2781020021	Part 4, chapters 12 to 14
+b54937e6e9	Copy forms, scripts and templates
+0473ed0cbb	The annexes, A1 to A17: print them or adapt them
+21ba8c6472	Every annex page is designed to be copied. Adapt the wording to your language, your audience and your venue, and have your own organisation review the consent texts before you use them.
+8efce45230	The Eurolibrary partnership
+67c75f9465	Eurolibrary was coordinated by Asociación Xeración (Spain), together with AltVenturers, De Kracht van Sport (the Netherlands), The Future Now Association (Bulgaria) and GAIA Alentejo (Portugal). It was funded by the Erasmus+ programme of the European Union.
+f2d55ee2ed	Funded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Education and Culture Executive Agency (EACEA). Neither the European Union nor EACEA can be held responsible for them.
+0dc318dbae	The annex templates are meant to be copied and adapted. Please credit Eurolibrary when you reuse them. eurolibrary.eu
+f5cbdf6bfb	Contents
+3e8848c47b	Part 1<small>Understand</small>
+6b7deb6f73	What is a Human Library?
+91a0df1f0d	Roles and spaces
+1500b359c1	How a loan works
+b439493eb8	Safety, ethics and inclusion
+850f898a96	Part 2<small>Prepare</small>
+6fa9677df5	Plan your Human Library
+312e31766c	Choose and set up the venue
+f232b51535	Recruit and prepare the books
+0c1e80d750	Build the team and bring in readers
+7729fdaf2d	The Eurolibrary model
+2b972d2a92	Part 3<small>Run</small>
+c033a2890c	Run the day
+b22d5ba9c2	Facilitation toolkit
+c618815662	Part 4<small>Evaluate and share</small>
+ca8b66b4f8	Evaluate and report
+3af86ca23d	From the library to a podcast
+b3e0c6f184	Lessons learned and FAQ
+e6dfe999ff	Annexes<small>Materials and resources</small>
+a398ac60f8	Planning checklist
+a01109fd97	Event run sheet
+2184a1f81f	Call for books
+97e4ed2f42	Book profile form
+2e647ef491	Book review worksheet
+6e1a7b086c	Training agenda for books
+b11ad62904	Catalogue template
+24ac353a02	Librarian welcome script
+8476aaf1df	Group agreements
+b12b95a971	Reader registration card
+fd69db8dda	Loan record sheet
+b31db73be8	Reader feedback form
+32682e20a3	Book debrief form
+2d470849ca	Consent templates
+7a40f9eefb	Risk and contingency matrix
+fc292740f7	Budget checklist
+dee3e187aa	Promotion kit
+1b5f768cb5	Resources and glossary
+e4850ba447	Chapter 1
+7712ff4949	Part 1 · Understand
+c51fa34d62	The idea in one minute
+c656cd6c5f	A Human Library works like an ordinary library, with one difference: the books are people. A reader chooses a title from a catalogue, and the librarian introduces them to the person behind it. For about twenty minutes they talk, one to one or in a very small group. Then the book goes back to the shelf.
+d7d3a55a58	The people who volunteer as books share a part of their life that others often judge or misunderstand: migration, a mental health challenge, a disability, an unusual job or a life choice that raises eyebrows. Readers come with curiosity, ask honest questions and listen. Nobody has to agree. The aim is to understand.
+8e4876eb0d	In one sentence
+8442162b09	A Human Library is a safe, structured space where people who would not normally meet can have an honest conversation, so that a real person replaces a stereotype.
+799d8f14e5	Where it comes from
+524237067b	The first Human Library took place in 2000 at a music festival in Denmark, promoted by an association working against discrimination. Festival goers could sit down between concerts with people who were usually labelled by others. The idea spread. In 2003 the Council of Europe backed the method, and Human Libraries have since been organised on every continent. The Human Library Organisation, which grew from that first event, shares guidance at humanlibrary.org.
+9d49f2ceba	What it is for
+2c603ee899	<b>Reducing prejudice.</b> Research on contact between groups, which began with the psychologist Gordon Allport in the 1950s, suggests that meaningful, respectful contact can change attitudes. A Human Library creates that kind of contact in a short time.
+bfe986b48b	<b>Building empathy.</b> Hearing a person's story in the first person is different from reading about a group.
+a089adb6c1	<b>Giving a voice.</b> Books decide what to share, and being heard is empowering.
+ffc401ba29	<b>Training listening.</b> Readers practise asking without judging, and books telling without persuading.
+754f74ab61	What it is not
+bd3006f538	A Human Library is not
+eaebe47425	Because
+5f4861144c	A debate
+c6a57e4585	Books do not defend a position or try to convince anyone. They share their own story.
+e070ce0294	A lecture or a panel
+5fbbd80fa3	Conversations are one to one, or at most two readers per book, so they stay personal.
+97805f2922	Therapy or counselling
+c4c802fb0b	Books choose what to share and are never expected to disclose more than they want. Nobody is treated.
+46fd60796f	A performance or a zoo
+3b1c11ca7f	Books are guests with rights, not exhibits. Readers are not spectators.
+dc79081b4c	&ldquo;People deserve to be heard.&rdquo;
+e4cdde7e4e	Óscar, participant
+e4966a7874	Key ideas
+1aacda98c9	A Human Library is a structured space for conversation where people are the books.
+5ea34582fb	Loans are short, voluntary and safe: the book decides what to share.
+fca4748869	The aim is to understand, not to agree or to convince.
+8c163b7fc3	It works in squares, schools, libraries, cafés and even on the road.
+8ce3c898ab	Chapter 2
+de6fd0a5e5	Five roles
+c341d8c118	Every Human Library is built by people in five roles. In a small event one person can combine two roles, but a book should never also be the librarian during the same loan.
+4a7fdd8c17	Books
+b2641802e6	People who share a part of their story. They write a short review for the catalogue, speak in the first person and keep the right to decline any question or end a loan at any moment. They do not need to be experts or to represent a whole group: they speak only for themselves.
+bff628cf03	Readers
+9f3587b595	Members of the public who borrow a book. They register, accept the rules, listen with curiosity and ask honest, respectful questions. A reader can borrow several books during the event.
+a5b270b764	Librarians
+7fdf88b953	The organisers and masters of ceremonies. They build the spaces, welcome readers, explain the rules, hand out the catalogue, introduce reader and book, time each loan, keep the loan record and look after everyone's comfort.
+51b0613ac0	Dictionaries
+2b01c90f1a	Interpreters for loans where book and reader do not share a language, or where one of them is deaf. They keep the conversation flowing and do not add opinions.
+baadb0701e	Promoters
+5967fc6b2f	The team that invites people in. In a public space nobody is guaranteed to walk by, so promoters explain the idea in a playful way: flash mobs, free hugs, paper arrows or human arrows. They can also run activities for children while parents read.
+6ad02ea44f	Rule of thumb for team size
+3ea61487a2	Plan at least six books for a small library, so readers have a real choice. Keep one librarian for every three or four books, with one person on reception, and one or two promoters if the venue is in a public place. In Eurolibrary, groups of around twenty five participants split into books, librarians and promoters, and swapped roles between events.
+9391bd3c76	Three spaces
+c9aa3dc8c3	A reader walks through three spaces in order.
+c8a0b5ccbe	Floor plan of a Human Library: entrance, reception, bookshelf and reading space
+c5bf99fd80	1 Reception
+3ec4987177	desk and catalogue
+8d4304b8b4	rules poster
+7922af579c	sign in sheet
+42733d497a	roll up banner
+9210270391	3 Reading space
+975eb99a06	table 1
+f4148346ee	table 2
+850a9b7641	table 3
+b215b9c9e1	table 4
+8885804be6	2 Bookshelf
+4147005b97	books wait, water,
+934931a73f	out of earshot
+124847ddd3	Entrance at the left. The quiet corner can sit next to the bookshelf.
+6d8c9b124d	Space
+86845bebad	What it needs
+d928bfee82	Reception
+0c58ae9744	Welcome, rules, registration and the catalogue.
+5b973262b7	A desk, the printed catalogue and a QR code, a sign in sheet and pens, the rules on a poster.
+0d88689cdf	Bookshelf
+d18d8e453f	Where books wait between loans, away from the readers.
+223e3745b5	Chairs, water and snacks, a quiet corner, out of earshot of the reading tables.
+6f53d683a8	Reading space
+51a82619c6	Where loans happen.
+510ea01adb	Tables for two or three people, armchairs or chairs, paper tablecloths for notes, coffee and snacks, a timer.
+3bc66a5e2b	Five roles: books, readers, librarians, dictionaries and promoters.
+0497d448f4	Three spaces, in this order: reception, bookshelf and reading space.
+38a264e831	Start with at least six books and one librarian for every three or four books.
+3a4b44ff15	Chapter 3
+aec06da489	From the moment a reader arrives to the moment the book goes back to the shelf, every loan follows the same eight steps. Keeping the sequence predictable is what makes the unpredictable part, the conversation, feel safe.
+dc416e1088	Step
+d208fde745	What happens
+7d531617dd	Who
+ca4f9dcf20	Welcome
+a5cd80b0d9	The reader arrives at reception. The librarian greets them and explains the rules. The reader registers and accepts them.
+cba71e2bf7	Librarian
+2f3b5c55bc	Browse
+199be44fb2	The reader receives the catalogue: every book with a title and a short review. They choose the story they want to read.
+ac5bbe8292	Reader
+a1317d2a48	Call the book
+6a091bdfce	The librarian goes to the bookshelf and tells the book that a reader is waiting.
+e4236127e9	Introduce
+978a03af0b	The librarian introduces book and reader and walks them to a free table in the reading space.
+852b438f91	Read
+925c90fd01	The conversation begins. The book sets the boundaries and the reader asks honest questions. No more than two readers per book.
+4fef7e3bae	Book, reader
+54b7f365a4	Time is up
+9cc93ab99f	The librarian signals when the loan is over. The conversation can end earlier. The length is fully customisable.
+24f096b221	Return
+4484681e6f	The reader thanks the book. Book and reader become available again. The reader can ask for a new loan.
+c8d7677e19	Feedback
+dd72c87334	The librarian asks for a short evaluation and, with consent, a contact for the next events. The loan is noted.
+895d537612	How long should a loan last?
+26fca1e8c2	Around twenty to thirty minutes works well, and a loan should never go over thirty. It is long enough for a real conversation and short enough for a book to give several loans without getting tired. Decide the length before the event and let the librarians keep time. A conversation can always end earlier.
+8c9b76269d	The conversation, 20 minutes
+e48a3570c5	2 min: introduce
+f14528183e	22 min: time is up
+b00b26b9b6	25 min: return
+effb392b15	30 min: feedback done
+b706173cbf	The six rules of the library
+78e1790e29	Rule
+46cfb3934a	In practice
+3224dea347	Timed loans
+fe594f7d2a	Around 20 to 30 minutes, never more than 30. It can end earlier.
+384139c541	Register first
+6cea49bcef	Readers sign in at reception, receive the instructions and accept them explicitly.
+e23472029b	Your own story
+4f2fe189ac	Books speak from the &quot;I&quot;. No generalisations, no apologies and no attempt to convince.
+217a1764d2	The right to say no
+274f317eab	A book can skip any question and end the loan if the conversation goes somewhere unwanted.
+08d6c9fc43	Two readers at most
+0bcfc15d5e	To keep it a conversation and not a lecture, no more than two readers per book at once.
+00ba56ae72	Return it with care
+1ef4d245f8	Readers hand the book back as they found it: treated with courtesy, kindness and confidentiality.
+bd9d35a72c	Eight steps, always in the same order, from welcome to feedback.
+657cafa514	Twenty to thirty minutes, never more than thirty.
+6b0a77a406	The six rules go on a poster at reception.
+a3fb36bdb5	Chapter 4
+186a52cc8a	The method works because people feel safe. Safety is not a side note, it is the job of the whole team. This chapter sets out the principles we followed and the practical steps behind them.
+1a86e28b33	Five principles
+44b06cd27b	1. Voluntary and informed
+980a128648	Nobody is pushed to be a book. Volunteers know what the event involves, what readers may ask and what they can refuse, before they say yes.
+74f07a9a3d	2. Control belongs to the book
+b9d3dc8477	Books decide what to tell, what to skip and when to stop. Nobody has to justify a no.
+67f40636e1	3. Respect and confidentiality
+402f8514f4	What is said in the reading space stays there. Photos, recordings and notes need explicit permission.
+ba5affb77b	4. Care before, during and after
+731c02eaf1	Preparation, a librarian within sight, and a debrief afterwards: care does not end when the loan does.
+fe51a88b0a	Looking after books
+00ddd3d109	<b>Choose a story you can tell calmly.</b> Pick a part of your life that you have already processed enough to share. You do not need to tell everything.
+66b7e45aa0	<b>Decide your limits in advance.</b> Write down topics you will not discuss and a phrase to use when a question is too much, such as &quot;I would rather not go there.&quot;
+a4a2c5219d	<b>Practise with peers.</b> Telling the story aloud before the event, and hearing questions, removes most surprises.
+acb1a099b3	<b>Rest between loans.</b> Plan breaks and let books skip a round. Several emotional conversations in a row are tiring.
+d9d6f1fbbe	<b>Debrief.</b> Offer a short conversation after the event, or small reflection groups. In Eurolibrary we formed international groups of four or five participants, a kind of project family, as people to turn to.
+f4b02e2fd6	If a story stirs up strong emotions
+17be6e5850	Pause the loan, thank the reader, and take the book to the quiet corner. Offer water and company, not advice. Remind them that they can stop for the day. Know in advance who can help and how to reach local support services if needed. A Human Library is not therapy, and organisers are not expected to act as counsellors.
+91c8f92a73	Looking after readers
+55e4465470	Readers also take a risk: they might hear something that challenges them or that touches their own experience. Explain the rules clearly, remind them that they can end the loan too, and tell them where the quiet corner is. Ask them to leave their arguments at the door: curiosity is welcome, debate is not.
+bd431ca5b4	Working with schools and young people
+af34af98bb	Agree the format with teachers beforehand, and confirm who is responsible for the students at every moment.
+de946e05c2	Check national and school rules on consent. As a safe practice, ask parents or guardians for permission before photographing or recording anyone under 18.
+82d4926cdc	Keep groups small. Make sure that a librarian and a teacher are always within sight of the reading tables.
+6755e5b8ea	Prepare books for the age of the audience, and agree in advance on topics that need extra care.
+add9779066	Data, photos and recordings
+a6cc02dec3	This is general guidance, not legal advice. Check the rules that apply in your country and with your organisation.
+32ea387199	<b>Ask for consent and say why.</b> Explain what you will do with photos, recordings or contact details, and let people say no.
+2cc9141583	<b>Collect only what you need.</b> An email address is enough to send a newsletter. Do not collect more.
+b545673057	<b>Keep it safe and delete it.</b> Store the data securely, share it only with those who need it and delete it when it has served its purpose.
+ada1166980	<b>Never record a loan without both people's agreement.</b> Books can withdraw their consent later.
+1280f741b7	Inclusion and accessibility
+5fa1b68bb0	Choose a venue with step free access, accessible toilets and good acoustics, and tell readers about it in advance.
+17c3961e4c	Offer a quiet area, and avoid very loud music.
+e8c6a0b561	Arrange sign language interpreters or dictionaries where needed, and write the catalogue in plain language.
+ff05922f31	Be careful with the words you use. Ask people how they want to be described, and avoid terms that label them.
+624b32120f	Participation is voluntary and informed, and control stays with the book.
+5a1b6a0bc4	Prepare, supervise and debrief: care does not stop when the loan does.
+e25f3cc11e	Ask for consent for photos, recordings and contact details, and keep data to a minimum.
+c331c14d74	Plan accessibility and the safety of young people from the start.
+e23fd01020	Chapter 5
+da07312a22	Part 2 · Prepare
+c742856dc6	Before you book a venue, decide what you want the Human Library to do and what format fits that aim. A clear purpose makes every later choice easier.
+631dca2ade	Start with the purpose
+d26bbfc96b	Answer four questions in a short planning meeting, and write the answers on one page.
+002ff59811	Question
+543bb779a6	Example answer
+9d768aa461	Why are we doing this?
+f7926cab1a	To challenge prejudice about migration among young people in our town.
+2ed8b01544	Who are the readers?
+5642820cfe	Secondary school students and visitors to the town square.
+413d516a4d	Who are the books?
+ad71dca6f7	Young people who have experienced migration, and who want to share their story.
+cf72782f91	What would success look like?
+3ebdc3d4b0	Readers say they learned something new, and books feel proud and respected.
+39a731a859	Choose a format
+041a5dec48	Format
+6d7ae87f78	Best for
+c935c520ee	Watch out for
+fc89bb01c5	Public space event
+cdcaa7970c	Reaching people who would not normally attend: squares, parks, markets, festivals.
+694bceb0ce	Weather, noise and low turnout. You need promoters and a plan B.
+6d928b9919	School session
+8cb09aef5e	Young audiences and curriculum links. Students are a captive but curious audience.
+b0d7922eae	Safeguarding and consent. Agree everything with teachers beforehand.
+299a6810be	Library, cultural centre or café
+138f15a9fa	A calm, indoor setting with a built in audience.
+3021cdf104	It can attract the already convinced. Invite new audiences on purpose.
+7a8b3b6b07	Travelling library
+637804a9e8	Taking the method on the road, as Eurolibrary did by train, on foot, by bike, by ferry and by campervan.
+1fa7cfecdc	Logistics are demanding. Keep the number of stops realistic.
+ba28e8f921	Online or hybrid
+4eb1a575e1	People who cannot travel. Loans take place in a video call.
+ff1415fb36	Less warmth, and security risks. Use a private link and a waiting room.
+27b06d3283	Set a timeline
+d8a0e66b62	Allow at least six to eight weeks for a first event. The plan we used in each mobility, and a checklist version, are in chapter 9 and Annex A1. Work backwards from the event date and give every task an owner.
+9b1b47c78d	A realistic scale for a first library
+89bfc32297	Six to ten books, two to four hours of opening, one librarian for every three or four books, and one venue you already know. You can grow later. A small, well run library is better than a big chaotic one.
+28f9245856	Think about the budget
+742ec37291	A Human Library is inexpensive, but it is not free. Annex A16 lists typical cost lines. The main items are the venue (often free if you partner with a school or a library), printing, refreshments, signs and badges, promotion, interpretation and insurance, if required.
+faf626c3dc	Define the purpose and the audience before choosing a format.
+60c094332b	Start small: six to ten books, a few hours and a venue you know.
+c816404f27	Work backwards from the date and give every task an owner.
+0f977cf171	Chapter 6
+cafee24674	The venue shapes the atmosphere more than anything else. Readers need to feel welcome, and books need to feel protected.
+e540a6e560	What to look for
+5c8283a4ba	Criterion
+750c2096f3	Why it matters
+b7ede8318e	Footfall
+72a34b579d	In public spaces, you need people already walking by. Squares, markets, cafés and station concourses work well.
+a8fbb45be7	Shelter
+1e2c12cc2c	A roof or an indoor fallback protects you from rain, wind and heat. In Eurolibrary, rain and strong wind moved events more than once.
+aea8773cd5	Acoustics and privacy
+d87ef9e1dc	Tables need enough distance to avoid overhearing, and the bookshelf must be out of earshot. Avoid venues with loud music.
+d660049bc1	Accessibility
+4504f97fd0	Step free access, toilets and clear signage. Tell people about it in advance.
+77893a11e0	Space for three zones
+3c91bdf001	Reception, bookshelf and reading space, with a clear route from one to the next.
+d06d555709	Permissions
+1426d269e5	Ask the venue owner or the municipality early. Check rules on noise, furniture, food and signs.
+0eee171eee	Setting up the three zones
+1237925006	<b>Reception at the entrance.</b> Visible from the street. A banner or roll up, the rules poster and the catalogue go here.
+5200f5c782	<b>Bookshelf away from the tables.</b> A calm corner with chairs, water and snacks, ideally behind a screen or a wall.
+b2b92eea3f	<b>Reading tables spread out.</b> Small tables for two or three, paper tablecloths for notes, and a number on each table so the librarian can find every loan.
+57404119e4	A plan B for every venue
+6ce4a903cb	Know what you will do if it rains, if the venue closes early or if almost nobody comes, and share the plan with the team. Annex A15 has a risk matrix.
+54725442ad	From our events
+b979207159	We ran Human Libraries on trains and ferries, in squares, cafés, museums and school courtyards. The best venues were where people were already stopping: a shaded square in the evening, a café terrace, a school break. The hardest were exposed squares in strong wind.
+c6352516ef	Choose places where people already stop, with shelter and a plan B.
+d6e54f4b1c	Three zones with a clear route, and a bookshelf out of earshot.
+68041a3336	Check accessibility and permissions early.
+9763d3df80	Chapter 7
+34fb23633f	The books are the heart of the library. Recruit them with care, prepare them well and keep them safe, and the rest of the event will take care of itself.
+5f02306bce	Who can be a book?
+9efd308b47	Anyone who is willing to tell a part of their story honestly and who has the emotional space to do it. Books are often people who are labelled or stereotyped, but they can also be people who have simply lived through something others rarely hear about. They do not need to be public speakers or to represent a group.
+99e4ad9f05	In Eurolibrary the books were the young participants themselves, chosen around the theme of each mobility: entrepreneurship in Bulgaria, mental health in Spain, a healthy lifestyle in the Netherlands, migration in Greece and sustainability in Portugal. Catalogues ranged from stories of overcoming anxiety to rebuilding a life in a new country, launching a first business or finding identity through sport.
+27c43c5d63	Recruit
+df41dce6cf	Publish a call for books (Annex A3) through your organisation, social media and trusted partners.
+6cd2fda0e5	Invite directly. Many people say yes when asked personally and told what is involved.
+9e6d053669	Aim for diversity of experience, background and age, so that readers have a real choice.
+049baa966e	Talk to every volunteer before accepting. Check motivation and readiness, and explain the rules.
+4c70385ebb	Prepare: a two hour training
+e2e5ba2129	A short training before the event makes books more confident. Annex A6 contains a full agenda. The core of it is:
+82dd2cdf36	Block
+cf4f1fe5d0	Aim
+1951064c32	Welcome and expectations (15 min)
+e48b06d126	Create trust, explain the method and answer questions.
+713896919c	The rules and the right to say no (15 min)
+ad15e13c37	Practise phrases to decline a question or end a loan.
+4a6e905817	Find your story (30 min)
+ad97143610	Choose a part of your life to share, in pairs.
+09a1fb0cfb	Tell it and hear questions (40 min)
+2428413907	Practise a five minute version and receive three honest questions.
+e82003b133	Write the review (15 min)
+775399c4ad	Draft the title and the short review for the catalogue.
+a0266e4ffc	Close and care (5 min)
+d5d133ce28	Explain the debrief and how to reach the team.
+36eabc926e	Structure a story
+274b7a76ef	A story told in the first person, with a simple shape, is easier to hear and to tell. A useful structure has four parts.
+7c6896a9e0	1. Before
+8e3b6b08ef	Where you started, and what people assumed about you.
+5b7a6adba9	2. The turning point
+d7e83a381b	The moment, or the choice, that changed something.
+46ef4b6d26	3. What happened
+b7760f0d8c	What was hard, what helped and what you did.
+f3b1317533	4. What I learned
+78b543129b	What you would tell your younger self, or someone in the same situation.
+d3f48bd291	Write the review
+5690eaac00	Every book has a title and a short review, between 50 and 150 words: the equivalent of the back cover of a book. It is the appetizer that readers skim before deciding. A good review answers these questions:
+0c80c8ccb0	How do you define yourself, and what do others say about you?
+b97dd079fb	Which part of your life or work do you want to talk about?
+256f93f8e2	Which challenges have you had to overcome, at school, at work or in your relationships?
+f7ed9cc6ea	What is something surprising you have done that others might find interesting?
+1c7e05d97e	Combine the answers into a few sentences that invite readers to know more. Use the worksheet in Annex A5.
+d4c2302c4a	Build the catalogue
+9b30894855	One entry per book, with a title and the review. Avoid labels that turn people into categories.
+09a8dd815d	Collect the entries a week before the event, as Eurolibrary did, and check them with each book.
+862c8cb4a1	Provide a digital version with a QR code and a few printed copies. Keep the same order in both.
+60e36c99be	Update the catalogue during the event if a book is unavailable. Annex A7 shows a layout.
+6cbacde8b9	&ldquo;Hearing so many stories of overcoming big issues was very inspiring!&rdquo;
+39cc6c9a07	Alessandro, participant
+2fccb7f72b	Anyone willing to tell a part of their story honestly can be a book.
+1f11cb6e4b	A two hour training builds confidence: limits, the right to say no and a short practice.
+168c483c09	Every book has a title and a review of 50 to 150 words, checked with the book.
+5680792407	Close the catalogue a week before the event.
+196676329e	Chapter 8
+13678a4a12	A great set of books is not enough: you also need a team that runs the library calmly and readers who come through the door.
+d3b2b3684d	Prepare the librarians and the dictionaries
+dc62d27db9	Librarians are the hosts of the event. Brief them on the rules, the flow of a loan (chapter 3) and how to handle difficult moments (chapter 10). Practise a complete loan from reception to feedback, with someone playing a reader who asks a tricky question. Annex A8 gives a welcome script. Dictionaries should receive the catalogue early, so that they can prepare vocabulary.
+e3502f949c	Recruit readers
+823ad15299	The most challenging task in a Human Library is to bring in enough readers. A few things help:
+e807d640e6	<b>Go where people are.</b> A square, a school break, a market, a cultural festival.
+7ab1827004	<b>Partner with someone who has an audience.</b> A school, a library, a youth centre or a local association can invite their members.
+49d2bfd4f7	<b>Invite personally.</b> People who are asked in person are much more likely to come than people who see a poster.
+4d1b3fac3c	<b>Promote on the day.</b> The most effective promotion is the one done at the moment of the event, by promoters who explain the idea.
+71fe59478c	Promotion that works
+879f0b1bef	Channel
+4cf1b54b00	Tips
+e983c2773d	Posters and leaflets
+3cc23dd056	Short, bright, with the place and the time, and a QR code to the catalogue. Put them where your readers already are.
+7e89cf439c	Social media
+aaf46b5533	Announce a week ahead and the day before. Show faces of books who agreed to be shown, and quote a title from the catalogue.
+31180a4437	Local media and partners
+6be18e017a	Send a short press note to local papers, radio and municipality newsletters. Ask partners to share it.
+7066a52086	On the day
+4c92afd823	Promoters invite passers by. Paper arrows, signs, a roll up banner and free hugs bring people in.
+24cd90aee4	Playful promotion
+c606d6af7f	Promotion has to be original, attractive and fun. Examples that work: flash mobs, free hugs, paper arrows or human arrows pointing to the library, a poster with a question, face painting for children while parents read, and a chalk sign on the pavement.
+7d79ed5a15	Welcoming the readers
+a06a85df6e	Readers often arrive nervous: they are not sure what they will be asked to do. A friendly librarian, a clear explanation of the rules and a first book recommendation can turn hesitation into curiosity. Offer a few titles that match their interests, and tell them they can change their mind.
+e023048876	Activities for the people who are not reading
+3469b2100e	In a long event, not everybody is reading or being read at the same time. Plan something for the rest: games with children, promotion, short videos, a reflection corner or a wall where readers can leave a message. In Eurolibrary, participants who were not books ran games, invited passers by and filmed short clips, so that everybody had a role.
+476ba34da3	&ldquo;A powerful human experience of connection, growth, and shared vulnerability.&rdquo;
+b171e33052	Beatriz, participant
+040001e69f	Brief and rehearse the librarians with a full practice loan.
+41a2f54c41	Invite personally, and promote on the day: promoters fill the library.
+3709b6c212	Give everyone a role, including people who are not reading.
+a40a8c9d3f	Chapter 9
+a323ec4ff0	This chapter describes the model we followed in each of the five Eurolibrary mobilities. You can use it as it is for a multi day exchange, or take parts of it for a single event.
+8c3ba3b67e	Preparation timeline
+769bb19e61	When
+97211a8888	What
+4f15d24826	3 weeks before
+0655a7fb13	<b>Full group meeting</b> (60 to 90 minutes). Ice breakers, the project, the Human Library method and its roles, the programme and logistics. Break out into national teams and agree the date of their meeting.
+bf721ef56b	Host organisation
+3bfcc0d2d1	2 weeks before
+644491968c	<b>National group meeting</b> (1 to 2 hours, online or in person). A deeper dive into the method, ethics and storytelling structure. Help each participant choose a story and set emotional boundaries. Share drafts and give peer feedback.
+fc9b30438f	Sending organisations
+efb33729dd	1 week before
+3f642b691f	<b>Story submission.</b> Each organisation collects titles and short descriptions. The host compiles the catalogue, digital with a QR code and a few printed copies.
+006d7174e2	Host and sending organisations
+9af73e9ca5	During the mobility
+987b9ced08	Day
+fe7f55b8bf	Focus
+dc3decbb93	Details
+1d3921b314	Day 1
+2ee19d24a9	Ice breaking and team building
+88cfb7aa45	Name games, movement games, value based activities and trust building. The group co-creates agreements: respect, confidentiality, punctuality and support. Small international groups of four or five form the project family. An overview of the week.
+90000e2aac	Days 2 to 5
+45a285b5b7	The core of the project
+ce10c3127d	At least four Human Libraries, in squares, schools, libraries, community centres or other public spaces, organised with local venues and partners. Podcast recordings, social media and audiovisual support run in parallel.
+1e343505d0	Day 6
+411d6f4d19	Reflection, evaluation and closing
+9a81ac3d6c	Collective reflection, a brief presentation of Youthpass, feedback forms, ideas for the next mobility. The team checks the attendance lists and the recordings.
+36ecc7ea20	Five mobilities, five settings
+46b005909e	Chapter
+79b6394930	Where and how
+a797e30923	Theme
+33d1fc5e4d	The Balkan Express
+6626f92268	Bulgaria, 23 to 30 June 2025. More than 500 km by train.
+15e72747c9	Entrepreneurship
+459eee9a27	Buen Camino
+da86aae716	Spain, 26 July to 2 August 2025. On foot, more than 20 km a day.
+d5aac320cb	Mental health
+e1e76b8862	The Dutch Way
+18c9801c5a	The Netherlands, 1 to 8 September 2025. More than 150 km by bike.
+6fe3285cb9	Healthy lifestyle
+5fc861d333	Waves of Hope
+a46fd6b1d4	Greece, 2 to 9 October 2025. Ferries across three Cycladic islands.
+6e458173ee	Migration
+2c5ec93d50	Green on Wheels
+6d31bdad09	Portugal, 2 to 9 November 2025. A campervan road trip.
+31bc1b17f9	Sustainability
+965a11d7a8	What we would repeat
+187a49315f	Starting with ice breakers and group agreements before the first library.
+74b67dfcbb	Closing the catalogue a week before the event.
+1e2dae3de3	Letting participants rotate between book, librarian and promoter.
+61b0c0fde2	Choosing venues where people already gather, and partnering with local schools.
+aa0a76b6b5	What we would change
+aeedb78b8f	Plan fewer moves and more rest. In Greece participants suggested fewer island changes or more time to recover.
+b9bf93c553	Keep a plan B for weather, especially for squares and bike or ferry routes.
+946f0ff4c6	Brief local partners earlier on what readers will experience.
+a200234f88	Three weeks, two weeks, one week: whole group, national teams, catalogue.
+4642eaadc0	Day one is for the group, days two to five for the libraries, day six for reflection.
+1a0c5ee3d3	Weather, rest and early briefing of partners were our main lessons.
+51878d23f8	Chapter 10
+ae5c3c8972	Part 3 · Run
+232146d472	The day has arrived. This chapter gives you a run of show, the roles during the event and a short guide to the moments that usually go wrong.
+abdc340145	A run of show for a three hour library
+6c82e6dd86	Time
+3157564dbe	T minus 3 hours
+ff7fcc913b	Set up the three zones, decorate, start promotion around the venue. Last meeting of the team.
+30c8410356	T minus 1 hour
+4d18b59711	Books arrive and meet the librarians. Catalogue check. Briefing: roles, signals and the plan B.
+9957de773f	T minus 15 min
+03d7ae826e	Reception opens. Promoters take their places. Books settle on the bookshelf.
+894e746177	T plus 0
+ded8ec6f81	The library opens. The librarian says a short welcome to the first readers.
+d50985d564	Every 20 to 30 min
+d6e17c5920	A new round of loans. Books rest between rounds.
+fa1b411494	T plus 90 min
+b169cc1784	Short break. Water, snacks, a quick check on how books feel.
+4f5dc6d49f	T plus 2 h 30
+0489a25d2e	Last call for loans. Remind readers to leave a feedback form.
+1e9e583846	T plus 3 h
+36b9959873	Close. Thank everybody. Short debrief with books and librarians.
+79ba5e1b3f	After
+6f11817dd3	Tidy up, collect forms and the loan record, and thank the venue.
+a93d5904e4	Roles during the event
+c3f104d136	Role
+97e44e07f8	Main tasks on the day
+96a3d1c6ec	Reception librarian
+9edaae9f10	Greets readers, explains rules, hands out the catalogue and the sign in sheet, shows the route.
+66934ae5e5	Floor librarian
+7983a31194	Calls the book, introduces, times the loan, watches the reading tables.
+6288b0c844	Book guardian
+d04abacaa1	Stays on the bookshelf, welcomes books back, offers water and a quiet moment.
+db6cd1abc3	Promoter
+cbca297d82	Invites passers by, hands out leaflets, answers questions and guides people to reception.
+860e1f95d3	Dictionary
+80fd4346a6	Stays near the reception and steps in when a language is needed.
+0cf151e08e	Photographer
+ad2e701871	Takes photos only of those who agreed. Respects the reading tables.
+ea722bd370	When things go wrong
+30f6fed844	Situation
+779b1d581e	What to do
+1112004f86	Few readers arrive
+a9166d80f7	Send promoters out, move the reception closer to the street, use personal invitations. Do not rush readers.
+8594799312	Too many readers at once
+7079c17a3f	Create a queue with a number, offer a quick conversation with the librarian while they wait, and open a second reception if possible.
+019f74238f	A reader asks something too personal
+f9c99a1456	The book can decline. The librarian steps in, thanks the reader and offers another book.
+f7e6fb0adc	A reader starts to argue or to preach
+5828585154	The librarian ends the loan politely and reminds the reader that the aim is to listen. Escort them out if needed.
+e93735cc70	A book becomes emotional
+f9859be564	Pause, offer water and the quiet corner. Do not push them to continue. Call the book guardian.
+82086bd589	Rain, wind or heat
+1a39028985	Move to plan B. Cover the bookshelf first. Keep paper catalogues dry.
+15b378e93a	Noise
+bd941f5efc	Move tables away from the noise, use a quieter room, or shorten loans.
+a7703bd8b9	Technical problems
+e97d30ea8e	Keep paper copies of the catalogue and the rules.
+06ca8280c8	Set up three hours before, brief the team one hour before, open on time.
+1a740bc3b7	Time every loan, let books rest and keep a record.
+fb00c8f008	Have an answer ready for the usual problems: weather, noise, a difficult reader.
+5c8f725d32	Chapter 11
+4bb0bc5e05	Small, concrete tools make a big difference. In this chapter, you will find activities to build the group, a way to run a debrief and prompts for readers.
+4a4ed629ad	Ice breakers for the team
+81c0d915fa	Activity
+1dd6a17cb4	How it works
+4efcd94670	Name and gesture
+7f8ec001f1	In a circle, each person says their name and does a gesture. The group repeats it.
+4605ee7759	10 min
+7fc26d5cba	Four corners
+e63036203a	Corners of the room stand for four answers to a question such as &quot;What kind of traveller are you?&quot;. People move and chat with their corner.
+1028d69a2f	15 min
+ec4fe71907	Common ground
+76585d002b	In pairs, find three things you share that are not obvious. Share them with the group.
+93f50c7d88	Stand if
+6531f0e46b	The facilitator reads statements. People stand if they agree. Silence, then a short reflection.
+1f466f1228	Story circles
+08ab615836	In groups of four, each person tells a one minute story on a prompt. Others only listen.
+96b9262e4a	20 min
+a298ca8693	Trust walk
+ffa962f351	In pairs, one person leads the other, eyes closed, around the venue. Swap. Talk about trust.
+a4416fe2fd	Start every mobility or training by agreeing the rules of the group together. Write them on a poster and keep them visible. Annex A9 gives a template. We always included respect, confidentiality, punctuality and support.
+fea5357166	Reflection groups
+faf4016cd7	Form small, mixed groups of four or five on the first day and keep them for the whole project. They meet each evening for twenty minutes. Rotate who guides the conversation, and keep the same simple questions.
+6f08ac428f	Questions for a daily reflection group
+af2553e1a8	What did I see, hear or feel today?
+2797ba678d	What surprised me?
+fb3604fd4d	What was hard, and what helped?
+ccbc9c65e8	What do I want to remember, and what do I want to let go?
+f8c90b187b	What do I need tomorrow?
+1012e2e1a5	Debrief with the books
+7c9b34ff13	After every event, give books ten to fifteen minutes with a librarian. Ask what it felt like and whether anything needs follow up.
+8580d7c614	How was the experience for you?
+0456b0cef1	Is there a conversation you want to talk about?
+5ea56fe0f2	How did you feel when you said no, or when you wanted to say no?
+2bf172a82a	What would help you next time?
+5a86d65417	Prompts for readers
+5316e51b7a	Some readers do not know what to ask. Share a short card at the reception with open questions that help:
+61405db6d2	What would you like people to know about you?
+6eef6f9794	What was the hardest moment, and what helped?
+ece15f5614	What do people usually assume about you? What is the reality?
+13ad94045e	What did you learn from this experience?
+830c280e20	What would you tell someone who is going through the same?
+ad8267417f	&ldquo;It was a fun, dynamic trip focussed on connection.&rdquo;
+1cbac6df1d	Rashel, participant
+7cc94a7309	Build the group first, with ice breakers and shared agreements.
+e3b52fa59d	Meet each day in small reflection groups.
+5402550cde	Always debrief with the books after an event.
+bfe3b92a20	Chapter 12
+69867dde44	Part 4 · Evaluate and share
+44ad8ed39a	A Human Library changes minds quietly. Give yourself a way to see it, to improve and to show funders, partners and the community what happened.
+7a9571ac50	Decide what to measure
+ba573964a6	Aspect
+4b496982b5	What to ask
+0c81abc87b	How
+74d2f1bb8c	Participation
+0f0421406e	How many loans, readers and books took part?
+764ccff6f9	The loan record (Annex A11) and the sign in sheet.
+83a82046d4	Reader experience
+0d93a66309	Did readers learn something new? Did their view change?
+cfd9d45719	A short reader form (Annex A12).
+d84f502b58	Book experience
+983c184038	Did books feel safe, heard and respected?
+c1592f39c8	A debrief and a short form (Annex A13).
+6e99c1d3b1	Organisation
+893607018d	What worked, what to change?
+f4b8faa8e1	A team reflection at the end of the event.
+f38263319f	Reach
+2ea80a3ee4	Who heard about it?
+0bb5054114	Social media views, local press, newsletter sign ups.
+ecf28dbcc3	Collect simply
+3a36403b5a	Keep forms short, five to seven questions, and let people answer on paper or with a QR code.
+45bf94e851	Ask for consent before collecting emails, and say what you will do with them.
+2df9af90b8	Count what you can: loans per book, loans per hour, readers per event.
+1b77acff60	Collect short quotes, with permission and signed with a first name, to illustrate the findings.
+8d82f6a745	Analyse and report
+e778c92426	Do not wait. Within a week, enter the data in a simple spreadsheet, read the open answers together and note three things that worked and three to change. Share the results with your team, your partners and the books. A short one page summary is enough for a first report. Annex A12 includes a short set of questions you can adapt.
+6ef502c232	From our results
+32d9844247	Participants in the Eurolibrary mobilities rated the experience between 4.2 and 5.0 out of 5 in the feedback forms. They highlighted the Human Libraries as their favourite activity, and the friendship and the sense of being listened to. They also asked for more time to rest between moves. These figures are aggregated from participant forms in each chapter, and show direction rather than a rigorous evaluation.
+abd5d661a2	Close the loop
+c5d4bdf9bf	Thank books, readers, venues and partners in person and online.
+535e526ee8	Share photos, videos and podcasts with readers who agreed to receive them.
+34168f2519	Show readers what changed because of their feedback.
+a87f2f92cb	Invite readers and books to the next event.
+731b28f0bb	Decide what to measure before the event, and keep forms short.
+fa7f9e798f	Count loans, collect quotes with permission and read the open answers as a team.
+e43edbd9ea	Thank, share and show what changed because of the feedback.
+d4b439a784	Chapter 13
+550633eb67	A Human Library lasts a few hours, but the stories can last longer. Eurolibrary recorded participants' stories as a podcast series, People of EU, so that they could reach people who could not attend.
+fc649c8a37	Why record
+3ffd51555d	A recorded story reaches people beyond the venue and gives books a lasting voice, in their own words.
+f92a011fd1	What you need
+f6ab6333b4	A quiet room with soft furnishings. Avoid echo, traffic and air conditioning noise.
+dd9cf8009a	A decent microphone and headphones (a smartphone with a clip on microphone is enough to start), and a person who handles the technology so that the speaker can focus on the story.
+9735513553	Slots of fifteen to twenty minutes per story, with a sign up sheet.
+f28018282c	A written consent form, signed before the recording (Annex A14).
+6fdcf54086	Record with care
+197b8cad68	Give speakers the questions in advance, and let them change or skip any of them.
+e2da43ec6e	Do not force a dramatic story. Short and honest is better than long and rehearsed.
+369fbb3fd2	Let people listen to the recording and ask for changes before it is published.
+f4749e0bae	Agree on how they want to be named: first name, a nickname or anonymous.
+0a58a8aab3	Edit and publish
+01376f89fa	Keep the edit light: remove long pauses and noise, and keep the speaker's voice. Add a clear title and a short description, a single sentence about what the story is about. Publish on the platforms your audience uses, and tell books when and where it is available. The People of EU series is available on Spotify, and can be embedded on a website.
+1669bf4042	A format that worked
+0f44003ad7	Each People of EU episode is a short story of three to ten minutes, told by the person who lived it, with a short title and a one sentence description beginning &quot;A story about&quot;.
+2f5bea8a8d	Chapter 14
+0202b3da93	Some of what we learned fits on a page. Here is what we would tell ourselves before the first Human Library, and answers to the questions organisers ask most often.
+c5a45229aa	Ten lessons
+078e016331	<b>Start small and do it well.</b> Six books and one librarian per three or four books is enough for a good first event.
+90c9ceeec6	<b>Prepare the books.</b> Time spent on stories, limits and reviews pays off during the event.
+fa434fbc86	<b>Make safety visible.</b> Rules on a poster, a librarian within sight, and a quiet corner.
+7e2da630e6	<b>Build the group first.</b> Ice breakers and agreements on the first day made every Human Library better.
+e61ad0d34a	<b>Go where people already are.</b> Squares at the right time, schools at break time, a café terrace.
+a314c1adf7	<b>Promote on the day.</b> Posters help, but a promoter who explains the idea fills the library.
+ec19341f08	<b>Give everyone a role.</b> Books, librarians, promoters, filmmakers: nobody should feel like a spectator.
+e4fcc55ff2	<b>Have a plan B.</b> Weather and noise are the usual suspects.
+3759f638af	<b>Rest.</b> Books and librarians need breaks and a debrief.
+8dd7d0cabf	<b>Follow up.</b> Thank, share and show what changed.
+af90cef809	Frequently asked questions
+87d388d7a6	Do I have to belong to a minority to be a book?
+46154e0faa	No. Books are people with a story to share, often because they are labelled or stereotyped, but also because they have lived something others rarely hear. What matters is that they are willing to speak honestly about their own experience.
+fa0d2af865	How many books do we need?
+57c576727d	At least six for a small library, so readers have a real choice. With more books, each one has time to rest between loans.
+d59a55d9c6	What if nobody comes?
+066f313956	Send promoters out, move reception closer to the street, invite people personally and be patient. A few good loans are better than many rushed ones.
+adec7af68e	Can we run it in a school?
+c7859844f2	Yes. Eurolibrary held sessions in local schools, where students heard stories straight from the people who lived them. Agree the format with the teachers, keep groups small and always keep a librarian nearby.
+7f41074824	What about languages?
+4ecd5e0391	Choose a shared language for the event. If a book and a reader do not share one, or one of them is deaf, bring in a dictionary.
+52744ba700	Can we record or photograph?
+e260d53576	Only with the consent of everyone who appears or speaks. Never record a loan without both people's agreement.
+cd2996f6bc	Can we use the name Human Library?
+86618e2d52	The Human Library Organisation shares resources and guidance at humanlibrary.org. Check their advice on how to present your event before you announce it.
+f0a16c6acc	&ldquo;The friendship lasted and the connection we had has been unbelievable.&rdquo;
+0954b9b3d7	Christian, participant
+db58c921b9	Annexes
+f9ac677b7d	Materials and resources
+cce9c81510	Seventeen ready to use pages for organisers, and a list of resources. Print them as they are, or copy and adapt them to your event, your language and your audience.
+567cd63fc3	<b>A1</b>Planning checklist
+af1b37d7d0	<b>A2</b>Event run sheet
+17f6916d13	<b>A3</b>Call for books
+a088f1fe1c	<b>A4</b>Book profile form
+c8eb7336ef	<b>A5</b>Book review worksheet
+a5e655618e	<b>A6</b>Training agenda for books
+f265b2b89a	<b>A7</b>Catalogue template
+e1c54f2c38	<b>A8</b>Librarian welcome script
+8ebacc691d	<b>A9</b>Group agreements
+7e16595ce3	<b>A10</b>Reader registration card
+e574f42320	<b>A11</b>Loan record sheet
+fa3510a42d	<b>A12</b>Reader feedback form
+23f76cb0e8	<b>A13</b>Book debrief form
+e5309e80a8	<b>A14</b>Consent templates
+6c55aeb46e	<b>A15</b>Risk and contingency matrix
+af0395a4ae	<b>A16</b>Budget checklist
+3e4b23214e	<b>A17</b>Promotion kit
+036da5546e	<b>R</b>Resources and glossary
+89a604c87f	How to adapt them
+53666d431f	Replace the text in square brackets, add your logo and your contact details, and have your organisation check the consent texts for your country. Keep the order and the structure, which come from what worked for us.
+0e10812ff9	@@aA1@@
+d086441c41	Annex A1
+3fe452424e	Use it as a master list. Give each task an owner and a date.
+7bb0ddf922	Task
+89ff31225c	Owner
+e9b450d14b	Done
+330005a34b	Full group meeting with ice breakers, the method and the logistics
+ed47d2c910	Choose venues and ask permission
+2196661c40	Decide whether events are open or by invitation
+a6593141a3	Team meetings: ethics, storytelling structure, boundaries
+6f4c41eea1	Form working groups: books, librarians, promoters, dictionaries
+3e58263bc2	Collect titles and short reviews; compile the catalogue
+d68f47ec94	Print catalogue, signs, posters, badges; prepare the QR code
+771cdfeacc	Train books and librarians
+890a3b921a	Day before
+f5d2811dc1	Promote online and in mailing lists; run a general trial
+33b0ca6c4e	Gather materials; organise snacks and drinks
+21413b561a	3 hours before
+9b47db9fef	Set up the three spaces; start promotion; last team meeting
+29d05c54d5	Check consent for photos and for collecting emails
+b47565e21d	During
+8106d4a55f	Register readers, time loans, keep the loan record, rest the books
+eec2d86b6e	Thank everyone; collect feedback; share photos and podcasts
+798039f0de	Write down what worked and what to change
+9a14f166a2	@@aA2@@
+f0e52453b5	Annex A2
+271cbdb095	Print one per event and keep it at reception.
+ad8919ace0	Event
+eb9a4bc1c0	Date
+67cd4061d5	Venue
+6117e11816	Opening hours
+7d0249dafd	Lead librarian
+77064d5265	Phone
+70440046a3	Notes
+d22870ee33	Set up the three zones
+1ade177a9d	Books arrive and are briefed
+2ffa98f62c	Reception opens
+0829322732	Round 1 of loans
+7bdb3cf6fa	Round 2 of loans
+7c9d6bf311	Break
+8310df8ecb	Round 3 of loans
+82544c7354	Last call
+3bc194695d	Close and debrief
+09682f99cb	Plan B
+61689486e9	Emergency contacts
+1c44e8076b	@@aA3@@
+8cb25d6686	Annex A3
+5068b195fe	A text you can copy into an email, a poster or a social media post.
+7d1cd10c3d	Do you have a story to tell?
+89961df163	We are organising a Human Library on [date] in [place]. In a Human Library, people are the books, and visitors borrow them for a conversation of about twenty minutes. We are looking for [number] people who are willing to share a part of their life that others often judge or misunderstand.
+72540c6efc	You do not need to be a speaker. You decide what you share, and you can say no to any question and stop a conversation at any time. We will train you, help you write a short review and be with you throughout.
+cd424b2331	<b>What we offer:</b> training, support, a debrief afterwards, and a space to be listened to.<br><b>What we ask:</b> an honest conversation about your own experience, and about two hours of your time on [date].
+e0c4bab78d	<b>To join:</b> write to [email] before [date] with a few lines about the story you would like to share.
+fc2d7a08f1	Name the theme, if the library has one.
+01479eaef2	Say what is involved and what is not expected.
+50c908f2eb	Make clear that participation is voluntary and confidential.
+f5463e631f	Invite directly the people you think may be interested.
+db6b4d9fed	@@aA4@@
+f1787e522d	Annex A4
+5ee7343aca	For books to fill in before they are accepted. Keep it confidential.
+7e568a9022	First name
+ae22875119	Contact (email or phone)
+828fd62dd4	Title of the story, if you have one
+257e7a3d5a	In a few lines, what would you like to share?
+081fe0ac57	Is there anything you would not like to talk about?
+68cfcfc2da	Is there anything you need to feel comfortable (language, quiet breaks, accessibility)?
+47368fc476	I confirm that
+bfcc5eddcd	I take part voluntarily and understand that I can say no to any question and stop a conversation at any time.
+5f49d69d2e	I will share only my own story, in the first person.
+ae168c7c3d	I have read and understood the rules of the library.
+2f32be1dc7	Signature
+3a1fea52aa	@@aA5@@
+d6aafb4144	Annex A5
+9882beaf7b	Write the title and a review between 50 and 150 words. Keep it short and honest.
+5af731cb03	Working title
+f987c62fa8	Think about it
+acf581e204	How do you define yourself? What do others say about you?
+9150469403	Which challenges have you had to overcome?
+3b50563b37	What is something surprising you have done?
+bd1889db65	Your review (50 to 150 words)
+9b9d2b891e	Check: it speaks in the first person, it makes people curious, it does not give away the whole story, it does not blame anybody and it does not label you.
+ea5f2060d9	@@aA6@@
+c2e2bf92e6	Annex A6
+30fb58e371	A two hour session to run one to two weeks before the event.
+88306943fe	Method
+2402ea3632	Materials
+1ec3b5286a	Welcome and expectations
+ab73ebae56	Circle, name and one word for how you feel
+47bec61b15	Flipchart
+619cae0f45	The method and the rules
+363d06e239	Short presentation, questions
+55bd87ebaa	Rules poster
+0b8cde7c05	Practise phrases in pairs: &quot;I would rather not go there.&quot;
+d4610f7dd0	Cards with phrases
+6c188ac84a	Find your story
+3b6e0bf9d8	In pairs, choose a part of your life using the questions of Annex A5
+d0a4055f42	Worksheet A5
+2ee98e9678	Tell it, hear questions
+69d0832f09	Trios: five minute story, three honest questions, feedback
+9d9cec22f3	Timer
+b47ee372c9	Individual writing, then read aloud to a partner
+617c8a9610	Close and care
+a73ce9a720	How to reach the team, the debrief, the quiet corner
+b0dd615cbb	Contacts
+8b323ef276	Facilitator notes
+d51efe4819	Make clear that nobody has to tell a story they are not ready to tell.
+9f517e79d3	Give people the option to join in silence, or to pass.
+f7c65dad4b	Watch the energy: shorten the exercises if the group is tired.
+b2d84a5845	Close with a round: one thing I take with me.
+a779187f06	@@aA7@@
+14c1aa8ef0	Annex A7
+2fc07ef096	One entry per book. Replace the placeholder text with each book's title and review.
+7b458f0824	Title of the book
+2b94f85761	A short review of 50 to 150 words in the first person, written by the book. It invites readers to learn more without telling the whole story.
+5d4d71baa3	Language: English &middot; Available: all day
+a90518b06a	Language: English &middot; Available: from 11:00
+98e6738ee4	Language: English and [language] &middot; Available: all day
+eca4ec68e8	Catalogue checklist
+af3e5d0158	Each entry has a title and a review approved by the book.
+2aa32ec454	No labels or categories that reduce a person to a group.
+6e1e5f7cb4	The same order in the printed and the digital versions.
+50beca5c30	A QR code on every printed copy.
+ff534d0884	A note at the top with the rules of the library.
+dab02dfb67	A way to mark books that are not available.
+bbce8d0786	@@aA8@@
+3d9244ce7f	Annex A8
+b0c0ae98c5	Read it, adapt it and say it in your own words.
+83c2b6c9e3	Welcome to the Human Library
+edb33b5b29	Hello, and welcome. In this library, the books are people. Each one has a title and a short description in this catalogue. You choose a book, and you borrow it for a conversation of about twenty minutes.
+2faa28b9e3	<b>The rules are simple.</b> You can ask honest questions, and the book decides what to answer. A book can skip any question and end the loan at any time. Please listen with curiosity, without judgement. What is said at the table stays at the table. We ask you not to take photos or recordings of the conversation. We will tell you when your time is up.
+7bb4f1a907	Would you like to register here? Then have a look at the catalogue, and tell me which story you would like to read. If you are not sure, I will be glad to help you choose.
+4b0af00e87	Introducing a book and a reader
+0a01633dce	[Reader's first name], this is [Book's first name], who shares the story "[Title]". [Book], this is [Reader], who would like to hear your story. You have about twenty minutes. I will let you know when there are five minutes left. If you need anything, wave to me.
+880946d961	When time is up
+f87971cde6	I am sorry to interrupt, but your time is up. [Reader], would you like to thank [Book]? [Book], thank you. Please come to reception to tell us how it was, or choose another book.
+330640f24a	@@aA9@@
+4790e594c4	Annex A9
+992249024d	Co create them with the group on the first day. Write them on a poster and keep them visible.
+b1d211306c	Our agreements
+acedea1d9c	<b>Respect.</b> We listen to each other without interrupting or judging.
+37f7ca5004	<b>Confidentiality.</b> What is shared here stays here, unless the person says otherwise.
+2ed24e3296	<b>Punctuality.</b> We start and finish on time. Our time is a gift to the group.
+341541e714	<b>Support.</b> We look after each other and ask for help when we need it.
+5b87170261	<b>The right to pass.</b> Everyone can say no, or take a break, without explaining.
+de9cf53cd9	<b>Curiosity.</b> We ask questions to understand, not to prove somebody wrong.
+b0898a2d79	Our own agreements
+53822489fe	How to use them
+e929b2dfab	Read them aloud on the first day and ask whether anyone wants to add something.
+28caa8a983	Ask everyone to say yes in their own way: a word, a nod or a signature.
+4c2d6ebe7a	Return to them when the group is tired or when tensions arise.
+f90086e3c4	Keep them on the wall of the venue during events.
+0ce2cd03bd	@@aA10@@
+0885fc5b62	Annex A10
+f5072a8408	Print one per reader, or turn it into a QR form.
+3746e05c67	Please read the rules and sign below to borrow a book.
+b95d53f3d3	I will listen with curiosity and respect.
+ead9282fb9	I understand that a book can decline any question and end the loan.
+3276ddf633	I will not record, photograph or share what I hear without permission.
+1ba3e70fa5	What is said at the table stays at the table.
+f6ad7e2b00	I will return the book with courtesy and kindness.
+ebe5161542	Optional: I would like to receive news of future events at this email address. I agree that it will be used only for this purpose, and I can withdraw my consent at any time.
+84add5b295	Email
+c897092361	Keep the cards
+da9e437c0e	Store the cards securely, share them only with the team and delete them after the event, unless people agreed to be contacted.
+8c714db683	@@aA11@@
+bb0e5d9418	Annex A11
+7d0c2ee85b	Keep one at reception. It helps you balance the loans and report.
+f69f233005	Book
+e7f2a7ff32	Reader(s)
+0424f6e702	Table
+0dc6b95e14	Length (min)
+4dc84dfd8e	At the end of the day: total loans ______ &nbsp; readers ______ &nbsp; books ______ &nbsp; most borrowed ______
+2a5f5ffd06	@@aA12@@
+255ea94008	Annex A12
+cd7141a820	Keep it short. Five to seven questions are enough.
+fec79e9254	Tell us about your conversation
+32369054f4	1. How did you find the experience?&nbsp;&nbsp; &#9734; &#9734; &#9734; &#9734; &#9734;
+6680ba3063	2. Did you learn something new? &nbsp;&nbsp; &#9744; A lot &nbsp; &#9744; Some &nbsp; &#9744; Not really
+f0843c0d8f	3. Has your view of something changed? &nbsp;&nbsp; &#9744; Yes &nbsp; &#9744; A little &nbsp; &#9744; No
+fcb5061a20	4. Did you feel respected and safe? &nbsp;&nbsp; &#9744; Yes &nbsp; &#9744; Mostly &nbsp; &#9744; No
+0fb9340a5d	5. What will you remember from your conversation?
+3269b32532	6. What would you change?
+15d66667eb	7. Would you come to another Human Library? &nbsp;&nbsp; &#9744; Yes &nbsp; &#9744; Maybe &nbsp; &#9744; No
+470c654d53	May we quote you? &#9744; Yes, with my first name &nbsp; &#9744; Yes, anonymously &nbsp; &#9744; No
+1207b78718	Reading the answers
+52cae93571	Count the answers to the closed questions and report them as simple percentages.
+42b9b6edee	Read the open answers together as a team and choose three quotes.
+822c515e7f	Do not publish a quote without permission.
+beb9b53fcf	Write down what you will change for the next event.
+c2b7caa76d	@@aA13@@
+8de9954d38	Annex A13
+34d309c92c	Offer it at the end of the event, with a short conversation.
+475fe96645	How was it for you?
+0650c2bc66	1. How do you feel after the event?&nbsp;&nbsp; &#9744; Great &nbsp; &#9744; Good &nbsp; &#9744; Tired &nbsp; &#9744; Mixed &nbsp; &#9744; Not well
+a21738919e	2. Did you feel safe and respected? &nbsp;&nbsp; &#9744; Always &nbsp; &#9744; Mostly &nbsp; &#9744; Sometimes &nbsp; &#9744; No
+c0421d4bd1	3. Did you use your right to say no? &nbsp;&nbsp; &#9744; Yes &nbsp; &#9744; No &nbsp; &#9744; I wanted to but did not
+71484e1c0a	4. Is there a conversation you would like to talk about?
+b58757f1b3	5. What helped you? What would help next time?
+c75e1fe3b7	6. Would you like follow up from the team?
+c018fc1b06	For the librarian
+5c2ce53e23	Thank the book and acknowledge their courage.
+32c92bef21	Ask how they are. Listen, without fixing.
+2c5cb7bee3	If someone is distressed, do not leave them alone, and offer to put them in touch with a support service.
+fa2700a302	Note anything that needs to change, and share it with the team.
+36db4b11c3	@@aA14@@
+66f011451c	Annex A14
+d15e8dd413	Starting points for you to adapt. Have your organisation or a legal adviser review them for your country.
+62717b55e7	Consent for photos and video
+9af980d244	I agree that [organisation] may take photos and videos of me at [event] on [date], and use them for [purposes, for example the project website, social media and reports]. I understand that I can withdraw my consent at any time by writing to [email], and that the material will then be removed from future use.
+709a23220f	Name
+31c61d7835	For people under 18, a parent or guardian must also sign: ____________________
+6fdd03a1ab	Consent for audio recording and publication
+49218df960	I agree to record my story for [project]. I understand that I can listen to the recording and ask for changes before it is published, that I can choose how I am named, and that I can withdraw my consent by writing to [email].
+679854cbf2	I would like to be named: &#9744; with my first name &nbsp; &#9744; with a nickname: __________ &nbsp; &#9744; anonymously
+2b714d6665	Consent for contact details
+ea62ad1946	I agree that [organisation] may use my email address to send me news about [project] and invitations to events. It will not share it with others, and I can unsubscribe at any time.
+5388024723	@@aA15@@
+ebeaff389c	Annex A15
+95fdaa2164	Complete it with your team before the event and share it.
+5a8f23f567	Risk
+ed034a4cf1	Likelihood
+62036a7016	Impact
+a39b9d3a47	What we do
+def6428174	Few or no readers
+4eb63743a5	A book is overwhelmed
+d4415c692a	A reader behaves badly
+e6c6054fd3	A book cancels at the last moment
+f133edb79f	Noise or an interruption
+5c9a871dc6	Technical failure
+31a603205f	A language barrier
+ce2345a376	Rate likelihood and impact from 1 (low) to 3 (high). Plan a response for every risk with a total of 4 or more.
+1e220a749d	@@aA16@@
+924ffafeba	Annex A16
+cc710be4de	Typical cost lines for a first Human Library. Many can be free with the right partner.
+ecdda59aea	Item
+2352230ae4	Estimate
+943c370127	Often free with a school, library or municipality
+f16eadab2a	Printing
+10eff5c776	Catalogue, posters, leaflets, forms, badges
+d463ba829e	Signs and banner
+b6f71dc409	Roll up, paper arrows, table numbers
+bed30d8182	Refreshments
+85b46963e2	Coffee, water, snacks for books, librarians and readers
+f73ea7d897	Furniture and decoration
+62750570ee	Paper tablecloths, flipcharts, markers, balloons
+550ae25c2e	Promotion
+636efa5b94	Online ads are optional. Posters and personal invitations work best
+15470fd033	Interpretation
+21dd5470c4	Dictionaries, sign language
+0b73453e9d	Audio and video
+dee7058dd1	Microphone, headphones, storage
+5e31748f6e	Insurance and permits
+28488de59d	If required by the venue or the municipality
+77b4821b67	Thank you gifts
+e241a77e19	Small tokens for books and partners
+6c003e19eb	Contingency
+7f3483f70d	Ten percent of the total
+3dea21772c	@@aA17@@
+ff16f58816	Annex A17
+aba00a3cce	Texts you can adapt for posters, social media and press.
+f5263aaa8d	Poster text
+46862e6c61	<b>Borrow a person, not a book.</b><br>Human Library &middot; [date] &middot; [time] &middot; [place]<br>Free. No booking. Twenty minutes of honest conversation.<br>[logo, QR code]
+815a1de818	Social media post
+cf991cf4da	What happens when you truly listen to someone's story? On [date], [place] opens a Human Library: people are the books, and you can borrow one for a conversation. Come with curiosity, leave with a new perspective. Free for everyone. #HumanLibrary #Eurolibrary
+39bbd0197e	Press note, first lines
+1e1e9616cb	[Organisation] will open a Human Library on [date] in [place], where visitors can borrow a person for a twenty minute conversation. Volunteers will share personal stories about [theme], with the aim of challenging prejudice and building empathy. The event is free and open to everyone.
+6354d900c7	Hashtags and tags
+c3d35bfe15	Use a short event hashtag and tag your partners. Add the Erasmus+ and EU funding acknowledgements if your event is funded by the programme.
+bbca94bea2	@@aR@@
+14d65bb167	Annex R
+0591e2257d	Where to learn more, and where to find the people who can help.
+3a07195c8e	The method
+021493f340	Resource
+01c1906f4e	What it offers
+1f5d871c46	humanlibrary.org
+410e5c9ab5	The Human Library Organisation: history of the method, guidance for organisers and a network. Check their advice on use of the name.
+c4159e5bc4	Council of Europe, &quot;Don't judge a book by its cover! The Living Library organiser's guide&quot;
+b244a72525	A detailed guide to organising a Living Library, published by the Council of Europe in the 2000s. Check the Council of Europe website for the latest edition.
+12d600862f	Erasmus+ and youth work
+5513b659cb	Erasmus+ Programme Guide and the European Commission's Erasmus+ website
+52468d8da9	Funding rules and priorities for projects like Eurolibrary.
+d135e6c3cc	Youthpass
+c0f174619e	The recognition tool for learning in Erasmus+ projects. Participants of Eurolibrary were introduced to it on the last day.
+ac3f0e924a	eurolibrary.eu
+3c28088c72	The five mobilities, photos, results and this handbook.
+8d49953f77	People of EU, on Spotify
+879f5892aa	The podcast of stories recorded in the project.
+f110ae3dab	Instagram: @eurolibrary
+b1f28c86dd	Photos and videos from the five mobilities.
+7427cf697b	Glossary
+770bce19da	Term
+19cd7d185c	Meaning
+4ef9d76564	A person who shares a part of their story with a reader.
+d644ab8938	A member of the public who borrows a book.
+46eec3cdd4	An organiser who welcomes readers, introduces books and keeps time.
+9cbd53c28b	An interpreter who helps book and reader communicate.
+0140f04dbf	A volunteer who invites people into the library.
+5a24102340	Catalogue
+3f055e988a	The list of books with a title and a short review.
+9c74098556	Reflection group
+1f337e5a76	A small, stable group that meets to reflect on the experience.
+8943ac8b96	Open your own library.
+d46b0fc8ce	Every story you make room for is a stereotype fewer. Visit eurolibrary.eu to see the five mobilities, listen to People of EU and follow the project.
+0c298eb510	This handbook is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt it, even commercially, as long as you credit Eurolibrary and indicate any changes. creativecommons.org/licenses/by/4.0

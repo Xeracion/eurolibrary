@@ -60,6 +60,11 @@ TIMELINE = """<div class="tl"><div class="tl-bar"><span style="width:8%" class="
 
 ANNEX_OPENER = "netherlands-table.jpg"
 
+# letras griegas y cirílicas (subconjuntos de Google Fonts en tools/fonts, ver extra.txt)
+EXTRA_FONTS = "".join(
+    f"@font-face{{font-family:'{fam}';src:url('file://{FONTS}/{name}') format('woff2');font-weight:{w};unicode-range:{rng}}}"
+    for fam, w, name, rng in (l.rstrip("\n").split("\t") for l in open(os.path.join(FONTS, "extra.txt"), encoding="utf8") if l.strip()))
+
 
 def e(s):
     return s
@@ -67,7 +72,7 @@ def e(s):
 
 def opener(no, part, title, photo, pos):
     return f"""<div class="band" style="background-image:url('{PH}{photo}');background-position:{pos}"></div>
-<p class="eyebrow">Chapter {no}</p><p class="part">{part}</p><h1>{title}</h1>"""
+<span class="mk">@@c{no}@@</span><p class="eyebrow">Chapter {no}</p><p class="part">{part}</p><h1>{title}</h1>"""
 
 
 def chapter(no, part, title, photo, pos, body):
@@ -96,6 +101,7 @@ C_CHAPTERS = CHAPTERS
 CSS = f"""
 @font-face{{font-family:'DM Serif Display';src:url('file://{FONTS}/DMSerifDisplay-400.woff2') format('woff2');font-weight:400}}
 @font-face{{font-family:'Inter';src:url('file://{FONTS}/Inter-var.woff2') format('woff2');font-weight:400 600}}
+{EXTRA_FONTS}
 @page{{size:A4;margin:14mm 16mm 19mm;background:#faf2ec;
   @bottom-left{{content:"The Human Library handbook \\00B7  Eurolibrary";font:400 7.5pt 'Inter',sans-serif;color:#6f6b73;vertical-align:top;padding-top:6mm}}
   @bottom-right{{content:counter(page);font:500 8pt 'Inter',sans-serif;color:#1b1917;vertical-align:top;padding-top:6mm}}}}
@@ -104,7 +110,7 @@ CSS = f"""
 *{{box-sizing:border-box;margin:0;padding:0}}
 html{{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 body{{font-family:'Inter',sans-serif;font-size:9.4pt;line-height:1.5;color:var(--ink);background:var(--cream)}}
-h1,h2,h3,h4,.display{{font-family:'DM Serif Display',serif;font-weight:400}}
+h1,h2,h3,h4,.display{{font-family:'DM Serif Display','Noto Serif Display',serif;font-weight:400}}
 h1{{font-size:27pt;line-height:1.05;margin:1mm 0 4mm;break-after:avoid}}
 h2{{font-size:14.5pt;line-height:1.15;margin:5.5mm 0 2mm;break-after:avoid}}
 h3{{font-size:12pt;line-height:1.2;margin:4mm 0 1.5mm;break-after:avoid}}
@@ -130,7 +136,7 @@ b{{font-weight:600}}
 /* about page */
 .about .stats{{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:5mm 0 2mm}}
 .about .stats div{{background:#fff;border-radius:3mm;padding:4mm;text-align:center}}
-.about .stats b{{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:24pt;line-height:1;color:var(--orange)}}
+.about .stats b{{display:block;font-family:'DM Serif Display','Noto Serif Display',serif;font-weight:400;font-size:24pt;line-height:1;color:var(--orange)}}
 .about .stats span{{font-size:7.6pt;color:var(--ash);line-height:1.3;display:block;margin-top:1.5mm}}
 .credits{{margin-top:6mm;padding-top:4mm;border-top:1px solid var(--mist);font-size:7.8pt;color:var(--ash)}}
 .credits img{{height:11mm;margin-bottom:2mm}}
@@ -168,7 +174,7 @@ ol.num{{margin:2mm 0 3mm 5mm}}ol.num li{{margin-bottom:2mm;padding-left:1mm}}
 .tb td{{padding:2mm 3mm;border-top:1px solid var(--mist);vertical-align:top}}
 .tb tr{{break-inside:avoid}}
 .tb td:first-child{{font-weight:600}}
-.tb.steps td:first-child{{width:8mm;color:var(--orange);font-family:'DM Serif Display',serif;font-size:13pt;font-weight:400}}
+.tb.steps td:first-child{{width:8mm;color:var(--orange);font-family:'DM Serif Display','Noto Serif Display',serif;font-size:13pt;font-weight:400}}
 .tb.steps td:nth-child(2){{font-weight:600;width:24mm}}
 .tb.plan td,.tb.plan th{{font-size:8.6pt}}
 .tb.plan td:first-child{{font-weight:500;white-space:nowrap}}
@@ -191,7 +197,7 @@ ol.num{{margin:2mm 0 3mm 5mm}}ol.num li{{margin-bottom:2mm;padding-left:1mm}}
 .tl-k{{display:flex;justify-content:space-between;font-size:7.4pt;color:var(--ash);margin-top:1.4mm}}
 /* cierres */
 .q{{background:var(--deep);border-radius:3mm;padding:5mm 7mm;margin:4mm 0;break-inside:avoid;position:relative}}
-.q p{{font-family:'DM Serif Display',serif;font-size:14.5pt;line-height:1.25;margin:0 0 2mm}}
+.q p{{font-family:'DM Serif Display','Noto Serif Display',serif;font-size:14.5pt;line-height:1.25;margin:0 0 2mm}}
 .q cite{{font-style:normal;font-size:8.4pt;color:var(--orange);font-weight:600}}
 .photos{{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin:4mm 0}}
 .photos div{{height:46mm;border-radius:3mm;background-size:cover;background-position:50% 45%}}
@@ -200,6 +206,7 @@ ol.num{{margin:2mm 0 3mm 5mm}}ol.num li{{margin-bottom:2mm;padding-left:1mm}}
 /* annex */
 .annex{{break-before:page;break-inside:auto}}
 .annex .eyebrow{{margin-top:0}}
+.mk{{font-size:1px;color:transparent;position:absolute}}
 .annex h1{{font-size:24pt;margin-bottom:2mm}}
 .annex .intro{{color:var(--ash);margin-bottom:4mm;font-size:9.6pt}}
 .paper{{background:#fff;border:.3mm solid var(--mist);border-radius:2mm;padding:5mm 6mm 3mm;margin:3mm 0 4mm;break-inside:avoid}}
@@ -214,7 +221,7 @@ ol.num{{margin:2mm 0 3mm 5mm}}ol.num li{{margin-bottom:2mm;padding-left:1mm}}
 .lines{{margin-bottom:2mm}}
 .cat{{display:grid;gap:3mm;margin:2mm 0 3mm}}
 .cat-e{{background:#fff;border-radius:3mm;padding:4mm 5mm 1mm 14mm;position:relative}}
-.cat-e .no{{position:absolute;left:4.5mm;top:4mm;font-family:'DM Serif Display',serif;font-size:17pt;color:var(--orange)}}
+.cat-e .no{{position:absolute;left:4.5mm;top:4mm;font-family:'DM Serif Display','Noto Serif Display',serif;font-size:17pt;color:var(--orange)}}
 .cat-e h4{{font-size:13pt;margin-bottom:1mm}}.cat-e p{{font-size:8.8pt;margin-bottom:1.5mm}}.tags{{color:var(--ash);font-size:7.8pt}}
 /* annex opener */
 .anx{{break-before:page}}
@@ -256,8 +263,8 @@ def build(pages):
 <ul>{items}</ul>
 {C.box("How to adapt them", "<p>Replace the text in square brackets, add your logo and your contact details, and have your organisation check the consent texts for your country. Keep the order and the structure, which come from what worked for us.</p>", "tip")}</section>""")
     for code, title, intro, body in C.A:
-        parts.append(f'<section class="annex"><p class="eyebrow">Annex {code}</p><h1>{title}</h1><p class="intro">{intro}</p>{body}</section>')
-    parts.append(f'<section class="annex"><p class="eyebrow">Annex R</p><h1>Resources and glossary</h1>{C.RESOURCES}</section>')
+        parts.append(f'<section class="annex"><span class="mk">@@a{code}@@</span><p class="eyebrow">Annex {code}</p><h1>{title}</h1><p class="intro">{intro}</p>{body}</section>')
+    parts.append(f'<section class="annex"><span class="mk">@@aR@@</span><p class="eyebrow">Annex R</p><h1>Resources and glossary</h1>{C.RESOURCES}</section>')
     parts.append(f"""<section class="back"><img class="logo" src="file://{ROOT}/assets/logo-ink.svg" alt="Eurolibrary">
 <div class="t"><h2>Open your own library.</h2><p>Every story you make room for is a stereotype fewer. Visit eurolibrary.eu to see the five mobilities, listen to People of EU and follow the project.</p></div>
 <div class="ccb"><img src="file://{ROOT}/assets/cc-by.svg" alt="CC BY 4.0"><span>This handbook is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt it, even commercially, as long as you credit Eurolibrary and indicate any changes. creativecommons.org/licenses/by/4.0</span></div>
@@ -287,24 +294,110 @@ def find_pages(pdf):
     found = {}
     for p in range(1, n + 1):
         t = subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), "-layout", pdf, "-"], capture_output=True, text=True).stdout
-        for m in re.finditer(r"^\s*(CHAPTER (\d+)|ANNEX (A\d+|R))\s*$", t, re.M):
-            key = f"c{m.group(2)}" if m.group(2) else f"a{m.group(3)}"
-            found.setdefault(key, p)
+        for m in re.finditer(r"@@(c\d+|a(?:A\d+|R))@@", t):
+            found.setdefault(m.group(1), p)
     return found, n
 
 
-def main():
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    tmp_pdf = OUT + ".tmp"
-    render(build({}), tmp_pdf)
-    pages, n1 = find_pages(tmp_pdf)
-    render(build(pages), OUT)
+LANGS = ["es", "pt", "nl", "el", "bg"]
+MAX_PAGES = 50
+I18N_DIR = os.path.join(ROOT, "tools", "i18n", "handbook")
+
+
+def out_path(lang):
+    return OUT if lang == "en" else OUT.replace(".pdf", f"-{lang}.pdf")
+
+
+def localise(html, lang, size=None):
+    """Traduce el HTML del manual con tools/i18n/handbook/<idioma>.txt (mismo formato que la web)."""
+    import i18n
+    if lang == "en":
+        return html, set()
+    tr = i18n.load(lang)  # las frases que ya están traducidas para la web
+    tr.update(i18n.load_from(os.path.join(I18N_DIR, f"{lang}.txt")))
+    skip = i18n.SKIP
+    i18n.SKIP = {"script", "style", "noscript"}  # aquí sí se traducen los textos del plano (svg)
+    try:
+        root = i18n.parse(html)
+        missing = set()
+
+        def fn(t):
+            v = tr.get(i18n.sid(t))
+            if v is None:
+                missing.add(t)
+                return t
+            return v
+        i18n.walk(root, fn)
+        out = root.inner()
+    finally:
+        i18n.SKIP = skip
+    out = out.replace('<html lang="en">', f'<html lang="{lang}">', 1)
+    # las traducciones ocupan más que el inglés: un punto menos de cuerpo para seguir en 50 páginas
+    if size:
+        out = out.replace("</style>", f"body{{font-size:{size}pt}}</style>", 1)
+    missing = {m for m in missing if not m.startswith("@@")}
+    foot = tr.get(i18n.sid("The Human Library handbook"))
+    if foot:
+        out = out.replace('content:"The Human Library handbook \\00B7  Eurolibrary"', f'content:"{foot} \\00B7  Eurolibrary"')
+    return out, missing
+
+
+def extract():
+    import i18n
+    skip = i18n.SKIP
+    i18n.SKIP = {"script", "style", "noscript"}
+    seen, lines = set(), []
+
+    def grab(t):
+        if t not in seen:
+            seen.add(t)
+            lines.append(f"{i18n.sid(t)}\t{t}")
+        return t
+    i18n.walk(i18n.parse(build({})), grab)
+    i18n.SKIP = skip
+    os.makedirs(I18N_DIR, exist_ok=True)
+    with open(os.path.join(I18N_DIR, "en.txt"), "w", encoding="utf8") as fh:
+        fh.write("\n".join(lines) + "\n")
+    print(f"escrito tools/i18n/handbook/en.txt: {len(seen)} textos")
+
+
+def make(lang):
+    out = out_path(lang)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    tmp_pdf = out + ".tmp"
+    # las traducciones ocupan más que el inglés: se baja el cuerpo de letra hasta caber en 50 páginas
+    sizes = [None] if lang == "en" else [9.0, 8.8, 8.6, 8.4]
+    for size in sizes:
+        html, missing = localise(build({}), lang, size)
+        render(html, tmp_pdf)
+        pages, n1 = find_pages(tmp_pdf)
+        render(localise(build(pages), lang, size)[0], out)
+        pages2, n = find_pages(out)
+        if pages2 != pages:
+            render(localise(build(pages2), lang, size)[0], out)
+            pages2, n = find_pages(out)
+        if n <= MAX_PAGES:
+            break
     os.unlink(tmp_pdf)
-    pages2, n = find_pages(OUT)
-    if pages2 != pages:
-        render(build(pages2), OUT)
-        pages2, n = find_pages(OUT)
-    print(f"escrito {OUT}: {n} páginas")
+    # portada para la tarjeta de la web
+    cover = os.path.join(ROOT, "assets", "downloads", "handbook-cover.jpg" if lang == "en" else f"handbook-cover-{lang}.jpg")
+    base = cover[:-4] + "-tmp"
+    subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-r", "60", "-jpeg", "-jpegopt", "quality=82", "-singlefile", out, base], check=True)
+    os.replace(base + ".jpg", cover)
+    print(f"escrito {out}: {n} páginas" + (f", cuerpo {size} pt" if size else "") + (f", {len(missing)} textos sin traducir" if missing else ""))
+
+
+def main():
+    if "--extract" in sys.argv:
+        extract()
+        return
+    langs = ["en"]
+    if "--all" in sys.argv:
+        langs += LANGS
+    elif "--lang" in sys.argv:
+        langs = [sys.argv[sys.argv.index("--lang") + 1]]
+    for lang in langs:
+        make(lang)
 
 
 if __name__ == "__main__":

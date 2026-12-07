@@ -245,7 +245,10 @@ def extract():
 
 
 def load(lang):
-    path = os.path.join(DIR, f"{lang}.txt")
+    return load_from(os.path.join(DIR, f"{lang}.txt"))
+
+
+def load_from(path):
     out = {}
     if os.path.exists(path):
         for line in open(path, encoding="utf8"):
