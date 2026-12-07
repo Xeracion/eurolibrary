@@ -731,7 +731,7 @@ CH1 += quote("People deserve to be heard.", "Óscar") + take([
     "Loans are short, voluntary and safe: the book decides what to share.",
     "The aim is to understand, not to agree or to convince.",
     "It works in squares, schools, libraries, cafés and even on the road.",
-]) + photos(["human-library-table.jpg", "spain-hl-talk.jpg"])
+]) + photos(["human-library-table.webp", "spain-hl-talk.webp"])
 
 CH2 += take([
     "Five roles: books, readers, librarians, dictionaries and promoters.",
@@ -743,7 +743,7 @@ CH3 += take([
     "Eight steps, always in the same order, from welcome to feedback.",
     "Twenty to thirty minutes, never more than thirty.",
     "The six rules go on a poster at reception.",
-]) + photos(["spain-hl-conversation.jpg", "greece-lunch.jpg"])
+]) + photos(["spain-hl-conversation.webp", "greece-lunch.webp"])
 
 CH4 += take([
     "Participation is voluntary and informed, and control stays with the book.",
@@ -756,13 +756,13 @@ CH5 += take([
     "Define the purpose and the audience before choosing a format.",
     "Start small: six to ten books, a few hours and a venue you know.",
     "Work backwards from the date and give every task an owner.",
-]) + photos(["portugal-van.jpg", "netherlands-cyclists.jpg"])
+]) + photos(["portugal-van.webp", "netherlands-cyclists.webp"])
 
 CH6 += take([
     "Choose places where people already stop, with shelter and a plan B.",
     "Three zones with a clear route, and a bookshelf out of earshot.",
     "Check accessibility and permissions early.",
-]) + photos(["greece-lunch.jpg", "netherlands-dinner.jpg"])
+]) + photos(["greece-lunch.webp", "netherlands-dinner.webp"])
 
 CH7 += quote("Hearing so many stories of overcoming big issues was very inspiring!", "Alessandro") + take([
     "Anyone willing to tell a part of their story honestly can be a book.",
@@ -775,9 +775,9 @@ CH8 += quote("A powerful human experience of connection, growth, and shared vuln
     "Brief and rehearse the librarians with a full practice loan.",
     "Invite personally, and promote on the day: promoters fill the library.",
     "Give everyone a role, including people who are not reading.",
-]) + photos(["greece-school-group.jpg", "greece-circle-dance.jpg"])
+]) + photos(["greece-school-group.webp", "greece-circle-dance.webp"])
 
-CH9 += photos(["bulgaria-sofia.jpg", "spain-obradoiro-group.jpg", "netherlands-ferry.jpg", "greece-sifnos.jpg", "portugal-van.jpg"], "five") + take([
+CH9 += photos(["bulgaria-sofia.webp", "spain-obradoiro-group.webp", "netherlands-ferry.webp", "greece-sifnos.webp", "portugal-van.webp"], "five") + take([
     "Three weeks, two weeks, one week: whole group, national teams, catalogue.",
     "Day one is for the group, days two to five for the libraries, day six for reflection.",
     "Weather, rest and early briefing of partners were our main lessons.",
@@ -799,6 +799,6 @@ CH12 += take([
     "Decide what to measure before the event, and keep forms short.",
     "Count loans, collect quotes with permission and read the open answers as a team.",
     "Thank, share and show what changed because of the feedback.",
-]) + photos(["greece-ferry-circle.jpg", "spain-hug.jpg"])
+]) + photos(["greece-ferry-circle.webp", "spain-hug.webp"])
 
-CH14 += quote("The friendship lasted and the connection we had has been unbelievable.", "Christian") + photos(["greece-ios-group.jpg", "netherlands-grass.jpg"])
+CH14 += quote("The friendship lasted and the connection we had has been unbelievable.", "Christian") + photos(["greece-ios-group.webp", "netherlands-grass.webp"])

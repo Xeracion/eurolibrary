@@ -23,20 +23,20 @@ EU_DISCLAIMER = ("Funded by the European Union. Views and opinions expressed are
 
 CHAPTERS = [
     # (no, parte, título, foto, posición, cuerpo)
-    (1, "Part 1 · Understand", "What is a Human Library?", "human-library-talk.jpg", "50% 50%", C.CH1),
-    (2, "Part 1 · Understand", "Roles and spaces", "spain-human-library-setup.jpg", "50% 60%", C.CH2),
-    (3, "Part 1 · Understand", "How a loan works", "spain-hl-talk.jpg", "50% 45%", C.CH3),
-    (4, "Part 1 · Understand", "Safety, ethics and inclusion", "greece-school-banners.jpg", "50% 50%", C.CH4),
-    (5, "Part 2 · Prepare", "Plan your Human Library", "greece-ferry-circle.jpg", "50% 50%", C.CH5),
-    (6, "Part 2 · Prepare", "Choose and set up the venue", "about-classroom.jpg", "50% 50%", C.CH6),
-    (7, "Part 2 · Prepare", "Recruit and prepare the books", "spain-hl-conversation.jpg", "50% 40%", C.CH7),
-    (8, "Part 2 · Prepare", "Build the team and bring in readers", "greece-circle-dance.jpg", "50% 45%", C.CH8),
-    (9, "Part 2 · Prepare", "The Eurolibrary model", "greece-ios-group.jpg", "50% 60%", C.CH9),
-    (10, "Part 3 · Run", "Run the day", "greece-performance.jpg", "50% 50%", C.CH10),
-    (11, "Part 3 · Run", "Facilitation toolkit", "greece-red-room.jpg", "50% 50%", C.CH11),
-    (12, "Part 4 · Evaluate and share", "Evaluate and report", "spain-hostel-group.jpg", "50% 50%", C.CH12),
-    (13, "Part 4 · Evaluate and share", "From the library to a podcast", "about-banner.jpg", "50% 30%", C.CH13),
-    (14, "Part 4 · Evaluate and share", "Lessons learned and FAQ", "spain-obradoiro-group.jpg", "50% 60%", C.CH14),
+    (1, "Part 1 · Understand", "What is a Human Library?", "human-library-talk.webp", "50% 50%", C.CH1),
+    (2, "Part 1 · Understand", "Roles and spaces", "spain-human-library-setup.webp", "50% 60%", C.CH2),
+    (3, "Part 1 · Understand", "How a loan works", "spain-hl-talk.webp", "50% 45%", C.CH3),
+    (4, "Part 1 · Understand", "Safety, ethics and inclusion", "greece-school-banners.webp", "50% 50%", C.CH4),
+    (5, "Part 2 · Prepare", "Plan your Human Library", "greece-ferry-circle.webp", "50% 50%", C.CH5),
+    (6, "Part 2 · Prepare", "Choose and set up the venue", "about-classroom.webp", "50% 50%", C.CH6),
+    (7, "Part 2 · Prepare", "Recruit and prepare the books", "spain-hl-conversation.webp", "50% 40%", C.CH7),
+    (8, "Part 2 · Prepare", "Build the team and bring in readers", "greece-circle-dance.webp", "50% 45%", C.CH8),
+    (9, "Part 2 · Prepare", "The Eurolibrary model", "greece-ios-group.webp", "50% 60%", C.CH9),
+    (10, "Part 3 · Run", "Run the day", "greece-performance.webp", "50% 50%", C.CH10),
+    (11, "Part 3 · Run", "Facilitation toolkit", "greece-red-room.webp", "50% 50%", C.CH11),
+    (12, "Part 4 · Evaluate and share", "Evaluate and report", "spain-hostel-group.webp", "50% 50%", C.CH12),
+    (13, "Part 4 · Evaluate and share", "From the library to a podcast", "about-banner.webp", "50% 30%", C.CH13),
+    (14, "Part 4 · Evaluate and share", "Lessons learned and FAQ", "spain-obradoiro-group.webp", "50% 60%", C.CH14),
 ]
 
 FLOORPLAN = """<svg class="plan" viewBox="0 0 560 250" role="img" aria-label="Floor plan of a Human Library: entrance, reception, bookshelf and reading space">
@@ -58,7 +58,7 @@ FLOORPLAN = """<svg class="plan" viewBox="0 0 560 250" role="img" aria-label="Fl
 TIMELINE = """<div class="tl"><div class="tl-bar"><span style="width:8%" class="a">2</span><span style="width:66%" class="b">The conversation, 20 minutes</span><span style="width:10%" class="a">5</span><span style="width:16%" class="c">Feedback</span></div>
 <div class="tl-k"><span>0</span><span>2 min: introduce</span><span>22 min: time is up</span><span>25 min: return</span><span>30 min: feedback done</span></div></div>"""
 
-ANNEX_OPENER = "netherlands-table.jpg"
+ANNEX_OPENER = "netherlands-table.webp"
 
 # letras griegas y cirílicas (subconjuntos de Google Fonts en tools/fonts, ver extra.txt)
 EXTRA_FONTS = "".join(
@@ -124,7 +124,7 @@ b{{font-weight:600}}
 .band{{height:50mm;border-radius:3mm;background-size:cover}}
 /* cover */
 .cover{{page:cover;position:relative;width:210mm;height:297mm;color:#fff;overflow:hidden;break-after:page;
-  background:linear-gradient(180deg,rgba(27,25,23,.15) 0%,rgba(27,25,23,.55) 55%,rgba(27,25,23,.94) 100%),url('{PH}spain-hl-conversation.jpg') 40% 20%/cover}}
+  background:linear-gradient(180deg,rgba(27,25,23,.15) 0%,rgba(27,25,23,.55) 55%,rgba(27,25,23,.94) 100%),url('{PH}spain-hl-conversation.webp') 40% 20%/cover}}
 .cover img{{position:absolute;left:18mm;top:16mm;height:16mm;filter:brightness(0) invert(1)}}
 .cover .t{{position:absolute;left:18mm;right:18mm;bottom:56mm}}
 .cover .k{{font-size:9pt;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:5mm}}
@@ -232,7 +232,7 @@ ol.num{{margin:2mm 0 3mm 5mm}}ol.num li{{margin-bottom:2mm;padding-left:1mm}}
 .back .ccb{{left:20mm;right:20mm;bottom:34mm;max-width:150mm}}
 /* back cover */
 .back{{page:cover;break-before:page;position:relative;width:210mm;height:297mm;color:#fff;overflow:hidden;
-  background:linear-gradient(180deg,rgba(27,25,23,.45),rgba(27,25,23,.93)),url('{PH}greece-hillside.jpg') 50% 50%/cover}}
+  background:linear-gradient(180deg,rgba(27,25,23,.45),rgba(27,25,23,.93)),url('{PH}greece-hillside.webp') 50% 50%/cover}}
 .back .t{{position:absolute;left:20mm;right:20mm;bottom:46mm}}
 .back h2{{font-size:28pt;margin:0 0 5mm;line-height:1.1}}.back p{{color:#ece3da;max-width:120mm}}
 .back .f{{position:absolute;left:20mm;right:20mm;bottom:16mm;font-size:7pt;color:#cfc4ba;line-height:1.4;display:flex;gap:6mm;align-items:center}}
@@ -276,19 +276,20 @@ PHOTO_CACHE = {}
 
 
 def light_photos(html):
-    """Copias reducidas de las fotos solo para el PDF (las de la web no se tocan).
+    """Copias reducidas en JPG de las fotos de la web (.webp), solo para el PDF.
     Las de portada y contraportada ocupan la página entera y se dejan algo más grandes."""
     src = f"file://{ROOT}/assets/photos/"
     if "dir" not in PHOTO_CACHE:
         PHOTO_CACHE["dir"] = tempfile.mkdtemp(prefix="hb-photos-")
     d = PHOTO_CACHE["dir"]
-    for name in set(re.findall(re.escape(src) + r"([\w.-]+\.jpg)", html)):
-        dst = os.path.join(d, name)
+    for name in set(re.findall(re.escape(src) + r"([\w-]+)\.webp", html)):
+        dst = os.path.join(d, name + ".jpg")
         if not os.path.exists(dst):
-            size = "1300x1300>" if name in ("spain-hl-conversation.jpg", "greece-hillside.jpg") else "800x800>"
-            subprocess.run(["convert", os.path.join(ROOT, "assets", "photos", name), "-resize", size,
+            size = "1300x1300>" if name in ("spain-hl-conversation", "greece-hillside") else "800x800>"
+            subprocess.run(["convert", os.path.join(ROOT, "assets", "photos", name + ".webp"), "-resize", size,
                             "-strip", "-sampling-factor", "4:2:0", "-quality", "66", "-interlace", "JPEG", dst], check=True)
-    return html.replace(src, f"file://{d}/")
+        html = html.replace(f"{src}{name}.webp", f"file://{dst}")
+    return html
 
 
 def render(html, out):

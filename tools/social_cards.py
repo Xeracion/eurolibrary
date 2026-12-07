@@ -18,11 +18,11 @@ PH = f"file://{ROOT}/assets/photos/"
 OUT = os.path.join(ROOT, "assets", "social")
 
 CARDS = {
-    "home": ("greece-ios-group.jpg", "50% 55%", "Erasmus+ project", "5 countries, 5 topics, 5 ways to move",
+    "home": ("greece-ios-group.webp", "50% 55%", "Erasmus+ project", "5 countries, 5 topics, 5 ways to move",
              "A living library made of people"),
-    "about": ("about-banner.jpg", "50% 28%", "About", "About Eurolibrary",
+    "about": ("about-banner.webp", "50% 28%", "About", "About Eurolibrary",
               "Five organisations, five countries, one living library"),
-    "hl": ("human-library-talk.jpg", "50% 50%", "Guide and handbook", "The Human Library guide",
+    "hl": ("human-library-talk.webp", "50% 50%", "Guide and handbook", "The Human Library guide",
            "What it is and how to organise one"),
     "podcast": (None, None, "Podcast", "People of EU",
                 "100 stories worth sharing from all over Europe"),
@@ -36,8 +36,8 @@ for k in build.CHAPTERS:
 def html(photo, pos, kicker, title, sub):
     bg = (f"background:linear-gradient(90deg,rgba(27,25,23,.9) 0%,rgba(27,25,23,.68) 46%,rgba(27,25,23,.12) 100%),"
           f"url('{PH}{photo}') {pos}/cover") if photo else (
-          f"background:linear-gradient(90deg,rgba(27,25,23,.92),rgba(27,25,23,.7)),url('file://{ROOT}/assets/podcast/show.jpg') center/cover")
-    cover = (f'<div class="cv"><img src="file://{ROOT}/assets/podcast/show.jpg"></div>' if not photo else "")
+          f"background:linear-gradient(90deg,rgba(27,25,23,.92),rgba(27,25,23,.7)),url('file://{ROOT}/assets/podcast/show.webp') center/cover")
+    cover = (f'<div class="cv"><img src="file://{ROOT}/assets/podcast/show.webp"></div>' if not photo else "")
     size = 74 if len(title) < 22 else 62 if len(title) < 36 else 52
     return f"""<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:'DM Serif Display';src:url('file://{FONTS}/DMSerifDisplay-400.woff2') format('woff2')}}

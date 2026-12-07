@@ -31,7 +31,7 @@ CH = {
     "bulgaria": dict(
         file="bulgaria.html", no=1, name="The Balkan Express", country="Bulgaria",
         mode="by train", mode_short="Train", dates="23 to 30 June 2025", topic="Entrepreneurship",
-        hero="photos/bulgaria-hero.jpg", hero_alt="A blue regional train on the tracks",
+        hero="photos/bulgaria-hero.webp", hero_alt="A blue regional train on the tracks",
         subtitle="A journey by train through stories and startups",
         tagline="Like an Interrail, but for entrepreneurs.",
         intro=[
@@ -52,17 +52,17 @@ CH = {
         route_h="Corner to corner of the country",
         route_p="More than 500 km by train with the international Eurolibrary team, with stops in four cities.",
         stops=[
-            ("23 to 24 June", "Sofia", "Roman history, Orthodox churches and edgy street art, with mountain views and a young, lively energy.", "photos/bulgaria-sofia.jpg", "Panorama of Sofia at sunset"),
-            ("25 June", "Plovdiv", "Europe's oldest continuously inhabited city, where ancient Roman theatres meet colourful creative quarters.", "photos/bulgaria-plovdiv.jpg", "A cobbled street in Plovdiv"),
-            ("26 June", "Stara Zagora", "Modern and green with ancient roots: Roman ruins, the Neolithic Museum and the quiet charm of central Bulgaria.", "photos/bulgaria-stara-zagora.jpg", "View over Stara Zagora"),
-            ("27 to 29 June", "Varna", "The pearl of the Black Sea, with golden beaches, Roman baths and lively nights. Summer, culture and sea in one place.", "photos/bulgaria-varna.jpg", "The beach at Varna"),
+            ("23 to 24 June", "Sofia", "Roman history, Orthodox churches and edgy street art, with mountain views and a young, lively energy.", "photos/bulgaria-sofia.webp", "Panorama of Sofia at sunset"),
+            ("25 June", "Plovdiv", "Europe's oldest continuously inhabited city, where ancient Roman theatres meet colourful creative quarters.", "photos/bulgaria-plovdiv.webp", "A cobbled street in Plovdiv"),
+            ("26 June", "Stara Zagora", "Modern and green with ancient roots: Roman ruins, the Neolithic Museum and the quiet charm of central Bulgaria.", "photos/bulgaria-stara-zagora.webp", "View over Stara Zagora"),
+            ("27 to 29 June", "Varna", "The pearl of the Black Sea, with golden beaches, Roman baths and lively nights. Summer, culture and sea in one place.", "photos/bulgaria-varna.webp", "The beach at Varna"),
         ],
         side=None,
     ),
     "spain": dict(
         file="spain.html", no=2, name="Buen Camino", country="Spain",
         mode="on foot", mode_short="On foot", dates="26 July to 2 August 2025", topic="Mental health",
-        hero="photos/spain-hero.jpg", hero_alt="Three walkers with backpacks on a country road in Galicia",
+        hero="photos/spain-hero.webp", hero_alt="Three walkers with backpacks on a country road in Galicia",
         subtitle="An intense journey about mental health",
         tagline="A pilgrimage to the inner self.",
         intro=[
@@ -84,38 +84,38 @@ CH = {
         route_h="Five stops on the English Way",
         route_p="From the Atlantic coast to Santiago de Compostela, one stage at a time.",
         stops=[
-            ("26 to 27 July", "Pontedeume", "A lovely medieval town to get ready, mind and legs, before the first steps away from the Atlantic.", "photos/spain-group-street.jpg", "The group sitting together on a street in Pontedeume"),
-            ("28 July", "Betanzos", "Said by many to serve the best tortilla in the world. Tasted with locals while celebrating the first public event in its stone streets.", "photos/spain-hl-talk.jpg", "Two people in conversation during a Human Library in a town square"),
-            ("29 July", "Ordes", "A modern town halfway along the route, and the place to rest, reflect and recharge for the final kilometres.", "photos/spain-church.jpg", "A stone chapel with a bell tower in the Galician countryside"),
-            ("30 July", "Sigüeiro", "The last stop before Santiago, with parks, forest and a river, and friendly locals keen to listen to the stories.", "photos/spain-picnic.jpg", "Three walkers resting and smiling on the roadside"),
-            ("31 July to 2 August", "Santiago de Compostela", "The magical city hosted the last and most important part of the trip: time to digest everything collected along the Way.", "photos/spain-obradoiro-group.jpg", "Pilgrims hugging in front of Santiago cathedral"),
+            ("26 to 27 July", "Pontedeume", "A lovely medieval town to get ready, mind and legs, before the first steps away from the Atlantic.", "photos/spain-group-street.webp", "The group sitting together on a street in Pontedeume"),
+            ("28 July", "Betanzos", "Said by many to serve the best tortilla in the world. Tasted with locals while celebrating the first public event in its stone streets.", "photos/spain-hl-talk.webp", "Two people in conversation during a Human Library in a town square"),
+            ("29 July", "Ordes", "A modern town halfway along the route, and the place to rest, reflect and recharge for the final kilometres.", "photos/spain-church.webp", "A stone chapel with a bell tower in the Galician countryside"),
+            ("30 July", "Sigüeiro", "The last stop before Santiago, with parks, forest and a river, and friendly locals keen to listen to the stories.", "photos/spain-picnic.webp", "Three walkers resting and smiling on the roadside"),
+            ("31 July to 2 August", "Santiago de Compostela", "The magical city hosted the last and most important part of the trip: time to digest everything collected along the Way.", "photos/spain-obradoiro-group.webp", "Pilgrims hugging in front of Santiago cathedral"),
         ],
         side=None,
         gallery_h="Photos from the road",
         gallery_p="From the first kilometres to the Obradoiro square. Tap a photo to see it larger.",
         gallery_link=("View the full album", "https://photos.app.goo.gl/FBvjyPFJJKJQ9BHe8"),
         gallery=[
-            ("photos/spain-viewpoint.jpg", "A walker standing on a rock above a Galician landscape", "50% 50%"),
-            ("photos/spain-landscape.jpg", "A river valley under a cloudy sky seen from the Way", "50% 50%"),
-            ("photos/spain-town.jpg", "A Galician town of white glazed balconies on a hill", "50% 50%"),
-            ("photos/spain-hl-table.jpg", "A volunteer at the Human Library registration table", "50% 30%"),
-            ("photos/spain-hl-conversation.jpg", "A reader and a human book talking during a Human Library", "30% 40%"),
-            ("photos/spain-human-library-setup.jpg", "A Human Library table under a blue tent in a town square", "50% 50%"),
-            ("photos/spain-landscape-2.jpg", "Rolling green hills under a wide sky", "50% 50%"),
-            ("photos/spain-selfie.jpg", "A smiling walker in a sun hat taking a selfie on the road", "50% 50%"),
-            ("photos/spain-walkers-women.jpg", "Three walkers coming down a village street", "50% 50%"),
-            ("photos/spain-walkers-hands.jpg", "Walkers raising their arms on a tree lined road", "50% 50%"),
-            ("photos/spain-hostel-group.jpg", "The group resting together on a sofa after a day of walking", "50% 50%"),
-            ("photos/spain-walkers-path.jpg", "Walkers with backpacks on a path between fields", "50% 50%"),
-            ("photos/spain-hug.jpg", "Two pilgrims hugging in front of Santiago cathedral", "50% 66%"),
-            ("photos/spain-santiago-arrival.jpg", "The group arriving in the Obradoiro square", "50% 50%"),
-            ("photos/spain-cathedral.jpg", "The facade of Santiago cathedral seen from below", "50% 22%"),
+            ("photos/spain-viewpoint.webp", "A walker standing on a rock above a Galician landscape", "50% 50%"),
+            ("photos/spain-landscape.webp", "A river valley under a cloudy sky seen from the Way", "50% 50%"),
+            ("photos/spain-town.webp", "A Galician town of white glazed balconies on a hill", "50% 50%"),
+            ("photos/spain-hl-table.webp", "A volunteer at the Human Library registration table", "50% 30%"),
+            ("photos/spain-hl-conversation.webp", "A reader and a human book talking during a Human Library", "30% 40%"),
+            ("photos/spain-human-library-setup.webp", "A Human Library table under a blue tent in a town square", "50% 50%"),
+            ("photos/spain-landscape-2.webp", "Rolling green hills under a wide sky", "50% 50%"),
+            ("photos/spain-selfie.webp", "A smiling walker in a sun hat taking a selfie on the road", "50% 50%"),
+            ("photos/spain-walkers-women.webp", "Three walkers coming down a village street", "50% 50%"),
+            ("photos/spain-walkers-hands.webp", "Walkers raising their arms on a tree lined road", "50% 50%"),
+            ("photos/spain-hostel-group.webp", "The group resting together on a sofa after a day of walking", "50% 50%"),
+            ("photos/spain-walkers-path.webp", "Walkers with backpacks on a path between fields", "50% 50%"),
+            ("photos/spain-hug.webp", "Two pilgrims hugging in front of Santiago cathedral", "50% 66%"),
+            ("photos/spain-santiago-arrival.webp", "The group arriving in the Obradoiro square", "50% 50%"),
+            ("photos/spain-cathedral.webp", "The facade of Santiago cathedral seen from below", "50% 22%"),
         ],
     ),
     "netherlands": dict(
         file="netherlands.html", no=3, name="The Dutch Way", country="The Netherlands",
         mode="by bike", mode_short="By bike", dates="1 to 8 September 2025", topic="Healthy lifestyle",
-        hero="photos/netherlands-hero.jpg", hero_alt="The whole group gathered around a table, smiling at the camera",
+        hero="photos/netherlands-hero.webp", hero_alt="The whole group gathered around a table, smiling at the camera",
         subtitle="A journey by bike through stories about a healthy lifestyle",
         tagline="Pedal through Friesland, inspire with your lifestyle.",
         intro=[
@@ -138,38 +138,38 @@ CH = {
         route_h="Across the whole province",
         route_p="More than 150 km by bike through Friesland with the international Eurolibrary team.",
         stops=[
-            ("1 September", "Leeuwarden", "Historic canals, bold street art and Frisian pride. Open skies, cosy cafés and a creative, down to earth vibe.", "photos/netherlands-leeuwarden.jpg", "Participants posing together on a street in a Dutch town", "50% 55%"),
-            ("1 to 3 September", "Sint Annaparochie", "A quiet village with big stories: poetic landscapes, local pride and the roots of Rembrandt's love story. Calm meets curiosity.", "photos/netherlands-annaparochie.jpg", "Participants crouching and smiling on a grass dike", "50% 45%"),
-            ("3 to 5 September", "Terschelling", "Where sea meets sky: windswept beaches, endless bike paths and a rhythm made of nature, freedom and inspiration.", "photos/netherlands-ferry.jpg", "Two participants laughing on the deck of a ferry", "85% 40%"),
-            ("5 to 8 September", "Goingarijp", "Tucked between lakes and meadows, a place to slow down and discover Friesland on the water. A hidden gem for nature and sailing lovers.", "photos/netherlands-sailors.jpg", "Participants laughing in life jackets on a sailing boat", "50% 80%"),
+            ("1 September", "Leeuwarden", "Historic canals, bold street art and Frisian pride. Open skies, cosy cafés and a creative, down to earth vibe.", "photos/netherlands-leeuwarden.webp", "Participants posing together on a street in a Dutch town", "50% 55%"),
+            ("1 to 3 September", "Sint Annaparochie", "A quiet village with big stories: poetic landscapes, local pride and the roots of Rembrandt's love story. Calm meets curiosity.", "photos/netherlands-annaparochie.webp", "Participants crouching and smiling on a grass dike", "50% 45%"),
+            ("3 to 5 September", "Terschelling", "Where sea meets sky: windswept beaches, endless bike paths and a rhythm made of nature, freedom and inspiration.", "photos/netherlands-ferry.webp", "Two participants laughing on the deck of a ferry", "85% 40%"),
+            ("5 to 8 September", "Goingarijp", "Tucked between lakes and meadows, a place to slow down and discover Friesland on the water. A hidden gem for nature and sailing lovers.", "photos/netherlands-sailors.webp", "Participants laughing in life jackets on a sailing boat", "50% 80%"),
         ],
-        side=("photos/netherlands-cyclists-smiling.jpg", "Three participants smiling on their bikes"),
+        side=("photos/netherlands-cyclists-smiling.webp", "Three participants smiling on their bikes"),
         gallery_h="Photos from the ride",
         gallery_p="Bikes, ferries, sailboats and long dinners. Tap a photo to see it larger.",
         gallery_link=("View the full album", "https://photos.app.goo.gl/QfrxSffqHgeStmjM6"),
         gallery_portrait=True,
         gallery=[
-            ("photos/netherlands-cyclists-pair.jpg", "Two participants smiling as they cycle along a country path", "50% 50%"),
-            ("photos/netherlands-cyclists.jpg", "Cyclists riding side by side in the Frisian countryside", "50% 50%"),
-            ("photos/netherlands-tandem.jpg", "Two participants on a tandem bike on the deck of a ferry", "50% 50%"),
-            ("photos/netherlands-ferry-hug.jpg", "Two participants hugging in a ferry corridor", "50% 50%"),
-            ("photos/netherlands-boat-chat.jpg", "Participants chatting on a boat under a cloudy sky", "50% 50%"),
-            ("photos/netherlands-sailing.jpg", "Participants sailing together on a Frisian lake", "50% 50%"),
-            ("photos/netherlands-sailboat.jpg", "A white sailboat with a blue striped hull on a lake", "50% 50%"),
-            ("photos/netherlands-dinner.jpg", "A long candlelit dinner table", "50% 50%"),
-            ("photos/netherlands-cooks.jpg", "Two cooks in aprons smiling at the camera", "50% 50%"),
-            ("photos/netherlands-apron.jpg", "Two participants in aprons asking for silence", "50% 50%"),
-            ("photos/netherlands-table.jpg", "Participants talking around a table", "50% 50%"),
-            ("photos/netherlands-talk.jpg", "Two participants in conversation on the grass", "50% 50%"),
-            ("photos/netherlands-grass.jpg", "Three participants laughing together on the grass", "50% 50%"),
-            ("photos/netherlands-fierljeppen.jpg", "A participant pole vaulting over a canal", "50% 50%"),
-            ("photos/netherlands-couple.jpg", "Two participants smiling and hugging", "50% 50%"),
+            ("photos/netherlands-cyclists-pair.webp", "Two participants smiling as they cycle along a country path", "50% 50%"),
+            ("photos/netherlands-cyclists.webp", "Cyclists riding side by side in the Frisian countryside", "50% 50%"),
+            ("photos/netherlands-tandem.webp", "Two participants on a tandem bike on the deck of a ferry", "50% 50%"),
+            ("photos/netherlands-ferry-hug.webp", "Two participants hugging in a ferry corridor", "50% 50%"),
+            ("photos/netherlands-boat-chat.webp", "Participants chatting on a boat under a cloudy sky", "50% 50%"),
+            ("photos/netherlands-sailing.webp", "Participants sailing together on a Frisian lake", "50% 50%"),
+            ("photos/netherlands-sailboat.webp", "A white sailboat with a blue striped hull on a lake", "50% 50%"),
+            ("photos/netherlands-dinner.webp", "A long candlelit dinner table", "50% 50%"),
+            ("photos/netherlands-cooks.webp", "Two cooks in aprons smiling at the camera", "50% 50%"),
+            ("photos/netherlands-apron.webp", "Two participants in aprons asking for silence", "50% 50%"),
+            ("photos/netherlands-table.webp", "Participants talking around a table", "50% 50%"),
+            ("photos/netherlands-talk.webp", "Two participants in conversation on the grass", "50% 50%"),
+            ("photos/netherlands-grass.webp", "Three participants laughing together on the grass", "50% 50%"),
+            ("photos/netherlands-fierljeppen.webp", "A participant pole vaulting over a canal", "50% 50%"),
+            ("photos/netherlands-couple.webp", "Two participants smiling and hugging", "50% 50%"),
         ],
     ),
     "greece": dict(
         file="greece.html", no=4, name="Waves of Hope", country="Greece",
         mode="by ferry", mode_short="By ferry", dates="2 to 9 October 2025", topic="Migration",
-        hero="photos/greece-hero.jpg", hero_alt="The whole group gathered on the ferry deck with the sea behind them",
+        hero="photos/greece-hero.webp", hero_alt="The whole group gathered on the ferry deck with the sea behind them",
         subtitle="A journey by ferry through stories about migration",
         tagline="No borders. Just islands.",
         intro=[
@@ -192,38 +192,38 @@ CH = {
         route_h="Island hopping, step by step",
         route_p="The project closed where it began, in the port of Piraeus.",
         stops=[
-            ("2 October", "Piraeus, Athens", "A night in a hotel close to the port, then an early start to catch the ferry to Ios.", "photos/greece-piraeus.jpg", "Participants with backpacks boarding the ferry at the port of Piraeus", "50% 40%"),
-            ("3 to 5 October", "Ios", "After an eight hour ferry, the first island. The group got to know each other, introduced the project and ran the first Human Library.", "photos/greece-ios.jpg", "The group on a hilltop above the whitewashed town of Ios", "50% 60%"),
-            ("5 to 7 October", "Folegandros", "Time to prepare and visit a local school, and to organise the second Human Library in the Chora, the main square.", "photos/greece-folegandros.jpg", "Participants gathered in the Chora of Folegandros for the Human Library", "50% 60%"),
-            ("7 to 8 October", "Sifnos", "A three hour ferry ride to share stories on board, then a second school visit and the last local event.", "photos/greece-sifnos.jpg", "Participants by the turquoise sea in Sifnos", "50% 55%"),
-            ("8 to 9 October", "Piraeus, Athens", "The last ferry from Sifnos brought the group back to the port and the same accommodation as the first night. 9 October was departures day.", "photos/greece-return.jpg", "Participants waiting with their luggage at the port", "50% 50%"),
+            ("2 October", "Piraeus, Athens", "A night in a hotel close to the port, then an early start to catch the ferry to Ios.", "photos/greece-piraeus.webp", "Participants with backpacks boarding the ferry at the port of Piraeus", "50% 40%"),
+            ("3 to 5 October", "Ios", "After an eight hour ferry, the first island. The group got to know each other, introduced the project and ran the first Human Library.", "photos/greece-ios.webp", "The group on a hilltop above the whitewashed town of Ios", "50% 60%"),
+            ("5 to 7 October", "Folegandros", "Time to prepare and visit a local school, and to organise the second Human Library in the Chora, the main square.", "photos/greece-folegandros.webp", "Participants gathered in the Chora of Folegandros for the Human Library", "50% 60%"),
+            ("7 to 8 October", "Sifnos", "A three hour ferry ride to share stories on board, then a second school visit and the last local event.", "photos/greece-sifnos.webp", "Participants by the turquoise sea in Sifnos", "50% 55%"),
+            ("8 to 9 October", "Piraeus, Athens", "The last ferry from Sifnos brought the group back to the port and the same accommodation as the first night. 9 October was departures day.", "photos/greece-return.webp", "Participants waiting with their luggage at the port", "50% 50%"),
         ],
-        side=("photos/greece-side.jpg", "Participants smiling together on the ferry deck"),
+        side=("photos/greece-side.webp", "Participants smiling together on the ferry deck"),
         gallery_h="Photos from the islands",
         gallery_p="Ferries, whitewashed squares, school courtyards and sunsets. Tap a photo to see it larger.",
         gallery_link=("View the full album", "https://photos.app.goo.gl/DerMeM1c22HKJRPC6"),
         gallery=[
-            ("photos/greece-ferry-circle.jpg", "Participants sitting in a circle on the ferry", "50% 50%"),
-            ("photos/greece-ferry-hug.jpg", "A group hug on the ferry", "50% 50%"),
-            ("photos/greece-ferry-joy.jpg", "Participants laughing in a huddle on board", "50% 50%"),
-            ("photos/greece-sunset-group.jpg", "The group posing at sunset with a green dinosaur plush", "50% 50%"),
-            ("photos/greece-performance.jpg", "Participants performing in front of an audience", "50% 50%"),
-            ("photos/greece-ios-group.jpg", "A group photo on the hill above Ios", "50% 50%"),
-            ("photos/greece-hillside.jpg", "Participants gathered on a hillside in Folegandros", "50% 50%"),
-            ("photos/greece-lunch.jpg", "A long outdoor lunch in a village square", "50% 50%"),
-            ("photos/greece-red-room.jpg", "A conversation circle in a room with red curtains", "50% 50%"),
-            ("photos/greece-school-banners.jpg", "Participants standing by the Eurolibrary banners at a school", "50% 50%"),
-            ("photos/greece-mountain-road.jpg", "The whole group on a mountain road", "50% 50%"),
-            ("photos/greece-circle-dance.jpg", "Students and participants dancing in a circle", "50% 50%"),
-            ("photos/greece-school-group.jpg", "A big group photo with the students of Sifnos", "50% 50%"),
-            ("photos/greece-harbour.jpg", "Two participants chatting by the harbour with a cat", "50% 50%"),
-            ("photos/greece-cats-sea.jpg", "Participants relaxing by the sea in Sifnos", "50% 50%"),
+            ("photos/greece-ferry-circle.webp", "Participants sitting in a circle on the ferry", "50% 50%"),
+            ("photos/greece-ferry-hug.webp", "A group hug on the ferry", "50% 50%"),
+            ("photos/greece-ferry-joy.webp", "Participants laughing in a huddle on board", "50% 50%"),
+            ("photos/greece-sunset-group.webp", "The group posing at sunset with a green dinosaur plush", "50% 50%"),
+            ("photos/greece-performance.webp", "Participants performing in front of an audience", "50% 50%"),
+            ("photos/greece-ios-group.webp", "A group photo on the hill above Ios", "50% 50%"),
+            ("photos/greece-hillside.webp", "Participants gathered on a hillside in Folegandros", "50% 50%"),
+            ("photos/greece-lunch.webp", "A long outdoor lunch in a village square", "50% 50%"),
+            ("photos/greece-red-room.webp", "A conversation circle in a room with red curtains", "50% 50%"),
+            ("photos/greece-school-banners.webp", "Participants standing by the Eurolibrary banners at a school", "50% 50%"),
+            ("photos/greece-mountain-road.webp", "The whole group on a mountain road", "50% 50%"),
+            ("photos/greece-circle-dance.webp", "Students and participants dancing in a circle", "50% 50%"),
+            ("photos/greece-school-group.webp", "A big group photo with the students of Sifnos", "50% 50%"),
+            ("photos/greece-harbour.webp", "Two participants chatting by the harbour with a cat", "50% 50%"),
+            ("photos/greece-cats-sea.webp", "Participants relaxing by the sea in Sifnos", "50% 50%"),
         ],
     ),
     "portugal": dict(
         file="portugal.html", no=5, name="Green on Wheels", country="Portugal",
         mode="by campervan", mode_short="By campervan", dates="2 to 9 November 2025", topic="Sustainability",
-        hero="photos/portugal-hero.jpg", hero_alt="Campervans driving along the coast of southern Portugal",
+        hero="photos/portugal-hero.webp", hero_alt="Campervans driving along the coast of southern Portugal",
         subtitle="A journey by campervan through stories about eco friendly lifestyles",
         tagline="Vanlife for environmentally friendly lifestyles.",
         intro=[
@@ -245,13 +245,13 @@ CH = {
         route_h="From Faro to the west coast and back",
         route_p="A route across the south of Portugal, from the Algarve shore inland and up the southwest coast.",
         stops=[
-            ("2 to 3 November", "Faro", "A youth hostel in the city centre to get to know each other and prepare for the road, plus the first Human Library as the trip hit the road.", "photos/portugal-faro.jpg", "The marina in Faro at dusk"),
-            ("4 to 5 November", "Santa Clara a Velha", "From the south coast inland, to a culturally rich village with beautiful landscapes. The first night on the road and the second Human Library.", "photos/portugal-santa-clara.jpg", "View over Santa Clara a Velha"),
-            ("5 to 6 November", "Odemira", "The southwest shore, a visit to an agroecological project and the third event.", "photos/portugal-odemira.jpg", "A beach near Odemira"),
-            ("6 to 7 November", "São Luís", "A lively village where social and ecological projects are growing, and the setting for the final event and a celebration of the journey.", "photos/portugal-sao-luis.jpg", "Hills around São Luís"),
+            ("2 to 3 November", "Faro", "A youth hostel in the city centre to get to know each other and prepare for the road, plus the first Human Library as the trip hit the road.", "photos/portugal-faro.webp", "The marina in Faro at dusk"),
+            ("4 to 5 November", "Santa Clara a Velha", "From the south coast inland, to a culturally rich village with beautiful landscapes. The first night on the road and the second Human Library.", "photos/portugal-santa-clara.webp", "View over Santa Clara a Velha"),
+            ("5 to 6 November", "Odemira", "The southwest shore, a visit to an agroecological project and the third event.", "photos/portugal-odemira.webp", "A beach near Odemira"),
+            ("6 to 7 November", "São Luís", "A lively village where social and ecological projects are growing, and the setting for the final event and a celebration of the journey.", "photos/portugal-sao-luis.webp", "Hills around São Luís"),
             ("8 to 9 November", "Faro", "The project finished where it started, with time to reflect on and celebrate the whole experience.", None, ""),
         ],
-        side=("photos/portugal-van.jpg", "A person looking out of a vintage campervan"),
+        side=("photos/portugal-van.webp", "A person looking out of a vintage campervan"),
     ),
 }
 
@@ -641,9 +641,9 @@ def home():
         </ul>
       </div>
       <div class="stack" aria-hidden="true">
-        <img src="assets/photos/spain-hero.jpg" alt="">
-        <img src="assets/photos/netherlands-hero.jpg" alt="">
-        <img src="assets/photos/greece-hero.jpg" alt="">
+        <img src="assets/photos/spain-hero.webp" alt="">
+        <img src="assets/photos/netherlands-hero.webp" alt="">
+        <img src="assets/photos/greece-hero.webp" alt="">
       </div>
     </div>
   </section>
@@ -663,7 +663,7 @@ def home():
   <section style="padding-top:0">
     <div class="wrap">
       <div class="pod-teaser">
-        <img src="assets/podcast/show.jpg" alt="People of EU podcast cover" width="200" height="200" loading="lazy">
+        <img src="assets/podcast/show.webp" alt="People of EU podcast cover" width="200" height="200" loading="lazy">
         <div>
           <h2 class="display h2">Prefer to listen?</h2>
           <p class="lead">People of EU is our podcast: short personal stories from across Europe, told by the people who lived them. Press play on any episode without leaving the site.</p>
@@ -721,7 +721,7 @@ def about():
         <h1 class="display h1">Plenty of Erasmus+ projects. None quite like this one.</h1>
         <p class="lead">Eurolibrary bridges cultural gaps by putting young people face to face with the communities they travel through. The result is more understanding, more empathy and lasting relationships, plus real tools to push back against discrimination and promote inclusion.</p>
       </div>
-      <div class="polaroid"><img src="assets/photos/about-banner.jpg" alt="Two participants with a Eurolibrary roll up banner" style="aspect-ratio:3/3.6"></div>
+      <div class="polaroid"><img src="assets/photos/about-banner.webp" alt="Two participants with a Eurolibrary roll up banner" style="aspect-ratio:3/3.6"></div>
     </div>
   </div>
 
@@ -745,8 +745,8 @@ def about():
         <p class="lead">Eurolibrary was born in 2021 from an Erasmus+ partnership between NGOs from Spain, Portugal, Bulgaria, the Netherlands and Greece.</p>
         <p>We started with one question: how do we get young Europeans to engage with each other in a meaningful way? The answer grew into a platform for cultural exchange and community connection, with a real impact on participants' lives.</p>
       </div>
-      <div class="photo-row"><figure><img src="assets/photos/about-classroom.jpg" alt="A participant presenting to a class of students"></figure>
-        <figure><img src="assets/photos/human-library-talk.jpg" alt="Two people talking during a Human Library"></figure></div>
+      <div class="photo-row"><figure><img src="assets/photos/about-classroom.webp" alt="A participant presenting to a class of students"></figure>
+        <figure><img src="assets/photos/human-library-talk.webp" alt="Two people talking during a Human Library"></figure></div>
     </div>
   </section>
 
@@ -880,7 +880,7 @@ def film_section(k):
       </div>
       <figure class="film">
         <div class="film-screen{" film-low" if k == "about" else ""}" data-film="{vid}">
-          <img src="assets/video/{k}.jpg" alt="{e(title)}: cover of the film about {e(subject)}" loading="lazy" width="1280" height="720">
+          <img src="assets/video/{k}.webp" alt="{e(title)}: cover of the film about {e(subject)}" loading="lazy" width="1280" height="720">
           <a class="film-play" href="{yt}" target="_blank" rel="noopener" aria-label="Play the film {e(title)}">{PLAY_SVG}</a>
         </div>
         <figcaption>
@@ -1312,7 +1312,7 @@ def human_library():
           <a class="btn btn-ghost" href="assets/downloads/eurolibrary-human-library-handbook.pdf" download>Download the handbook (PDF)</a>
         </div>
       </div>
-      <div class="polaroid"><img src="assets/photos/human-library-talk.jpg" alt="Two people talking during a Human Library"></div>
+      <div class="polaroid"><img src="assets/photos/human-library-talk.webp" alt="Two people talking during a Human Library"></div>
     </div>
   </div>
 
@@ -1427,7 +1427,7 @@ def human_library():
             <ul class="checklist small materials" aria-label="Materials">{materials}</ul>
           </div>
         </div>
-        <figure class="g-fig"><img src="assets/photos/spain-human-library-setup.jpg" alt="A Human Library table under a blue tent in a town square" loading="lazy"><figcaption class="sr">A Human Library set up in a town square</figcaption></figure>
+        <figure class="g-fig"><img src="assets/photos/spain-human-library-setup.webp" alt="A Human Library table under a blue tent in a town square" loading="lazy"><figcaption class="sr">A Human Library set up in a town square</figcaption></figure>
       </section>
 
       <section class="g-sec" id="books">
@@ -1492,8 +1492,8 @@ def human_library():
           <div class="pillar"><h3 class="display h3">Built on the first day</h3><p>Ice breakers, group agreements and small reflection groups came first. The Human Libraries filled days two to five.</p></div>
           <div class="pillar"><h3 class="display h3">Always something to do</h3><p>While some participants were books, others ran games, promoted the event and filmed short videos, so everybody had a role.</p></div>
         </div>
-        <div class="photo-row" style="margin-top:32px"><figure><img src="assets/photos/greece-red-room.jpg" alt="A conversation circle in a room with red curtains" loading="lazy"></figure>
-        <figure><img src="assets/photos/human-library-table.jpg" alt="An information table with leaflets and a small globe" loading="lazy"></figure></div>
+        <div class="photo-row" style="margin-top:32px"><figure><img src="assets/photos/greece-red-room.webp" alt="A conversation circle in a room with red curtains" loading="lazy"></figure>
+        <figure><img src="assets/photos/human-library-table.webp" alt="An information table with leaflets and a small globe" loading="lazy"></figure></div>
         <p style="margin-top:24px"><a class="btn btn-ghost" href="index.html#destinations">See the five chapters</a></p>
       </section>
 
@@ -1597,7 +1597,7 @@ def podcast():
           <a class="btn btn-ghost" href="#episodes">Browse the episodes</a>
         </div>
       </div>
-      <div class="polaroid"><img src="assets/podcast/show.jpg" alt="People of EU podcast cover: an orange cassette tape and the words 100 stories worth sharing from all over Europe" style="aspect-ratio:1/1"></div>
+      <div class="polaroid"><img src="assets/podcast/show.webp" alt="People of EU podcast cover: an orange cassette tape and the words 100 stories worth sharing from all over Europe" style="aspect-ratio:1/1"></div>
     </div>
   </div>
 
@@ -1615,7 +1615,7 @@ def podcast():
         </div>
         <div class="pod-embed" id="show-embed">
           <button class="pod-load" type="button" data-src="https://open.spotify.com/embed/show/{PODCAST_ID}?utm_source=generator">
-            <img src="assets/podcast/show.jpg" alt="" width="96" height="96">
+            <img src="assets/podcast/show.webp" alt="" width="96" height="96">
             <span class="display">Load the Spotify player</span>
             <small>Content is loaded from Spotify, which may set cookies.</small>
           </button>
@@ -1838,12 +1838,9 @@ def clean_links(doc):
     return re.sub(r'href="([a-z][a-z-]*)\.html(#[^"]*)?"', repl, doc)
 
 
-WEBP_RE = re.compile(r'assets/((?:photos|video|podcast)/[\w/.-]+?)\.jpg')
-
-
 def ensure_webp():
-    """Crea (o pone al día) la copia .webp de cada foto de la web.
-    Los .jpg se quedan como originales para el manual y las tarjetas sociales."""
+    """Convierte a .webp cualquier foto nueva que se haya añadido en .jpg y borra el .jpg.
+    La web, el manual y las tarjetas sociales usan solo los .webp."""
     for sub in ("photos", "video", "podcast", "podcast/ep"):
         d = os.path.join(ROOT, "assets", sub)
         for n in sorted(os.listdir(d)):
@@ -1851,17 +1848,11 @@ def ensure_webp():
                 continue
             src = os.path.join(d, n)
             dst = src[:-4] + ".webp"
-            if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
-                continue
             try:
                 subprocess.run(["convert", src, "-strip", "-quality", "74", "-define", "webp:method=6", dst], check=True)
+                os.unlink(src)
             except (OSError, subprocess.CalledProcessError) as err:
                 print("aviso: no se pudo crear", dst, err)
-
-
-def use_webp(doc):
-    return WEBP_RE.sub(lambda m: f"assets/{m.group(1)}.webp"
-                       if os.path.exists(os.path.join(ROOT, "assets", m.group(1) + ".webp")) else m.group(0), doc)
 
 
 def main():
@@ -1883,7 +1874,6 @@ def main():
         else:
             doc = doc.replace("<!--CSS-->", '<link rel="stylesheet" href="css/site.css">')
             doc = clean_links(doc)
-            doc = use_webp(doc)
             if name == "404.html":
                 # se sirve en cualquier ruta: los recursos relativos deben ser absolutos
                 doc = re.sub(r'(href|src)="(?!https?:|/|#|mailto:|tel:|data:)([^"]+)"', r'\1="/\2"', doc)

@@ -3,7 +3,7 @@
 
 Uso: python3 tools/podcast_sync.py
 Descarga el feed, descarta los episodios duplicados, guarda las portadas en assets/podcast/ep/
-(240 px) y escribe tools/podcast_all.py. Después hay que ejecutar python3 tools/build.py.
+(240 px, WebP) y escribe tools/podcast_all.py. Después hay que ejecutar python3 tools/build.py.
 Necesita curl y ImageMagick (convert)."""
 import html
 import os
@@ -48,12 +48,12 @@ def main():
         seen.add(key)
         date = parsedate_to_datetime(it.findtext("pubDate")).date().isoformat()
         img = it.find("itunes:image", NS).get("href")
-        name = guid[:8] + ".jpg"
+        name = guid[:8] + ".webp"
         dst = os.path.join(COVERS, name)
         if not os.path.exists(dst):
             tmp = dst + ".src"
             subprocess.run(["curl", "-sS", "-m", "60", "-L", "-o", tmp, img], check=True)
-            subprocess.run(["convert", tmp, "-resize", "240x240", "-quality", "76", "-strip", "-interlace", "JPEG", dst], check=True)
+            subprocess.run(["convert", tmp, "-resize", "240x240", "-quality", "74", "-strip", "-define", "webp:method=6", dst], check=True)
             os.unlink(tmp)
         num = NUMBER_FIX.get(title) or int(it.findtext("itunes:episode", namespaces=NS) or 0) or None
         out.append(dict(title=title, date=date, secs=seconds(it.findtext("itunes:duration", namespaces=NS)),

@@ -400,3 +400,7 @@ Las fotos de `assets/photos` se han recomprimido (calidad 72, progresivas, sin m
 ## Ronda 33: fotos en WebP
 
 `tools/build.py` crea una copia `.webp` (calidad 74) de cada foto de `assets/photos`, `assets/video` y `assets/podcast` cuando falta o el `.jpg` es más reciente, y las páginas enlazan a la versión WebP. Los `.jpg` se quedan como originales: los usan el manual en PDF y las tarjetas para redes sociales, que siguen en JPG porque Facebook, WhatsApp y LinkedIn los leen mejor. Una foto nueva basta con añadirla en `.jpg` y volver a ejecutar el build. Lo que descarga la web baja de 15 MB a 11,3 MB.
+
+## Ronda 34: fuera los JPG de las fotos
+
+Se han borrado los `.jpg` de `assets/photos`, `assets/video`, `assets/podcast` y `assets/podcast/ep` (186 archivos, unos 15 MB): ahora la única copia de cada foto es el `.webp`. El código ya nombra las fotos en `.webp`, y también las usan el manual (`tools/handbook.py` hace con ellas copias JPG reducidas en una carpeta temporal) y las tarjetas sociales. `tools/podcast_sync.py` guarda las portadas nuevas directamente en WebP. Si se añade una foto en `.jpg`, `tools/build.py` la convierte a `.webp` y borra el `.jpg`; luego hay que nombrarla en `.webp` en el código. Siguen en JPG las tarjetas de `assets/social` (para redes sociales) y las portadas del manual en `assets/downloads`.
