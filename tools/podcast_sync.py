@@ -3,7 +3,7 @@
 
 Uso: python3 tools/podcast_sync.py
 Descarga el feed, descarta los episodios duplicados, guarda las portadas en assets/podcast/ep/
-(400 px) y escribe tools/podcast_all.py. Después hay que ejecutar python3 tools/build.py.
+(240 px) y escribe tools/podcast_all.py. Después hay que ejecutar python3 tools/build.py.
 Necesita curl y ImageMagick (convert)."""
 import html
 import os
@@ -53,7 +53,7 @@ def main():
         if not os.path.exists(dst):
             tmp = dst + ".src"
             subprocess.run(["curl", "-sS", "-m", "60", "-L", "-o", tmp, img], check=True)
-            subprocess.run(["convert", tmp, "-resize", "400x400", "-quality", "80", "-strip", dst], check=True)
+            subprocess.run(["convert", tmp, "-resize", "240x240", "-quality", "76", "-strip", "-interlace", "JPEG", dst], check=True)
             os.unlink(tmp)
         num = NUMBER_FIX.get(title) or int(it.findtext("itunes:episode", namespaces=NS) or 0) or None
         out.append(dict(title=title, date=date, secs=seconds(it.findtext("itunes:duration", namespaces=NS)),

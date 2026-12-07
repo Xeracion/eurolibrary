@@ -392,3 +392,7 @@ Pendiente: revisión nativa de las cinco traducciones del manual, sobre todo los
 ## Ronda 31: manuales más ligeros
 
 `tools/handbook.py` usa para el PDF copias reducidas de las fotos (800 px, calidad 66; portada y contraportada a 1300 px), creadas en una carpeta temporal. Las fotos de la web no cambian. Cada manual pasa de unos 7 MB a unos 3 MB.
+
+## Ronda 32: fotos de la web más ligeras
+
+Las fotos de `assets/photos` se han recomprimido (calidad 72, progresivas, sin metadatos) y las verticales se han reducido a 1200 px de alto, manteniendo la proporción. Las portadas de episodios del podcast pasan a 240 px (se muestran a 112 px) y `tools/podcast_sync.py` ya las descarga a ese tamaño. Las miniaturas de los vídeos y la portada del podcast solo se han recomprimido. En total las imágenes de la web bajan de 22,7 MB a 15 MB.
