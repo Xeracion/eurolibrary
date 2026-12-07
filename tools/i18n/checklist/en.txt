@@ -1,0 +1,12 @@
+0cea547a5d	Eurolibrary Human Library checklist
+0db33b34cc	Eurolibrary
+21815ebccd	Human Library checklist
+21ea3c5ef2	Everything to prepare, run and close a Human Library, from three weeks before to the day after. Tick each box as you go.
+5ee7e9ae63	<b>Full guide</b><br>eurolibrary.eu/human-library
+b706173cbf	The six rules of the library
+b285f41207	<b>Timed loans.</b> A loan lasts around 20 to 30 minutes, and never more than 30. It can end earlier.
+c922818e10	<b>Register first.</b> Readers sign in at reception, receive the instructions and accept them explicitly.
+ec83b85ea7	<b>Your own story.</b> Books speak from the &quot;I&quot;. No generalisations, no apologies and no attempt to convince.
+3b1dabf2b8	<b>The right to say no.</b> A book can skip any question and end the loan if the conversation goes somewhere unwanted.
+8c75942e70	<b>Two readers at most.</b> To keep it a conversation and not a lecture, no more than two readers per book at once.
+23579c3f96	<b>Return it with care.</b> Readers hand the book back as they found it: treated with courtesy, kindness and confidentiality.

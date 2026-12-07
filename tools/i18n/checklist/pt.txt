@@ -1,0 +1,12 @@
+# Lista de comprobación (pt). Las demás frases vienen de tools/i18n/pt.txt
+0cea547a5d	Lista de verificação da Biblioteca Humana da Eurolibrary
+21815ebccd	Lista de verificação da Biblioteca Humana
+21ea3c5ef2	Tudo o que é preciso para preparar, conduzir e encerrar uma Biblioteca Humana, desde três semanas antes até ao dia seguinte. Marca cada quadrado à medida que avanças.
+5ee7e9ae63	<b>Guia completo</b><br>eurolibrary.eu/pt/human-library
+b706173cbf	As seis regras da biblioteca
+b285f41207	<b>Empréstimos com tempo.</b> Um empréstimo dura entre 20 e 30 minutos, e nunca mais de 30. Pode acabar mais cedo.
+c922818e10	<b>Primeiro, a inscrição.</b> Os leitores inscrevem-se na receção, recebem as instruções e aceitam-nas de forma explícita.
+ec83b85ea7	<b>A tua própria história.</b> Os livros falam a partir do «eu». Sem generalizações, sem pedidos de desculpa e sem tentar convencer.
+3b1dabf2b8	<b>O direito de dizer não.</b> Um livro pode saltar qualquer pergunta e terminar o empréstimo se a conversa for para onde não quer.
+8c75942e70	<b>No máximo dois leitores.</b> Para ser uma conversa e não uma palestra, não mais de dois leitores por livro de cada vez.
+23579c3f96	<b>Devolve-o com cuidado.</b> Os leitores devolvem o livro tal como o encontraram: com cortesia, amabilidade e confidencialidade.

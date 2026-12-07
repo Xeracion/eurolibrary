@@ -1,0 +1,12 @@
+# Lista de comprobación (nl). Las demás frases vienen de tools/i18n/nl.txt
+0cea547a5d	Human Library checklist van Eurolibrary
+21815ebccd	Human Library checklist
+21ea3c5ef2	Alles om een Human Library voor te bereiden, uit te voeren en af te sluiten, van drie weken vooraf tot de dag erna. Vink elk vakje af terwijl je bezig bent.
+5ee7e9ae63	<b>Volledige gids</b><br>eurolibrary.eu/nl/human-library
+b706173cbf	De zes regels van de bibliotheek
+b285f41207	<b>Uitleningen met een tijdslimiet.</b> Een uitlening duurt zo'n 20 tot 30 minuten, en nooit langer dan 30. Ze kan eerder eindigen.
+c922818e10	<b>Eerst inschrijven.</b> Lezers melden zich aan bij de receptie, krijgen de instructies en gaan er uitdrukkelijk mee akkoord.
+ec83b85ea7	<b>Je eigen verhaal.</b> Boeken spreken vanuit het "ik". Geen generalisaties, geen excuses en geen pogingen om te overtuigen.
+3b1dabf2b8	<b>Het recht om nee te zeggen.</b> Een boek mag elke vraag overslaan en de uitlening beëindigen als het gesprek een ongewenste kant op gaat.
+8c75942e70	<b>Maximaal twee lezers.</b> Om er een gesprek van te maken en geen lezing, niet meer dan twee lezers per boek tegelijk.
+23579c3f96	<b>Breng het zorgvuldig terug.</b> Lezers geven het boek terug zoals ze het kregen: met hoffelijkheid, vriendelijkheid en vertrouwelijkheid.

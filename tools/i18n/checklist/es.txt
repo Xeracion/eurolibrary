@@ -1,0 +1,12 @@
+# Lista de comprobación (es). Las demás frases vienen de tools/i18n/es.txt
+0cea547a5d	Lista de comprobación de la Biblioteca Humana de Eurolibrary
+21815ebccd	Lista de comprobación de la Biblioteca Humana
+21ea3c5ef2	Todo lo necesario para preparar, llevar a cabo y cerrar una Biblioteca Humana, desde tres semanas antes hasta el día después. Marca cada casilla a medida que avanzas.
+5ee7e9ae63	<b>Guía completa</b><br>eurolibrary.eu/es/human-library
+b706173cbf	Las seis normas de la biblioteca
+b285f41207	<b>Préstamos con tiempo.</b> Un préstamo dura entre 20 y 30 minutos, y nunca más de 30. Puede acabar antes.
+c922818e10	<b>Primero, el registro.</b> Los lectores se registran en la recepción, reciben las instrucciones y las aceptan de forma explícita.
+ec83b85ea7	<b>Tu propia historia.</b> Los libros hablan desde el «yo». Sin generalizaciones, sin disculpas y sin intentar convencer.
+3b1dabf2b8	<b>El derecho a decir que no.</b> Un libro puede saltarse cualquier pregunta y terminar el préstamo si la conversación va por donde no quiere.
+8c75942e70	<b>Dos lectores como máximo.</b> Para que sea una conversación y no una charla, no más de dos lectores por libro a la vez.
+23579c3f96	<b>Devuélvelo con cuidado.</b> Los lectores devuelven el libro tal como lo encontraron: con cortesía, amabilidad y confidencialidad.

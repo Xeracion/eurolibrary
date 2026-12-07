@@ -408,8 +408,9 @@ def main():
             miss |= m
             doc = head_links(doc, lang, slug)
             doc = relink(doc, lang)
-            # el manual en PDF y su portada, en el idioma de la página si existen
+            # el manual, la lista y la portada en PDF, en el idioma de la página si existen
             for en_name, tr_name in (("eurolibrary-human-library-handbook.pdf", f"eurolibrary-human-library-handbook-{lang}.pdf"),
+                                     ("eurolibrary-human-library-checklist.pdf", f"eurolibrary-human-library-checklist-{lang}.pdf"),
                                      ("handbook-cover.jpg", f"handbook-cover-{lang}.jpg")):
                 if os.path.exists(os.path.join(ROOT, "assets", "downloads", tr_name)):
                     doc = doc.replace(f"/assets/downloads/{en_name}", f"/assets/downloads/{tr_name}")
