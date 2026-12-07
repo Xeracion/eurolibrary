@@ -1,0 +1,877 @@
+# Handboek in het Nederlands. Formaat: id<TAB>vertaling. Zinnen die ook op de website staan, komen uit tools/i18n/nl.txt.
+0c5eccd794	Het Human Library handboek
+d7d7e9aa11	Methodisch handboek
+0bc55ea915	Hoe je een Human Library organiseert met jongeren en lokale gemeenschappen: de methode, de voorbereiding, de dag zelf en materialen die je meteen kunt gebruiken.
+28ad8ae8f7	Eerste editie, 2026
+49ea034ff7	Eurolibrary, een Erasmus+ project. Gefinancierd door de Europese Unie. De hier geuite standpunten en meningen zijn echter uitsluitend die van de auteur(s) en weerspiegelen niet noodzakelijk die van de Europese Unie of het Europees Uitvoerend Agentschap onderwijs en cultuur (EACEA). Noch de Europese Unie noch het EACEA kan daarvoor verantwoordelijk worden gehouden.
+4820c0d947	Uitgegeven onder de licentie Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0).
+99d058010d	Over Eurolibrary en dit handboek
+6cbe4cee02	Eurolibrary was een Erasmus+ project dat jongeren door vijf landen voerde om een levende bibliotheek van mensen te bouwen. Tussen juni en november 2025 brachten vijf mobiliteiten per trein, te voet, per fiets, per veerboot en per camper deelnemers uit Bulgarije, Griekenland, Nederland, Portugal en Spanje samen. In elke mobiliteit organiseerden ze Human Libraries met lokale gemeenschappen: op pleinen, op eilanden, in cafés en op scholen.
+f44bd781bf	Dit handboek is de nalatenschap van het project voor wie na ons komt: jongerenwerkers, docenten, bibliothecarissen, buurtorganisatoren en jongeren die zelf een Human Library willen organiseren. Het bundelt wat de methode is, wat we leerden door er twintig te organiseren, en een set materialen die je meteen kunt gebruiken.
+1ba799439b	mobiliteiten in 5 landen
+4c26b2f26d	jonge deelnemers
+fb83940f33	Zo gebruik je dit handboek
+62fa0525ae	Je hoeft het niet van begin tot eind te lezen. Kies de ingang die bij je past.
+956a41f2ca	Als je wilt
+8dc3261b77	Begin met
+e322cd9e5c	Begrijpen wat een Human Library is
+daa794264a	Deel 1, hoofdstukken 1 tot 4
+5a64d74897	Je eerste evenement vanaf nul plannen
+2ece0c6985	Deel 2, hoofdstukken 5 tot 9, en dan de checklist in bijlage A1
+64e51acbb4	De dag zelf in goede banen leiden
+51d91374f3	Deel 3, hoofdstukken 10 en 11, en het draaiboek in bijlage A2
+e7c14d35a2	Evalueren en delen wat er gebeurde
+2781020021	Deel 4, hoofdstukken 12 tot 14
+b54937e6e9	Formulieren, teksten en sjablonen kopiëren
+0473ed0cbb	De bijlagen, A1 tot A17: print ze of pas ze aan
+21ba8c6472	Elke bijlage is gemaakt om te kopiëren. Pas de tekst aan je taal, je publiek en je locatie aan, en laat je eigen organisatie de toestemmingsteksten controleren voordat je ze gebruikt.
+8efce45230	Het Eurolibrary partnerschap
+67c75f9465	Eurolibrary werd gecoördineerd door Asociación Xeración (Spanje), samen met AltVenturers, De Kracht van Sport (Nederland), The Future Now Association (Bulgarije) en GAIA Alentejo (Portugal). Het werd gefinancierd door het Erasmus+ programma van de Europese Unie.
+0dc318dbae	De sjablonen in de bijlagen zijn bedoeld om te kopiëren en aan te passen. Vermeld Eurolibrary als je ze hergebruikt. eurolibrary.eu
+f5cbdf6bfb	Inhoud
+3e8848c47b	Deel 1<small>Begrijpen</small>
+6b7deb6f73	Wat is een Human Library?
+b439493eb8	Veiligheid, ethiek en inclusie
+850f898a96	Deel 2<small>Voorbereiden</small>
+6fa9677df5	Plan je Human Library
+312e31766c	Kies en richt de locatie in
+f232b51535	Werf en bereid de boeken voor
+0c1e80d750	Bouw het team en trek lezers aan
+7729fdaf2d	Het Eurolibrary model
+2b972d2a92	Deel 3<small>Uitvoeren</small>
+c033a2890c	De dag zelf
+b22d5ba9c2	Toolkit voor begeleiders
+c618815662	Deel 4<small>Evalueren en delen</small>
+ca8b66b4f8	Evalueer en rapporteer
+3af86ca23d	Van de bibliotheek naar een podcast
+b3e0c6f184	Lessen en veelgestelde vragen
+e6dfe999ff	Bijlagen<small>Materialen en bronnen</small>
+a398ac60f8	Planningschecklist
+a01109fd97	Draaiboek van het evenement
+2184a1f81f	Oproep voor boeken
+97e4ed2f42	Profielformulier voor boeken
+2e647ef491	Werkblad voor de flaptekst
+6e1a7b086c	Trainingsprogramma voor boeken
+b11ad62904	Sjabloon voor de catalogus
+24ac353a02	Welkomsttekst voor de bibliothecaris
+8476aaf1df	Groepsafspraken
+b12b95a971	Inschrijfkaart voor lezers
+fd69db8dda	Uitleenregister
+b31db73be8	Feedbackformulier voor lezers
+32682e20a3	Nabesprekingsformulier voor boeken
+2d470849ca	Toestemmingsformulieren
+7a40f9eefb	Risico- en noodplanmatrix
+fc292740f7	Budgetchecklist
+dee3e187aa	Promotiekit
+1b5f768cb5	Bronnen en woordenlijst
+7712ff4949	Deel 1 · Begrijpen
+c51fa34d62	Het idee in één minuut
+c656cd6c5f	Een Human Library werkt als een gewone bibliotheek, met één verschil: de boeken zijn mensen. Een lezer kiest een titel uit de catalogus en de bibliothecaris stelt de lezer voor aan de persoon erachter. Zo'n twintig minuten praten ze, één op één of in een heel kleine groep. Daarna gaat het boek terug in de kast.
+d7d3a55a58	De mensen die zich als boek aanmelden, delen een deel van hun leven waar anderen vaak een oordeel over hebben of dat ze verkeerd begrijpen: migratie, een psychische uitdaging, een beperking, een ongewoon beroep of een levenskeuze die wenkbrauwen doet fronsen. Lezers komen nieuwsgierig, stellen eerlijke vragen en luisteren. Niemand hoeft het eens te zijn. Het doel is begrijpen.
+8e4876eb0d	In één zin
+8442162b09	Een Human Library is een veilige, gestructureerde ruimte waar mensen die elkaar normaal niet zouden ontmoeten een eerlijk gesprek kunnen voeren, zodat een echt mens de plaats inneemt van een stereotype.
+524237067b	De eerste Human Library vond plaats in 2000 op een muziekfestival in Denemarken, op initiatief van een vereniging tegen discriminatie. Festivalgangers konden tussen de concerten aanschuiven bij mensen die vaak door anderen een etiket kregen. Het idee verspreidde zich. In 2003 steunde de Raad van Europa de methode, en sindsdien zijn er Human Libraries georganiseerd op elk continent. De Human Library Organisation, die uit dat eerste evenement voortkwam, deelt advies op humanlibrary.org.
+2c603ee899	<b>Vooroordelen verminderen.</b> Onderzoek naar contact tussen groepen, dat begon met de psycholoog Gordon Allport in de jaren vijftig, laat zien dat betekenisvol en respectvol contact houdingen kan veranderen. Een Human Library creëert dat soort contact in korte tijd.
+bfe986b48b	<b>Empathie opbouwen.</b> Iemands verhaal in de eerste persoon horen is iets anders dan over een groep lezen.
+a089adb6c1	<b>Een stem geven.</b> Boeken bepalen wat ze delen, en gehoord worden geeft kracht.
+ffc401ba29	<b>Luisteren oefenen.</b> Lezers oefenen vragen stellen zonder te oordelen, en boeken vertellen zonder te overtuigen.
+754f74ab61	Wat het niet is
+bd3006f538	Een Human Library is geen
+eaebe47425	Omdat
+5f4861144c	Debat
+c6a57e4585	Boeken verdedigen geen standpunt en proberen niemand te overtuigen. Ze delen hun eigen verhaal.
+e070ce0294	Lezing of panel
+5fbbd80fa3	Gesprekken zijn één op één, of met hooguit twee lezers per boek, zodat ze persoonlijk blijven.
+97805f2922	Therapie of hulpverlening
+c4c802fb0b	Boeken kiezen wat ze delen en hoeven nooit meer te vertellen dan ze willen. Niemand wordt behandeld.
+46fd60796f	Voorstelling of dierentuin
+3b1c11ca7f	Boeken zijn gasten met rechten, geen tentoonstellingsstukken. Lezers zijn geen toeschouwers.
+dc79081b4c	"Mensen verdienen het om gehoord te worden."
+e4966a7874	Kernpunten
+1aacda98c9	Een Human Library is een gestructureerde gespreksruimte waar mensen de boeken zijn.
+5ea34582fb	Uitleningen zijn kort, vrijwillig en veilig: het boek bepaalt wat het deelt.
+fca4748869	Het doel is begrijpen, niet het eens worden of overtuigen.
+8c163b7fc3	Het werkt op pleinen, scholen, in bibliotheken, cafés en zelfs onderweg.
+de6fd0a5e5	Vijf rollen
+c341d8c118	Elke Human Library wordt gemaakt door mensen in vijf rollen. Bij een klein evenement kan één persoon twee rollen combineren, maar een boek mag tijdens dezelfde uitlening nooit ook bibliothecaris zijn.
+4a7fdd8c17	Boeken
+b2641802e6	Mensen die een deel van hun verhaal delen. Ze schrijven een korte flaptekst voor de catalogus, spreken in de eerste persoon en houden het recht om elke vraag te weigeren of een uitlening op elk moment te beëindigen. Ze hoeven geen experts te zijn en geen hele groep te vertegenwoordigen: ze spreken alleen voor zichzelf.
+bff628cf03	Lezers
+9f3587b595	Mensen uit het publiek die een boek lenen. Ze schrijven zich in, gaan akkoord met de regels, luisteren nieuwsgierig en stellen eerlijke, respectvolle vragen. Een lezer kan tijdens het evenement meerdere boeken lenen.
+a5b270b764	Bibliothecarissen
+7fdf88b953	De organisatoren en ceremoniemeesters. Ze richten de ruimtes in, verwelkomen lezers, leggen de regels uit, delen de catalogus uit, stellen lezer en boek aan elkaar voor, houden de tijd van elke uitlening bij, houden het uitleenregister bij en zorgen dat iedereen zich op zijn gemak voelt.
+51b0613ac0	Woordenboeken
+2b01c90f1a	Tolken voor uitleningen waarbij boek en lezer geen taal delen, of waarbij een van hen doof is. Ze houden het gesprek gaande en voegen geen meningen toe.
+baadb0701e	Promotors
+5967fc6b2f	Het team dat mensen binnenhaalt. In een openbare ruimte loopt niemand gegarandeerd langs, dus promotors leggen het idee op een speelse manier uit: flashmobs, free hugs, papieren pijlen of menselijke pijlen. Ze kunnen ook activiteiten voor kinderen doen terwijl de ouders lezen.
+6ad02ea44f	Vuistregel voor de teamgrootte
+3ea61487a2	Plan minstens zes boeken voor een kleine bibliotheek, zodat lezers echt kunnen kiezen. Reken op één bibliothecaris per drie of vier boeken, één persoon op de receptie en één of twee promotors als de locatie een openbare ruimte is. Bij Eurolibrary verdeelden groepen van zo'n vijfentwintig deelnemers zich over boeken, bibliothecarissen en promotors, en wisselden ze van rol tussen evenementen.
+c9aa3dc8c3	Een lezer gaat in volgorde door drie ruimtes.
+c8a0b5ccbe	Plattegrond van een Human Library: ingang, receptie, boekenkast en leesruimte
+c5bf99fd80	1 Receptie
+3ec4987177	balie
+8d4304b8b4	poster met regels
+7922af579c	inschrijflijst
+42733d497a	roll-up banner
+9210270391	3 Leesruimte
+975eb99a06	tafel 1
+f4148346ee	tafel 2
+850a9b7641	tafel 3
+b215b9c9e1	tafel 4
+8885804be6	2 Boekenkast
+4147005b97	boeken wachten, water,
+934931a73f	buiten gehoorsafstand
+124847ddd3	Ingang links. De stille hoek kan naast de boekenkast liggen.
+6d8c9b124d	Ruimte
+86845bebad	Wat er nodig is
+0c58ae9744	Welkom, regels, inschrijving en de catalogus.
+5b973262b7	Een balie, de gedrukte catalogus en een QR-code, een inschrijflijst en pennen, de regels op een poster.
+d18d8e453f	Waar boeken tussen uitleningen wachten, uit het zicht van de lezers.
+223e3745b5	Stoelen, water en snacks, een stille hoek, buiten gehoorsafstand van de leestafels.
+51a82619c6	Waar uitleningen plaatsvinden.
+510ea01adb	Tafels voor twee of drie mensen, fauteuils of stoelen, papieren tafelkleden voor aantekeningen, koffie en snacks, een timer.
+3bc66a5e2b	Vijf rollen: boeken, lezers, bibliothecarissen, woordenboeken en promotors.
+0497d448f4	Drie ruimtes, in deze volgorde: receptie, boekenkast en leesruimte.
+38a264e831	Begin met minstens zes boeken en één bibliothecaris per drie of vier boeken.
+aec06da489	Van het moment dat een lezer aankomt tot het boek terug in de kast staat, volgt elke uitlening dezelfde acht stappen. Een voorspelbare volgorde zorgt ervoor dat het onvoorspelbare deel, het gesprek, veilig voelt.
+dc416e1088	Stap
+d208fde745	Wat er gebeurt
+7d531617dd	Wie
+a5cd80b0d9	De lezer komt bij de receptie. De bibliothecaris begroet de lezer en legt de regels uit. De lezer schrijft zich in en gaat akkoord.
+199be44fb2	De lezer krijgt de catalogus: elk boek met een titel en een korte flaptekst. De lezer kiest het verhaal dat hij of zij wil lezen.
+4fef7e3bae	Boek, lezer
+9cc93ab99f	De bibliothecaris geeft aan wanneer de uitlening voorbij is. Het gesprek kan eerder eindigen. De duur is volledig aan te passen.
+4484681e6f	De lezer bedankt het boek. Boek en lezer zijn weer beschikbaar. De lezer kan een nieuwe uitlening vragen.
+dd72c87334	De bibliothecaris vraagt om een korte evaluatie en, met toestemming, een contactgegeven voor volgende evenementen. De uitlening wordt genoteerd.
+26fca1e8c2	Twintig tot dertig minuten werkt goed, en een uitlening mag nooit langer dan dertig minuten duren. Het is lang genoeg voor een echt gesprek en kort genoeg om een boek meerdere uitleningen te laten doen zonder moe te worden. Leg de duur vóór het evenement vast en laat de bibliothecarissen de tijd bewaken. Een gesprek kan altijd eerder eindigen.
+8c9b76269d	Het gesprek, 20 minuten
+e48a3570c5	2 min: voorstellen
+f14528183e	22 min: de tijd is om
+b00b26b9b6	25 min: terugbrengen
+effb392b15	30 min: feedback klaar
+b706173cbf	De zes regels van de bibliotheek
+78e1790e29	Regel
+46cfb3934a	In de praktijk
+fe594f7d2a	Zo'n 20 tot 30 minuten, nooit langer dan 30. Het kan eerder eindigen.
+bd9d35a72c	Acht stappen, altijd in dezelfde volgorde, van welkom tot feedback.
+657cafa514	Twintig tot dertig minuten, nooit langer dan dertig.
+6b0a77a406	De zes regels hangen op een poster bij de receptie.
+186a52cc8a	De methode werkt omdat mensen zich veilig voelen. Veiligheid is geen bijzaak, het is de taak van het hele team. Dit hoofdstuk beschrijft de principes die we volgden en de praktische stappen erachter.
+1a86e28b33	Vijf principes
+44b06cd27b	1. Vrijwillig en geïnformeerd
+980a128648	Niemand wordt onder druk gezet om boek te zijn. Vrijwilligers weten wat het evenement inhoudt, wat lezers kunnen vragen en wat ze mogen weigeren, voordat ze ja zeggen.
+74f07a9a3d	2. De regie ligt bij het boek
+b9d3dc8477	Boeken bepalen wat ze vertellen, wat ze overslaan en wanneer ze stoppen. Niemand hoeft een nee te verantwoorden.
+67f40636e1	3. Respect en vertrouwelijkheid
+402f8514f4	Wat in de leesruimte gezegd wordt, blijft daar. Foto's, opnames en aantekeningen vragen uitdrukkelijke toestemming.
+ba5affb77b	4. Zorg vooraf, tijdens en achteraf
+731c02eaf1	Voorbereiding, een bibliothecaris binnen zicht en een nabespreking achteraf: de zorg stopt niet als de uitlening stopt.
+fe51a88b0a	Zorgen voor de boeken
+00ddd3d109	<b>Kies een verhaal dat je rustig kunt vertellen.</b> Kies een deel van je leven dat je al genoeg hebt verwerkt om het te delen. Je hoeft niet alles te vertellen.
+66b7e45aa0	<b>Bepaal vooraf je grenzen.</b> Schrijf op over welke onderwerpen je niet praat en een zin voor als een vraag te ver gaat, zoals "Daar ga ik liever niet op in."
+a4a2c5219d	<b>Oefen met anderen.</b> Het verhaal vóór het evenement hardop vertellen en vragen horen, haalt de meeste verrassingen weg.
+acb1a099b3	<b>Rust tussen uitleningen.</b> Plan pauzes en laat boeken een ronde overslaan. Meerdere emotionele gesprekken achter elkaar zijn vermoeiend.
+d9d6f1fbbe	<b>Nabespreking.</b> Bied na het evenement een kort gesprek aan, of kleine reflectiegroepen. Bij Eurolibrary vormden we internationale groepen van vier of vijf deelnemers, een soort projectfamilie, als mensen bij wie je terechtkunt.
+f4b02e2fd6	Als een verhaal sterke emoties oproept
+17be6e5850	Onderbreek de uitlening, bedank de lezer en breng het boek naar de stille hoek. Bied water en gezelschap, geen advies. Herinner het boek eraan dat het voor vandaag mag stoppen. Weet vooraf wie kan helpen en hoe je zo nodig lokale hulpdiensten bereikt. Een Human Library is geen therapie, en van organisatoren wordt niet verwacht dat ze hulpverlener zijn.
+91c8f92a73	Zorgen voor de lezers
+55e4465470	Ook lezers nemen een risico: ze kunnen iets horen wat hen uitdaagt of wat raakt aan hun eigen ervaring. Leg de regels duidelijk uit, herinner hen eraan dat ook zij de uitlening kunnen beëindigen en vertel waar de stille hoek is. Vraag hen de discussies bij de deur te laten: nieuwsgierigheid is welkom, debat niet.
+bd431ca5b4	Werken met scholen en jongeren
+af34af98bb	Spreek het format vooraf af met de docenten en bevestig wie op elk moment verantwoordelijk is voor de leerlingen.
+de946e05c2	Controleer de nationale en schoolregels over toestemming. Vraag als veilige werkwijze toestemming aan ouders of voogden voordat je iemand onder de 18 fotografeert of opneemt.
+82d4926cdc	Houd de groepen klein. Zorg dat er altijd een bibliothecaris en een docent zicht hebben op de leestafels.
+6755e5b8ea	Bereid de boeken voor op de leeftijd van het publiek en spreek vooraf af welke onderwerpen extra zorg vragen.
+add9779066	Gegevens, foto's en opnames
+a6cc02dec3	Dit is algemeen advies, geen juridisch advies. Controleer welke regels in je land en binnen je organisatie gelden.
+32ea387199	<b>Vraag toestemming en zeg waarom.</b> Leg uit wat je met foto's, opnames of contactgegevens doet, en laat mensen nee zeggen.
+2cc9141583	<b>Verzamel alleen wat nodig is.</b> Een e-mailadres is genoeg om een nieuwsbrief te sturen. Verzamel niet meer.
+b545673057	<b>Bewaar het veilig en verwijder het.</b> Sla gegevens veilig op, deel ze alleen met wie ze nodig heeft en verwijder ze als ze hun doel hebben gediend.
+ada1166980	<b>Neem een uitlening nooit op zonder instemming van beide mensen.</b> Boeken kunnen hun toestemming later intrekken.
+1280f741b7	Inclusie en toegankelijkheid
+5fa1b68bb0	Kies een drempelvrije locatie met toegankelijke toiletten en een goede akoestiek, en vertel lezers dit vooraf.
+17c3961e4c	Bied een rustige ruimte en vermijd heel harde muziek.
+e8c6a0b561	Regel waar nodig gebarentolken of woordenboeken, en schrijf de catalogus in eenvoudige taal.
+ff05922f31	Let op je woorden. Vraag mensen hoe ze beschreven willen worden en vermijd termen die hen een etiket opplakken.
+624b32120f	Deelname is vrijwillig en geïnformeerd, en de regie blijft bij het boek.
+5a1b6a0bc4	Voorbereiden, toezicht houden en nabespreken: de zorg stopt niet als de uitlening stopt.
+e25f3cc11e	Vraag toestemming voor foto's, opnames en contactgegevens, en verzamel zo weinig mogelijk gegevens.
+c331c14d74	Plan toegankelijkheid en de veiligheid van jongeren vanaf het begin.
+da07312a22	Deel 2 · Voorbereiden
+c742856dc6	Bepaal voordat je een locatie boekt wat de Human Library moet bereiken en welk format daarbij past. Een duidelijk doel maakt elke volgende keuze makkelijker.
+631dca2ade	Begin bij het doel
+d26bbfc96b	Beantwoord vier vragen in een korte planningsbijeenkomst en schrijf de antwoorden op één pagina.
+002ff59811	Vraag
+543bb779a6	Voorbeeldantwoord
+9d768aa461	Waarom doen we dit?
+f7926cab1a	Om vooroordelen over migratie onder jongeren in onze stad uit te dagen.
+2ed8b01544	Wie zijn de lezers?
+5642820cfe	Middelbare scholieren en bezoekers van het stadsplein.
+413d516a4d	Wie zijn de boeken?
+ad71dca6f7	Jongeren met een migratieachtergrond die hun verhaal willen delen.
+cf72782f91	Hoe ziet succes eruit?
+3ebdc3d4b0	Lezers zeggen dat ze iets nieuws hebben geleerd, en boeken voelen zich trots en gerespecteerd.
+39a731a859	Kies een format
+6d7ae87f78	Het beste voor
+c935c520ee	Let op
+fc89bb01c5	Evenement in de openbare ruimte
+cdcaa7970c	Mensen bereiken die normaal niet zouden komen: pleinen, parken, markten, festivals.
+694bceb0ce	Weer, lawaai en weinig opkomst. Je hebt promotors en een plan B nodig.
+6d928b9919	Sessie op school
+8cb09aef5e	Jong publiek en aansluiting bij het lesprogramma. Leerlingen zijn een vast maar nieuwsgierig publiek.
+b0d7922eae	Bescherming van minderjarigen en toestemming. Spreek alles vooraf af met de docenten.
+299a6810be	Bibliotheek, cultureel centrum of café
+138f15a9fa	Een rustige binnenomgeving met een eigen publiek.
+3021cdf104	Het kan vooral mensen trekken die al overtuigd zijn. Nodig bewust nieuw publiek uit.
+7a8b3b6b07	Reizende bibliotheek
+637804a9e8	De methode meenemen op reis, zoals Eurolibrary deed per trein, te voet, per fiets, per veerboot en per camper.
+1fa7cfecdc	De logistiek is veeleisend. Houd het aantal stops realistisch.
+ba28e8f921	Online of hybride
+4eb1a575e1	Mensen die niet kunnen reizen. Uitleningen vinden plaats in een videogesprek.
+ff1415fb36	Minder warmte en veiligheidsrisico's. Gebruik een privélink en een wachtkamer.
+27b06d3283	Maak een tijdlijn
+d8a0e66b62	Trek voor een eerste evenement minstens zes tot acht weken uit. Het plan dat we in elke mobiliteit gebruikten, en een checklistversie, staan in hoofdstuk 9 en bijlage A1. Werk terug vanaf de datum van het evenement en geef elke taak een eigenaar.
+9b1b47c78d	Een realistische schaal voor een eerste bibliotheek
+89bfc32297	Zes tot tien boeken, twee tot vier uur open, één bibliothecaris per drie of vier boeken en een locatie die je al kent. Groeien kan later. Een kleine, goed georganiseerde bibliotheek is beter dan een grote chaotische.
+28f9245856	Denk aan het budget
+742ec37291	Een Human Library is goedkoop, maar niet gratis. Bijlage A16 noemt de gebruikelijke kostenposten. De belangrijkste zijn de locatie (vaak gratis als je samenwerkt met een school of bibliotheek), drukwerk, eten en drinken, borden en badges, promotie, tolken en een verzekering, als die vereist is.
+faf626c3dc	Bepaal het doel en het publiek voordat je een format kiest.
+60c094332b	Begin klein: zes tot tien boeken, een paar uur en een locatie die je kent.
+c816404f27	Werk terug vanaf de datum en geef elke taak een eigenaar.
+0f977cf171	Hoofdstuk 6
+cafee24674	De locatie bepaalt de sfeer meer dan wat ook. Lezers moeten zich welkom voelen, en boeken beschermd.
+e540a6e560	Waar je op let
+5c8283a4ba	Criterium
+750c2096f3	Waarom het belangrijk is
+b7ede8318e	Passanten
+72a34b579d	In de openbare ruimte heb je mensen nodig die er al langslopen. Pleinen, markten, cafés en stationshallen werken goed.
+a8fbb45be7	Beschutting
+1e2c12cc2c	Een dak of een binnenalternatief beschermt tegen regen, wind en hitte. Bij Eurolibrary moesten evenementen door regen en harde wind meer dan eens verhuizen.
+aea8773cd5	Akoestiek en privacy
+d87ef9e1dc	Tafels moeten ver genoeg uit elkaar staan om niet mee te luisteren, en de boekenkast moet buiten gehoorsafstand liggen. Vermijd locaties met harde muziek.
+d660049bc1	Toegankelijkheid
+4504f97fd0	Drempelvrije toegang, toiletten en duidelijke bewegwijzering. Vertel het mensen vooraf.
+77893a11e0	Ruimte voor drie zones
+3c91bdf001	Receptie, boekenkast en leesruimte, met een duidelijke route van de ene naar de andere.
+d06d555709	Vergunningen
+1426d269e5	Vraag het de eigenaar van de locatie of de gemeente op tijd. Controleer de regels over geluid, meubilair, eten en borden.
+0eee171eee	De drie zones inrichten
+1237925006	<b>Receptie bij de ingang.</b> Zichtbaar vanaf de straat. Hier staan een banner of roll-up, de poster met regels en de catalogus.
+5200f5c782	<b>Boekenkast weg van de tafels.</b> Een rustige hoek met stoelen, water en snacks, het liefst achter een scherm of een muur.
+b2b92eea3f	<b>Leestafels verspreid.</b> Kleine tafels voor twee of drie, papieren tafelkleden voor aantekeningen en een nummer op elke tafel zodat de bibliothecaris elke uitlening terugvindt.
+57404119e4	Een plan B voor elke locatie
+6ce4a903cb	Weet wat je doet als het regent, als de locatie eerder sluit of als er bijna niemand komt, en deel het plan met het team. Bijlage A15 bevat een risicomatrix.
+54725442ad	Uit onze evenementen
+b979207159	We organiseerden Human Libraries in treinen en op veerboten, op pleinen, in cafés, musea en op schoolpleinen. De beste plekken waren waar mensen al bleven staan: een schaduwrijk plein in de avond, een caféterras, een pauze op school. Het lastigst waren open pleinen bij harde wind.
+c6352516ef	Kies plekken waar mensen al blijven staan, met beschutting en een plan B.
+d6e54f4b1c	Drie zones met een duidelijke route, en een boekenkast buiten gehoorsafstand.
+68041a3336	Controleer toegankelijkheid en vergunningen op tijd.
+9763d3df80	Hoofdstuk 7
+34fb23633f	De boeken zijn het hart van de bibliotheek. Werf ze zorgvuldig, bereid ze goed voor en houd ze veilig, dan gaat de rest van het evenement vanzelf.
+5f02306bce	Wie kan een boek zijn?
+9efd308b47	Iedereen die bereid is een deel van zijn of haar verhaal eerlijk te vertellen en daar de emotionele ruimte voor heeft. Boeken zijn vaak mensen die een etiket of stereotype krijgen, maar het kunnen ook mensen zijn die iets hebben meegemaakt waar anderen zelden over horen. Ze hoeven geen goede sprekers te zijn of een groep te vertegenwoordigen.
+99e4ad9f05	Bij Eurolibrary waren de boeken de jonge deelnemers zelf, gekozen rond het thema van elke mobiliteit: ondernemerschap in Bulgarije, mentale gezondheid in Spanje, een gezonde leefstijl in Nederland, migratie in Griekenland en duurzaamheid in Portugal. De catalogi liepen van verhalen over het overwinnen van angst tot het opbouwen van een nieuw leven in een ander land, het starten van een eerste bedrijf of het vinden van je identiteit via sport.
+27c43c5d63	Werven
+df41dce6cf	Publiceer een oproep voor boeken (bijlage A3) via je organisatie, sociale media en vertrouwde partners.
+6cd2fda0e5	Nodig mensen direct uit. Veel mensen zeggen ja als je het persoonlijk vraagt en uitlegt wat het inhoudt.
+9e6d053669	Streef naar diversiteit in ervaring, achtergrond en leeftijd, zodat lezers echt kunnen kiezen.
+049baa966e	Spreek elke vrijwilliger voordat je ja zegt. Check motivatie en bereidheid, en leg de regels uit.
+4c70385ebb	Voorbereiden: een training van twee uur
+e2e5ba2129	Een korte training vóór het evenement geeft boeken meer zelfvertrouwen. Bijlage A6 bevat een volledig programma. De kern is:
+82dd2cdf36	Onderdeel
+cf4f1fe5d0	Doel
+1951064c32	Welkom en verwachtingen (15 min)
+e48b06d126	Vertrouwen opbouwen, de methode uitleggen en vragen beantwoorden.
+713896919c	De regels en het recht om nee te zeggen (15 min)
+ad15e13c37	Zinnen oefenen om een vraag af te wijzen of een uitlening te beëindigen.
+4a6e905817	Vind je verhaal (30 min)
+ad97143610	In tweetallen een deel van je leven kiezen om te delen.
+09a1fb0cfb	Vertellen en vragen horen (40 min)
+2428413907	Een versie van vijf minuten oefenen en drie eerlijke vragen krijgen.
+e82003b133	De flaptekst schrijven (15 min)
+775399c4ad	De titel en de korte flaptekst voor de catalogus opstellen.
+a0266e4ffc	Afsluiten en zorg (5 min)
+d5d133ce28	De nabespreking uitleggen en hoe je het team bereikt.
+36eabc926e	Een verhaal opbouwen
+274b7a76ef	Een verhaal in de eerste persoon, met een eenvoudige vorm, is makkelijker te horen en te vertellen. Een handige opbouw heeft vier delen.
+7c6896a9e0	1. Ervoor
+8e3b6b08ef	Waar je begon, en wat mensen over je dachten.
+5b7a6adba9	2. Het keerpunt
+d7e83a381b	Het moment, of de keuze, dat iets veranderde.
+46ef4b6d26	3. Wat er gebeurde
+b7760f0d8c	Wat moeilijk was, wat hielp en wat je deed.
+f3b1317533	4. Wat ik leerde
+78b543129b	Wat je tegen je jongere zelf zou zeggen, of tegen iemand in dezelfde situatie.
+d3f48bd291	Schrijf de flaptekst
+5690eaac00	Elk boek heeft een titel en een korte flaptekst van 50 tot 150 woorden: de achterkant van een boek. Het is het voorproefje dat lezers doorbladeren voordat ze kiezen. Een goede flaptekst beantwoordt deze vragen:
+256f93f8e2	Welke uitdagingen heb je moeten overwinnen, op school, op het werk of in je relaties?
+f7ed9cc6ea	Wat heb je gedaan dat verrassend is en anderen kan interesseren?
+1c7e05d97e	Combineer de antwoorden in een paar zinnen die lezers nieuwsgierig maken. Gebruik het werkblad in bijlage A5.
+d4c2302c4a	Stel de catalogus samen
+9b30894855	Eén ingang per boek, met een titel en de flaptekst. Vermijd etiketten die mensen tot categorieën maken.
+09a8dd815d	Verzamel de teksten een week vóór het evenement, zoals Eurolibrary deed, en controleer ze met elk boek.
+862c8cb4a1	Zorg voor een digitale versie met een QR-code en een paar gedrukte exemplaren. Houd in beide dezelfde volgorde aan.
+60e36c99be	Werk de catalogus tijdens het evenement bij als een boek niet beschikbaar is. Bijlage A7 laat een opmaak zien.
+6cbacde8b9	"Zoveel verhalen horen over het overwinnen van grote problemen was erg inspirerend!"
+2fccb7f72b	Iedereen die bereid is eerlijk een deel van zijn of haar verhaal te vertellen, kan een boek zijn.
+1f11cb6e4b	Een training van twee uur geeft zelfvertrouwen: grenzen, het recht om nee te zeggen en een korte oefening.
+168c483c09	Elk boek heeft een titel en een flaptekst van 50 tot 150 woorden, gecontroleerd met het boek.
+5680792407	Sluit de catalogus een week vóór het evenement.
+196676329e	Hoofdstuk 8
+13678a4a12	Een goede set boeken is niet genoeg: je hebt ook een team nodig dat de bibliotheek rustig draait, en lezers die over de drempel komen.
+d3b2b3684d	Bereid de bibliothecarissen en woordenboeken voor
+dc62d27db9	Bibliothecarissen zijn de gastheren en gastvrouwen van het evenement. Licht hen in over de regels, het verloop van een uitlening (hoofdstuk 3) en het omgaan met lastige momenten (hoofdstuk 10). Oefen een volledige uitlening van receptie tot feedback, met iemand die een lezer speelt met een lastige vraag. Bijlage A8 bevat een welkomsttekst. Woordenboeken krijgen de catalogus op tijd, zodat ze woordenschat kunnen voorbereiden.
+e3502f949c	Lezers werven
+823ad15299	De grootste uitdaging bij een Human Library is genoeg lezers binnenhalen. Een paar dingen helpen:
+e807d640e6	<b>Ga waar mensen zijn.</b> Een plein, een schoolpauze, een markt, een cultureel festival.
+7ab1827004	<b>Werk samen met wie al publiek heeft.</b> Een school, een bibliotheek, een jongerencentrum of een lokale vereniging kan haar leden uitnodigen.
+49d2bfd4f7	<b>Nodig persoonlijk uit.</b> Mensen die persoonlijk worden gevraagd, komen veel vaker dan mensen die een poster zien.
+4d1b3fac3c	<b>Promoot op de dag zelf.</b> De meest effectieve promotie gebeurt op het moment van het evenement, door promotors die het idee uitleggen.
+71fe59478c	Promotie die werkt
+879f0b1bef	Kanaal
+4cf1b54b00	Tips
+e983c2773d	Posters en flyers
+3cc23dd056	Kort, opvallend, met plaats en tijd, en een QR-code naar de catalogus. Hang ze waar je lezers al komen.
+7e89cf439c	Sociale media
+aaf46b5533	Kondig het een week vooraf en de dag ervoor aan. Laat gezichten zien van boeken die daarmee instemden, en citeer een titel uit de catalogus.
+31180a4437	Lokale media en partners
+6be18e017a	Stuur een kort persbericht naar lokale kranten, radio en gemeentelijke nieuwsbrieven. Vraag partners het te delen.
+7066a52086	Op de dag zelf
+4c92afd823	Promotors nodigen voorbijgangers uit. Papieren pijlen, borden, een roll-up banner en free hugs trekken mensen binnen.
+24cd90aee4	Speelse promotie
+c606d6af7f	Promotie moet origineel, aantrekkelijk en leuk zijn. Voorbeelden die werken: flashmobs, free hugs, papieren of menselijke pijlen naar de bibliotheek, een poster met een vraag, schmink voor kinderen terwijl de ouders lezen, en een krijtbord op de stoep.
+7d79ed5a15	Lezers verwelkomen
+a06a85df6e	Lezers komen vaak zenuwachtig binnen: ze weten niet precies wat er van hen verwacht wordt. Een vriendelijke bibliothecaris, een heldere uitleg van de regels en een eerste boekentip kunnen aarzeling in nieuwsgierigheid veranderen. Stel een paar titels voor die bij hun interesses passen en zeg dat ze van gedachten mogen veranderen.
+e023048876	Activiteiten voor wie niet leest
+3469b2100e	Bij een lang evenement is niet iedereen tegelijk aan het lezen of gelezen worden. Plan iets voor de rest: spelletjes met kinderen, promotie, korte video's, een reflectiehoek of een muur waar lezers een bericht kunnen achterlaten. Bij Eurolibrary organiseerden deelnemers die geen boek waren spelletjes, nodigden ze voorbijgangers uit en filmden ze korte clips, zodat iedereen een rol had.
+476ba34da3	"Een krachtige menselijke ervaring van verbinding, groei en gedeelde kwetsbaarheid."
+040001e69f	Licht de bibliothecarissen in en oefen een volledige uitlening.
+41a2f54c41	Nodig persoonlijk uit en promoot op de dag zelf: promotors vullen de bibliotheek.
+3709b6c212	Geef iedereen een rol, ook wie niet leest.
+a40a8c9d3f	Hoofdstuk 9
+a323ec4ff0	Dit hoofdstuk beschrijft het model dat we in elk van de vijf Eurolibrary mobiliteiten volgden. Je kunt het zo gebruiken voor een meerdaagse uitwisseling, of er onderdelen uit halen voor één evenement.
+8c3ba3b67e	Tijdlijn van de voorbereiding
+769bb19e61	Wanneer
+97211a8888	Wat
+4f15d24826	3 weken vooraf
+0655a7fb13	<b>Bijeenkomst met de hele groep</b> (60 tot 90 minuten). IJsbrekers, het project, de Human Library methode en de rollen, het programma en de logistiek. Opsplitsen in nationale teams die de datum van hun bijeenkomst afspreken.
+bf721ef56b	Ontvangende organisatie
+3bfcc0d2d1	2 weken vooraf
+644491968c	<b>Bijeenkomst nationale groep</b> (1 tot 2 uur, online of fysiek). Dieper ingaan op de methode, ethiek en de opbouw van een verhaal. Elke deelnemer helpen een verhaal te kiezen en emotionele grenzen te bepalen. Concepten delen en elkaar feedback geven.
+fc9b30438f	Zendende organisaties
+efb33729dd	1 week vooraf
+3f642b691f	<b>Verhalen inleveren.</b> Elke organisatie verzamelt titels en korte beschrijvingen. De ontvangende organisatie stelt de catalogus samen, digitaal met een QR-code en een paar gedrukte exemplaren.
+006d7174e2	Ontvangende en zendende organisaties
+9af73e9ca5	Tijdens de mobiliteit
+987b9ced08	Dag
+fe7f55b8bf	Focus
+dc3decbb93	Details
+1d3921b314	Dag 1
+2ee19d24a9	Ijs breken en teambuilding
+88cfb7aa45	Namenspelletjes, bewegingsspelletjes, activiteiten rond waarden en vertrouwen. De groep maakt samen afspraken: respect, vertrouwelijkheid, stiptheid en steun. Kleine internationale groepen van vier of vijf vormen de projectfamilie. Een overzicht van de week.
+90000e2aac	Dag 2 tot 5
+45a285b5b7	De kern van het project
+ce10c3127d	Minstens vier Human Libraries, op pleinen, scholen, in bibliotheken, buurthuizen of andere openbare ruimtes, georganiseerd met lokale locaties en partners. Daarnaast podcastopnames, sociale media en audiovisuele ondersteuning.
+1e343505d0	Dag 6
+411d6f4d19	Reflectie, evaluatie en afsluiting
+9a81ac3d6c	Gezamenlijke reflectie, een korte presentatie van Youthpass, feedbackformulieren, ideeën voor de volgende mobiliteit. Het team controleert de presentielijsten en de opnames.
+36ecc7ea20	Vijf mobiliteiten, vijf decors
+46b005909e	Hoofdstuk
+79b6394930	Waar en hoe
+a797e30923	Thema
+6626f92268	Bulgarije, 23 tot 30 juni 2025. Meer dan 500 km per trein.
+da86aae716	Spanje, 26 juli tot 2 augustus 2025. Te voet, ruim 20 km per dag.
+18c9801c5a	Nederland, 1 tot 8 september 2025. Meer dan 150 km per fiets.
+a46fd6b1d4	Griekenland, 2 tot 9 oktober 2025. Veerboten langs drie Cycladische eilanden.
+6d31bdad09	Portugal, 2 tot 9 november 2025. Een roadtrip per camper.
+965a11d7a8	Wat we zouden herhalen
+187a49315f	Beginnen met ijsbrekers en groepsafspraken vóór de eerste bibliotheek.
+74b67dfcbb	De catalogus een week vóór het evenement sluiten.
+1e2dae3de3	Deelnemers laten rouleren tussen boek, bibliothecaris en promotor.
+61b0c0fde2	Locaties kiezen waar mensen al samenkomen, en samenwerken met lokale scholen.
+aa0a76b6b5	Wat we zouden veranderen
+aeedb78b8f	Minder verplaatsingen en meer rust plannen. In Griekenland stelden deelnemers minder eilandwissels of meer hersteltijd voor.
+b9bf93c553	Een plan B voor het weer hebben, vooral voor pleinen en fiets- of veerbootroutes.
+946f0ff4c6	Lokale partners eerder uitleggen wat lezers gaan meemaken.
+a200234f88	Drie weken, twee weken, één week: hele groep, nationale teams, catalogus.
+4642eaadc0	Dag één is voor de groep, dag twee tot vijf voor de bibliotheken, dag zes voor reflectie.
+1a0c5ee3d3	Het weer, rust en partners tijdig inlichten waren onze belangrijkste lessen.
+51878d23f8	Hoofdstuk 10
+ae5c3c8972	Deel 3 · Uitvoeren
+232146d472	De dag is aangebroken. Dit hoofdstuk geeft je een draaiboek, de rollen tijdens het evenement en een korte gids voor de momenten die meestal misgaan.
+abdc340145	Een draaiboek voor een bibliotheek van drie uur
+6c82e6dd86	Tijd
+3157564dbe	3 uur vooraf
+ff7fcc913b	De drie zones inrichten, versieren, beginnen met promotie rond de locatie. Laatste teambijeenkomst.
+30c8410356	1 uur vooraf
+4d18b59711	Boeken komen aan en ontmoeten de bibliothecarissen. Catalogus controleren. Briefing: rollen, signalen en het plan B.
+9957de773f	15 min vooraf
+03d7ae826e	De receptie gaat open. Promotors nemen hun plek in. Boeken installeren zich bij de boekenkast.
+894e746177	Opening
+ded8ec6f81	De bibliotheek gaat open. De bibliothecaris heet de eerste lezers kort welkom.
+d50985d564	Elke 20 tot 30 min
+d6e17c5920	Een nieuwe ronde uitleningen. Boeken rusten tussen de rondes.
+fa1b411494	Na 90 min
+b169cc1784	Korte pauze. Water, snacks en even checken hoe het met de boeken gaat.
+4f5dc6d49f	Na 2 u 30
+0489a25d2e	Laatste ronde voor uitleningen. Herinner lezers aan het feedbackformulier.
+1e9e583846	Na 3 u
+36b9959873	Sluiting. Iedereen bedanken. Korte nabespreking met boeken en bibliothecarissen.
+79ba5e1b3f	Daarna
+6f11817dd3	Opruimen, formulieren en het uitleenregister verzamelen en de locatie bedanken.
+a93d5904e4	Rollen tijdens het evenement
+c3f104d136	Rol
+97e44e07f8	Belangrijkste taken op de dag
+96a3d1c6ec	Bibliothecaris op de receptie
+9edaae9f10	Begroet lezers, legt de regels uit, deelt de catalogus en de inschrijflijst uit, wijst de route.
+66934ae5e5	Bibliothecaris in de zaal
+7983a31194	Roept het boek op, stelt voor, houdt de tijd bij, houdt de leestafels in de gaten.
+6288b0c844	Boekenbewaker
+d04abacaa1	Blijft bij de boekenkast, verwelkomt terugkerende boeken, biedt water en een rustig moment.
+cbca297d82	Nodigt voorbijgangers uit, deelt flyers uit, beantwoordt vragen en brengt mensen naar de receptie.
+80fd4346a6	Blijft in de buurt van de receptie en springt bij als er een taal nodig is.
+0cf151e08e	Fotograaf
+ad2e701871	Fotografeert alleen wie daarmee instemde. Respecteert de leestafels.
+ea722bd370	Als het misgaat
+30f6fed844	Situatie
+779b1d581e	Wat te doen
+1112004f86	Er komen weinig lezers
+a9166d80f7	Stuur promotors op pad, zet de receptie dichter bij de straat, nodig persoonlijk uit. Jaag lezers niet op.
+8594799312	Te veel lezers tegelijk
+7079c17a3f	Maak een rij met volgnummers, bied een kort gesprek met de bibliothecaris aan tijdens het wachten en open zo mogelijk een tweede receptie.
+019f74238f	Een lezer vraagt iets te persoonlijks
+f9c99a1456	Het boek mag weigeren. De bibliothecaris grijpt in, bedankt de lezer en biedt een ander boek aan.
+f7e6fb0adc	Een lezer begint te discussiëren of te preken
+5828585154	De bibliothecaris beëindigt de uitlening beleefd en herinnert de lezer eraan dat het doel luisteren is. Begeleid de lezer zo nodig naar buiten.
+e93735cc70	Een boek wordt emotioneel
+f9859be564	Pauzeer, bied water en de stille hoek aan. Dwing niet om door te gaan. Roep de boekenbewaker.
+82086bd589	Regen, wind of hitte
+1a39028985	Schakel over op plan B. Bescherm eerst de boekenkast. Houd papieren catalogi droog.
+15b378e93a	Lawaai
+bd941f5efc	Zet tafels verder van het lawaai, gebruik een rustigere ruimte of maak de uitleningen korter.
+a7703bd8b9	Technische problemen
+e97d30ea8e	Houd papieren exemplaren van de catalogus en de regels bij de hand.
+06ca8280c8	Begin drie uur vooraf met opbouwen, licht het team een uur vooraf in en open op tijd.
+1a740bc3b7	Houd de tijd van elke uitlening bij, laat boeken rusten en houd een register bij.
+fb00c8f008	Heb een antwoord klaar voor de gebruikelijke problemen: weer, lawaai, een lastige lezer.
+5c8f725d32	Hoofdstuk 11
+4bb0bc5e05	Kleine, concrete hulpmiddelen maken een groot verschil. In dit hoofdstuk vind je activiteiten om de groep te vormen, een manier om na te bespreken en vragen voor lezers.
+4a4ed629ad	IJsbrekers voor het team
+81c0d915fa	Activiteit
+1dd6a17cb4	Hoe het werkt
+4efcd94670	Naam en gebaar
+7f8ec001f1	In een kring zegt iedereen zijn of haar naam en maakt een gebaar. De groep doet het na.
+7fc26d5cba	Vier hoeken
+e63036203a	De hoeken van de ruimte staan voor vier antwoorden op een vraag als "Wat voor reiziger ben jij?". Mensen lopen naar hun hoek en praten met elkaar.
+ec4fe71907	Gemeenschappelijke grond
+76585d002b	Zoek in tweetallen drie dingen die je deelt en die niet voor de hand liggen. Deel ze met de groep.
+93f50c7d88	Sta op als
+6531f0e46b	De begeleider leest uitspraken voor. Mensen staan op als ze het ermee eens zijn. Stilte, dan een korte reflectie.
+1f466f1228	Verhalenkringen
+08ab615836	In groepjes van vier vertelt iedereen een verhaal van één minuut over een thema. De anderen luisteren alleen.
+a298ca8693	Vertrouwenswandeling
+ffa962f351	In tweetallen leidt de een de ander, met de ogen dicht, door de locatie. Wissel. Praat over vertrouwen.
+a4416fe2fd	Begin elke mobiliteit of training met het samen afspreken van de groepsregels. Schrijf ze op een poster en houd ze zichtbaar. Bijlage A9 bevat een sjabloon. We namen altijd respect, vertrouwelijkheid, stiptheid en steun op.
+fea5357166	Reflectiegroepen
+faf4016cd7	Vorm op de eerste dag kleine, gemengde groepen van vier of vijf en houd ze het hele project aan. Ze komen elke avond twintig minuten samen. Wissel af wie het gesprek leidt en houd dezelfde eenvoudige vragen aan.
+6f08ac428f	Vragen voor een dagelijkse reflectiegroep
+af2553e1a8	Wat heb ik vandaag gezien, gehoord of gevoeld?
+2797ba678d	Wat verraste me?
+fb3604fd4d	Wat was moeilijk, en wat hielp?
+ccbc9c65e8	Wat wil ik onthouden, en wat wil ik loslaten?
+f8c90b187b	Wat heb ik morgen nodig?
+1012e2e1a5	Nabespreking met de boeken
+7c9b34ff13	Geef boeken na elk evenement tien tot vijftien minuten met een bibliothecaris. Vraag hoe het voelde en of er iets opvolging nodig heeft.
+8580d7c614	Hoe was de ervaring voor jou?
+0456b0cef1	Is er een gesprek waar je over wilt praten?
+5ea56fe0f2	Hoe voelde je je toen je nee zei, of nee wilde zeggen?
+2bf172a82a	Wat zou je de volgende keer helpen?
+5a86d65417	Vragen voor lezers
+5316e51b7a	Sommige lezers weten niet wat ze moeten vragen. Leg bij de receptie een kaartje neer met open vragen die helpen:
+61405db6d2	Wat zou je willen dat mensen over je weten?
+6eef6f9794	Wat was het moeilijkste moment, en wat hielp?
+ece15f5614	Wat denken mensen meestal over je? Hoe zit het echt?
+13ad94045e	Wat heb je van deze ervaring geleerd?
+830c280e20	Wat zou je zeggen tegen iemand die hetzelfde meemaakt?
+ad8267417f	"Het was een leuke, dynamische reis die draaide om verbinding."
+7cc94a7309	Vorm eerst de groep, met ijsbrekers en gedeelde afspraken.
+e3b52fa59d	Kom elke dag samen in kleine reflectiegroepen.
+5402550cde	Bespreek een evenement altijd na met de boeken.
+bfe3b92a20	Hoofdstuk 12
+69867dde44	Deel 4 · Evalueren en delen
+44ad8ed39a	Een Human Library verandert opvattingen in stilte. Zorg voor een manier om het te zien, om te verbeteren en om financiers, partners en de gemeenschap te laten zien wat er gebeurde.
+7a9571ac50	Bepaal wat je meet
+ba573964a6	Aspect
+4b496982b5	Wat je vraagt
+0c81abc87b	Hoe
+74d2f1bb8c	Deelname
+0f0421406e	Hoeveel uitleningen, lezers en boeken waren er?
+764ccff6f9	Het uitleenregister (bijlage A11) en de inschrijflijst.
+83a82046d4	Ervaring van lezers
+0d93a66309	Hebben lezers iets nieuws geleerd? Is hun kijk veranderd?
+cfd9d45719	Een kort lezersformulier (bijlage A12).
+d84f502b58	Ervaring van boeken
+983c184038	Voelden boeken zich veilig, gehoord en gerespecteerd?
+c1592f39c8	Een nabespreking en een kort formulier (bijlage A13).
+6e99c1d3b1	Organisatie
+893607018d	Wat werkte, wat moet anders?
+f4b8faa8e1	Een teamreflectie aan het einde van het evenement.
+f38263319f	Bereik
+2ea80a3ee4	Wie heeft ervan gehoord?
+0bb5054114	Weergaven op sociale media, lokale pers, aanmeldingen voor de nieuwsbrief.
+ecf28dbcc3	Verzamel eenvoudig
+3a36403b5a	Houd formulieren kort, vijf tot zeven vragen, en laat mensen op papier of via een QR-code antwoorden.
+45bf94e851	Vraag toestemming voordat je e-mailadressen verzamelt, en zeg wat je ermee doet.
+2df9af90b8	Tel wat je kunt: uitleningen per boek, uitleningen per uur, lezers per evenement.
+1b77acff60	Verzamel korte citaten, met toestemming en ondertekend met een voornaam, om de resultaten te illustreren.
+8d82f6a745	Analyseer en rapporteer
+e778c92426	Wacht niet. Zet de gegevens binnen een week in een eenvoudige spreadsheet, lees de open antwoorden samen en noteer drie dingen die werkten en drie die anders moeten. Deel de resultaten met je team, je partners en de boeken. Een samenvatting van één pagina is genoeg voor een eerste rapport. Bijlage A12 bevat een korte reeks vragen die je kunt aanpassen.
+6ef502c232	Uit onze resultaten
+32d9844247	Deelnemers aan de Eurolibrary mobiliteiten gaven de ervaring in de feedbackformulieren tussen 4,2 en 5,0 op 5. Ze noemden de Human Libraries hun favoriete activiteit, en de vriendschap en het gevoel gehoord te worden. Ze vroegen ook om meer rust tussen verplaatsingen. Deze cijfers zijn samengevoegd uit de deelnemersformulieren van elk hoofdstuk en tonen een richting, geen grondige evaluatie.
+abd5d661a2	Rond het af
+c5d4bdf9bf	Bedank boeken, lezers, locaties en partners, persoonlijk en online.
+34168f2519	Laat lezers zien wat er dankzij hun feedback veranderde.
+a87f2f92cb	Nodig lezers en boeken uit voor het volgende evenement.
+731b28f0bb	Bepaal vóór het evenement wat je meet en houd formulieren kort.
+fa7f9e798f	Tel uitleningen, verzamel citaten met toestemming en lees de open antwoorden als team.
+e43edbd9ea	Bedank, deel en laat zien wat er dankzij de feedback veranderde.
+d4b439a784	Hoofdstuk 13
+550633eb67	Een Human Library duurt een paar uur, maar de verhalen kunnen langer meegaan. Eurolibrary nam de verhalen van deelnemers op als podcastserie, People of EU, zodat ze ook mensen bereikten die er niet bij konden zijn.
+fc649c8a37	Waarom opnemen
+3ffd51555d	Een opgenomen verhaal bereikt mensen buiten de locatie en geeft boeken een blijvende stem, in hun eigen woorden.
+f6ab6333b4	Een rustige ruimte met zachte inrichting. Vermijd galm, verkeer en het geluid van airconditioning.
+dd9cf8009a	Een behoorlijke microfoon en een koptelefoon (een smartphone met een clipmicrofoon is genoeg om te beginnen), en iemand die de techniek doet zodat de spreker zich op het verhaal kan richten.
+9735513553	Tijdsloten van vijftien tot twintig minuten per verhaal, met een inschrijflijst.
+f28018282c	Een schriftelijk toestemmingsformulier, ondertekend vóór de opname (bijlage A14).
+6fdcf54086	Neem zorgvuldig op
+197b8cad68	Geef sprekers de vragen vooraf en laat hen elke vraag aanpassen of overslaan.
+e2da43ec6e	Forceer geen dramatisch verhaal. Kort en eerlijk is beter dan lang en ingestudeerd.
+369fbb3fd2	Laat mensen de opname beluisteren en wijzigingen vragen voordat die verschijnt.
+f4749e0bae	Spreek af hoe ze genoemd willen worden: voornaam, bijnaam of anoniem.
+0a58a8aab3	Monteer en publiceer
+01376f89fa	Monteer licht: haal lange pauzes en ruis weg en behoud de stem van de spreker. Voeg een duidelijke titel en een korte beschrijving toe, één zin over waar het verhaal over gaat. Publiceer op de platforms die je publiek gebruikt, en laat boeken weten wanneer en waar het te beluisteren is. De serie People of EU staat op Spotify en kan op een website worden ingesloten.
+1669bf4042	Een format dat werkte
+0f44003ad7	Elke aflevering van People of EU is een kort verhaal van drie tot tien minuten, verteld door wie het meemaakte, met een korte titel en een beschrijving van één zin die begint met "Een verhaal over".
+2f5bea8a8d	Hoofdstuk 14
+0202b3da93	Een deel van wat we leerden past op één pagina. Dit zouden we onszelf vertellen vóór de eerste Human Library, plus antwoorden op de vragen die organisatoren het vaakst stellen.
+c5a45229aa	Tien lessen
+078e016331	<b>Begin klein en doe het goed.</b> Zes boeken en één bibliothecaris per drie of vier boeken is genoeg voor een goed eerste evenement.
+90c9ceeec6	<b>Bereid de boeken voor.</b> Tijd voor verhalen, grenzen en flapteksten betaalt zich tijdens het evenement terug.
+fa434fbc86	<b>Maak veiligheid zichtbaar.</b> Regels op een poster, een bibliothecaris binnen zicht en een stille hoek.
+7e2da630e6	<b>Vorm eerst de groep.</b> IJsbrekers en afspraken op de eerste dag maakten elke Human Library beter.
+e61ad0d34a	<b>Ga waar mensen al zijn.</b> Pleinen op het juiste moment, scholen in de pauze, een caféterras.
+a314c1adf7	<b>Promoot op de dag zelf.</b> Posters helpen, maar een promotor die het idee uitlegt vult de bibliotheek.
+ec19341f08	<b>Geef iedereen een rol.</b> Boeken, bibliothecarissen, promotors, filmers: niemand hoort zich toeschouwer te voelen.
+e4fcc55ff2	<b>Heb een plan B.</b> Weer en lawaai zijn de gebruikelijke verdachten.
+3759f638af	<b>Rust.</b> Boeken en bibliothecarissen hebben pauzes en een nabespreking nodig.
+8dd7d0cabf	<b>Volg het op.</b> Bedank, deel en laat zien wat er veranderde.
+af90cef809	Veelgestelde vragen
+57c576727d	Minstens zes voor een kleine bibliotheek, zodat lezers echt kunnen kiezen. Met meer boeken krijgt elk boek tijd om te rusten tussen uitleningen.
+d59a55d9c6	En als er niemand komt?
+066f313956	Stuur promotors op pad, zet de receptie dichter bij de straat, nodig mensen persoonlijk uit en heb geduld. Een paar goede uitleningen zijn beter dan veel gehaaste.
+adec7af68e	Kunnen we het op een school doen?
+c7859844f2	Ja. Eurolibrary hield sessies op lokale scholen, waar leerlingen verhalen hoorden van de mensen die ze meemaakten. Spreek het format af met de docenten, houd de groepen klein en zorg altijd voor een bibliothecaris in de buurt.
+4ecd5e0391	Kies een gemeenschappelijke taal voor het evenement. Als een boek en een lezer geen taal delen, of een van hen doof is, haal er dan een woordenboek bij.
+52744ba700	Mogen we opnemen of fotograferen?
+e260d53576	Alleen met toestemming van iedereen die in beeld komt of spreekt. Neem een uitlening nooit op zonder instemming van beide mensen.
+cd2996f6bc	Mogen we de naam Human Library gebruiken?
+86618e2d52	De Human Library Organisation deelt hulpmiddelen en advies op humanlibrary.org. Lees hun advies over hoe je je evenement presenteert voordat je het aankondigt.
+f0a16c6acc	"De vriendschap bleef en de band die we hadden was ongelooflijk."
+db58c921b9	Bijlagen
+f9ac677b7d	Materialen en bronnen
+cce9c81510	Zeventien pagina's voor organisatoren om meteen te gebruiken, en een lijst met bronnen. Print ze zoals ze zijn, of kopieer ze en pas ze aan je evenement, je taal en je publiek aan.
+567cd63fc3	<b>A1</b>Planningschecklist
+af1b37d7d0	<b>A2</b>Draaiboek van het evenement
+17f6916d13	<b>A3</b>Oproep voor boeken
+a088f1fe1c	<b>A4</b>Profielformulier voor boeken
+c8eb7336ef	<b>A5</b>Werkblad voor de flaptekst
+a5e655618e	<b>A6</b>Trainingsprogramma voor boeken
+f265b2b89a	<b>A7</b>Sjabloon voor de catalogus
+e1c54f2c38	<b>A8</b>Welkomsttekst voor de bibliothecaris
+8ebacc691d	<b>A9</b>Groepsafspraken
+7e16595ce3	<b>A10</b>Inschrijfkaart voor lezers
+e574f42320	<b>A11</b>Uitleenregister
+fa3510a42d	<b>A12</b>Feedbackformulier voor lezers
+23f76cb0e8	<b>A13</b>Nabesprekingsformulier voor boeken
+e5309e80a8	<b>A14</b>Toestemmingsformulieren
+6c55aeb46e	<b>A15</b>Risico- en noodplanmatrix
+af0395a4ae	<b>A16</b>Budgetchecklist
+3e4b23214e	<b>A17</b>Promotiekit
+036da5546e	<b>R</b>Bronnen en woordenlijst
+89a604c87f	Zo pas je ze aan
+53666d431f	Vervang de tekst tussen vierkante haken, voeg je logo en contactgegevens toe en laat je organisatie de toestemmingsteksten voor jouw land controleren. Houd de volgorde en de opbouw aan: die komen uit wat bij ons werkte.
+d086441c41	Bijlage A1
+3fe452424e	Gebruik het als hoofdlijst. Geef elke taak een eigenaar en een datum.
+7bb0ddf922	Taak
+89ff31225c	Eigenaar
+e9b450d14b	Klaar
+330005a34b	Bijeenkomst met de hele groep: ijsbrekers, de methode en de logistiek
+ed47d2c910	Locaties kiezen en toestemming vragen
+2196661c40	Bepalen of evenementen openbaar zijn of op uitnodiging
+a6593141a3	Teamvergaderingen: ethiek, opbouw van het verhaal, grenzen
+6f4c41eea1	Werkgroepen vormen: boeken, bibliothecarissen, promotors, woordenboeken
+3e58263bc2	Titels en korte flapteksten verzamelen; de catalogus samenstellen
+d68f47ec94	Catalogus, borden, posters, badges drukken; de QR-code maken
+771cdfeacc	Boeken en bibliothecarissen trainen
+890a3b921a	De dag ervoor
+f5d2811dc1	Online en via mailinglijsten promoten; een generale repetitie houden
+33b0ca6c4e	Materialen verzamelen; snacks en drankjes regelen
+21413b561a	3 uur vooraf
+9b47db9fef	De drie ruimtes inrichten; beginnen met promotie; laatste teambijeenkomst
+29d05c54d5	Toestemming voor foto's en het verzamelen van e-mailadressen controleren
+8106d4a55f	Lezers inschrijven, de tijd bijhouden, het uitleenregister bijhouden, boeken laten rusten
+eec2d86b6e	Iedereen bedanken; feedback verzamelen; foto's en podcasts delen
+798039f0de	Opschrijven wat werkte en wat anders moet
+f0e52453b5	Bijlage A2
+271cbdb095	Print er één per evenement en houd het bij de receptie.
+ad8919ace0	Evenement
+eb9a4bc1c0	Datum
+67cd4061d5	Locatie
+6117e11816	Openingstijden
+7d0249dafd	Hoofdbibliothecaris
+77064d5265	Telefoon
+70440046a3	Opmerkingen
+d22870ee33	De drie zones inrichten
+1ade177a9d	Boeken komen aan en krijgen een briefing
+2ffa98f62c	Receptie gaat open
+0829322732	Ronde 1 van de uitleningen
+7bdb3cf6fa	Ronde 2 van de uitleningen
+7c9d6bf311	Pauze
+8310df8ecb	Ronde 3 van de uitleningen
+82544c7354	Laatste ronde
+3bc194695d	Sluiting en nabespreking
+09682f99cb	Plan B
+61689486e9	Noodcontacten
+8cb25d6686	Bijlage A3
+5068b195fe	Een tekst die je kunt kopiëren in een e-mail, een poster of een bericht op sociale media.
+7d1cd10c3d	Heb jij een verhaal te vertellen?
+89961df163	We organiseren een Human Library op [datum] in [plaats]. In een Human Library zijn mensen de boeken, en bezoekers lenen ze voor een gesprek van zo'n twintig minuten. We zoeken [aantal] mensen die een deel van hun leven willen delen waar anderen vaak een oordeel over hebben of dat ze verkeerd begrijpen.
+72540c6efc	Je hoeft geen spreker te zijn. Jij bepaalt wat je deelt, en je mag elke vraag weigeren en een gesprek op elk moment stoppen. We trainen je, helpen je een korte flaptekst te schrijven en zijn er de hele tijd voor je.
+cd424b2331	<b>Wat we bieden:</b> training, steun, een nabespreking achteraf en een plek om gehoord te worden.<br><b>Wat we vragen:</b> een eerlijk gesprek over je eigen ervaring, en ongeveer twee uur van je tijd op [datum].
+e0c4bab78d	<b>Meedoen:</b> schrijf vóór [datum] naar [e-mail] met een paar regels over het verhaal dat je wilt delen.
+fc2d7a08f1	Noem het thema, als de bibliotheek er een heeft.
+01479eaef2	Zeg wat het inhoudt en wat niet van je verwacht wordt.
+50c908f2eb	Maak duidelijk dat deelname vrijwillig en vertrouwelijk is.
+f5463e631f	Nodig mensen van wie je denkt dat ze interesse hebben direct uit.
+f1787e522d	Bijlage A4
+5ee7343aca	Voor boeken om in te vullen voordat ze worden aangenomen. Vertrouwelijk.
+ae22875119	Contact (e-mail of telefoon)
+828fd62dd4	Titel van het verhaal, als je die al hebt
+257e7a3d5a	Wat zou je in een paar regels willen delen?
+081fe0ac57	Is er iets waar je liever niet over praat?
+68cfcfc2da	Heb je iets nodig om je op je gemak te voelen (taal, rustige pauzes, toegankelijkheid)?
+47368fc476	Ik bevestig dat
+bfcc5eddcd	Ik vrijwillig meedoe en begrijp dat ik elke vraag mag weigeren en een gesprek op elk moment mag stoppen.
+5f49d69d2e	Ik alleen mijn eigen verhaal deel, in de eerste persoon.
+ae168c7c3d	Ik de regels van de bibliotheek heb gelezen en begrepen.
+2f32be1dc7	Handtekening
+d6aafb4144	Bijlage A5
+9882beaf7b	Schrijf de titel en een flaptekst van 50 tot 150 woorden. Kort en eerlijk.
+5af731cb03	Werktitel
+f987c62fa8	Denk erover na
+acf581e204	Hoe omschrijf je jezelf? Wat zeggen anderen over je?
+9150469403	Welke uitdagingen heb je moeten overwinnen?
+3b50563b37	Wat heb je gedaan dat verrassend is?
+bd1889db65	Je flaptekst (50 tot 150 woorden)
+9b9d2b891e	Controleer: hij is in de eerste persoon, maakt nieuwsgierig, verklapt niet het hele verhaal, geeft niemand de schuld en plakt je geen etiket op.
+c2e2bf92e6	Bijlage A6
+30fb58e371	Een sessie van twee uur, één tot twee weken vóór het evenement.
+88306943fe	Werkvorm
+1ec3b5286a	Welkom en verwachtingen
+ab73ebae56	Kring, naam en één woord over hoe je je voelt
+47bec61b15	Flip-over
+619cae0f45	De methode en de regels
+363d06e239	Korte presentatie, vragen
+55bd87ebaa	Poster met regels
+0b8cde7c05	Zinnen oefenen in tweetallen: "Daar ga ik liever niet op in."
+d4610f7dd0	Kaartjes met zinnen
+3b6e0bf9d8	In tweetallen een deel van je leven kiezen met de vragen uit bijlage A5
+d0a4055f42	Werkblad A5
+2ee98e9678	Vertellen, vragen horen
+69d0832f09	Drietallen: verhaal van vijf minuten, drie eerlijke vragen, feedback
+9d9cec22f3	Timer
+b47ee372c9	Individueel schrijven, dan hardop voorlezen aan een partner
+617c8a9610	Afsluiten en zorg
+a73ce9a720	Hoe je het team bereikt, de nabespreking, de stille hoek
+b0dd615cbb	Contacten
+8b323ef276	Aantekeningen voor de begeleider
+d51efe4819	Maak duidelijk dat niemand een verhaal hoeft te vertellen waar hij of zij nog niet klaar voor is.
+9f517e79d3	Geef mensen de keuze om in stilte mee te doen, of over te slaan.
+f7c65dad4b	Let op de energie: maak de oefeningen korter als de groep moe is.
+b2d84a5845	Sluit af met een rondje: één ding dat ik meeneem.
+14c1aa8ef0	Bijlage A7
+2fc07ef096	Eén ingang per boek. Vervang de voorbeeldtekst door de titel en flaptekst van elk boek.
+7b458f0824	Titel van het boek
+2b94f85761	Een korte flaptekst van 50 tot 150 woorden in de eerste persoon, geschreven door het boek. Hij nodigt lezers uit om meer te weten zonder het hele verhaal te vertellen.
+5d4d71baa3	Taal: Engels &middot; Beschikbaar: de hele dag
+a90518b06a	Taal: Engels &middot; Beschikbaar: vanaf 11:00
+98e6738ee4	Taal: Engels en [taal] &middot; Beschikbaar: de hele dag
+eca4ec68e8	Checklist voor de catalogus
+af3e5d0158	Elke ingang heeft een titel en een flaptekst die het boek heeft goedgekeurd.
+2aa32ec454	Geen etiketten of categorieën die iemand tot een groep herleiden.
+6e1e5f7cb4	Dezelfde volgorde in de gedrukte en de digitale versie.
+50beca5c30	Een QR-code op elk gedrukt exemplaar.
+ff534d0884	Bovenaan een korte uitleg van de regels van de bibliotheek.
+dab02dfb67	Een manier om boeken te markeren die niet beschikbaar zijn.
+3d9244ce7f	Bijlage A8
+b0c0ae98c5	Lees het, pas het aan en zeg het in je eigen woorden.
+83c2b6c9e3	Welkom in de Human Library
+edb33b5b29	Hallo en welkom. In deze bibliotheek zijn de boeken mensen. Elk boek heeft een titel en een korte beschrijving in deze catalogus. Je kiest een boek en leent het voor een gesprek van zo'n twintig minuten.
+2faa28b9e3	<b>De regels zijn eenvoudig.</b> Je mag eerlijke vragen stellen, en het boek bepaalt wat het beantwoordt. Een boek mag elke vraag overslaan en de uitlening op elk moment beëindigen. Luister nieuwsgierig, zonder oordeel. Wat aan tafel gezegd wordt, blijft aan tafel. We vragen je geen foto's of opnames van het gesprek te maken. We laten je weten wanneer je tijd om is.
+7bb4f1a907	Wil je je hier inschrijven? Kijk dan even in de catalogus en vertel me welk verhaal je wilt lezen. Twijfel je, dan help ik je graag kiezen.
+4b0af00e87	Een boek en een lezer voorstellen
+0a01633dce	[Voornaam lezer], dit is [voornaam boek], die het verhaal "[Titel]" deelt. [Boek], dit is [lezer], die graag je verhaal wil horen. Jullie hebben zo'n twintig minuten. Ik laat het weten als er nog vijf minuten over zijn. Hebben jullie iets nodig, zwaai dan naar me.
+880946d961	Als de tijd om is
+f87971cde6	Sorry dat ik stoor, maar jullie tijd is om. [Lezer], wil je [boek] bedanken? [Boek], dank je wel. Kom even naar de receptie om te vertellen hoe het was, of kies een ander boek.
+4790e594c4	Bijlage A9
+992249024d	Maak ze op de eerste dag samen met de groep. Schrijf ze op een poster en houd ze zichtbaar.
+b1d211306c	Onze afspraken
+acedea1d9c	<b>Respect.</b> We luisteren naar elkaar zonder te onderbreken of te oordelen.
+37f7ca5004	<b>Vertrouwelijkheid.</b> Wat hier gedeeld wordt, blijft hier, tenzij de persoon iets anders zegt.
+2ed24e3296	<b>Stiptheid.</b> We beginnen en eindigen op tijd. Onze tijd is een cadeau aan de groep.
+341541e714	<b>Steun.</b> We zorgen voor elkaar en vragen om hulp als we die nodig hebben.
+5b87170261	<b>Het recht om te passen.</b> Iedereen mag nee zeggen of een pauze nemen, zonder uitleg.
+de9cf53cd9	<b>Nieuwsgierigheid.</b> We stellen vragen om te begrijpen, niet om iemands ongelijk te bewijzen.
+b0898a2d79	Onze eigen afspraken
+53822489fe	Zo gebruik je ze
+e929b2dfab	Lees ze op de eerste dag hardop voor en vraag of iemand iets wil toevoegen.
+28caa8a983	Vraag iedereen op zijn of haar eigen manier ja te zeggen: een woord, een knik of een handtekening.
+4c2d6ebe7a	Kom erop terug als de groep moe is of als er spanningen ontstaan.
+f90086e3c4	Laat ze tijdens evenementen aan de muur van de locatie hangen.
+0885fc5b62	Bijlage A10
+f5072a8408	Print er één per lezer, of maak er een QR-formulier van.
+3746e05c67	Lees de regels en onderteken hieronder om een boek te lenen.
+b95d53f3d3	Ik luister met nieuwsgierigheid en respect.
+ead9282fb9	Ik begrijp dat een boek elke vraag mag weigeren en de uitlening mag beëindigen.
+3276ddf633	Ik neem niets op, fotografeer niets en deel niets wat ik hoor zonder toestemming.
+1ba3e70fa5	Wat aan tafel gezegd wordt, blijft aan tafel.
+f6ad7e2b00	Ik breng het boek met hoffelijkheid en vriendelijkheid terug.
+ebe5161542	Optioneel: ik wil op dit e-mailadres nieuws over volgende evenementen ontvangen. Ik ga ermee akkoord dat het alleen hiervoor wordt gebruikt en ik kan mijn toestemming op elk moment intrekken.
+c897092361	Bewaar de kaarten
+da9e437c0e	Bewaar de kaarten veilig, deel ze alleen met het team en vernietig ze na het evenement, tenzij mensen ermee instemden benaderd te worden.
+bb0e5d9418	Bijlage A11
+7d0c2ee85b	Houd er één bij de receptie. Het helpt je de uitleningen te spreiden en te rapporteren.
+e7f2a7ff32	Lezer(s)
+0424f6e702	Tafel
+0dc6b95e14	Duur (min)
+4dc84dfd8e	Aan het einde van de dag: totaal uitleningen ______ &nbsp; lezers ______ &nbsp; boeken ______ &nbsp; meest geleend ______
+255ea94008	Bijlage A12
+cd7141a820	Houd het kort. Vijf tot zeven vragen is genoeg.
+fec79e9254	Vertel ons over je gesprek
+32369054f4	1. Hoe vond je de ervaring?&nbsp;&nbsp; &#9734; &#9734; &#9734; &#9734; &#9734;
+6680ba3063	2. Heb je iets nieuws geleerd? &nbsp;&nbsp; &#9744; Veel &nbsp; &#9744; Een beetje &nbsp; &#9744; Niet echt
+f0843c0d8f	3. Is je kijk op iets veranderd? &nbsp;&nbsp; &#9744; Ja &nbsp; &#9744; Een beetje &nbsp; &#9744; Nee
+fcb5061a20	4. Voelde je je gerespecteerd en veilig? &nbsp;&nbsp; &#9744; Ja &nbsp; &#9744; Grotendeels &nbsp; &#9744; Nee
+0fb9340a5d	5. Wat onthoud je van je gesprek?
+3269b32532	6. Wat zou je veranderen?
+15d66667eb	7. Zou je naar een andere Human Library komen? &nbsp;&nbsp; &#9744; Ja &nbsp; &#9744; Misschien &nbsp; &#9744; Nee
+470c654d53	Mogen we je citeren? &#9744; Ja, met mijn voornaam &nbsp; &#9744; Ja, anoniem &nbsp; &#9744; Nee
+1207b78718	De antwoorden lezen
+52cae93571	Tel de antwoorden op de gesloten vragen en rapporteer ze als eenvoudige percentages.
+42b9b6edee	Lees de open antwoorden samen als team en kies drie citaten.
+822c515e7f	Publiceer geen citaat zonder toestemming.
+beb9b53fcf	Schrijf op wat je bij het volgende evenement verandert.
+8de9954d38	Bijlage A13
+34d309c92c	Bied het aan het einde van het evenement aan, met een kort gesprek.
+475fe96645	Hoe was het voor jou?
+0650c2bc66	1. Hoe voel je je na het evenement?&nbsp;&nbsp; &#9744; Geweldig &nbsp; &#9744; Goed &nbsp; &#9744; Moe &nbsp; &#9744; Gemengd &nbsp; &#9744; Niet goed
+a21738919e	2. Voelde je je veilig en gerespecteerd? &nbsp;&nbsp; &#9744; Altijd &nbsp; &#9744; Grotendeels &nbsp; &#9744; Soms &nbsp; &#9744; Nee
+c0421d4bd1	3. Heb je je recht om nee te zeggen gebruikt? &nbsp;&nbsp; &#9744; Ja &nbsp; &#9744; Nee &nbsp; &#9744; Wilde het, maar deed het niet
+71484e1c0a	4. Is er een gesprek waar je over wilt praten?
+b58757f1b3	5. Wat hielp je? Wat zou de volgende keer helpen?
+c75e1fe3b7	6. Wil je dat het team contact met je opneemt?
+c018fc1b06	Voor de bibliothecaris
+5c2ce53e23	Bedank het boek en erken de moed die het toonde.
+32c92bef21	Vraag hoe het gaat. Luister, zonder te willen oplossen.
+2c5cb7bee3	Als iemand van streek is, laat diegene dan niet alleen en bied aan contact te leggen met een hulpdienst.
+fa2700a302	Noteer wat anders moet en deel het met het team.
+66f011451c	Bijlage A14
+d15e8dd413	Vertrekpunten om aan te passen. Laat ze door je organisatie of een jurist voor jouw land controleren.
+62717b55e7	Toestemming voor foto's en video
+9af980d244	Ik ga ermee akkoord dat [organisatie] foto's en video's van mij maakt tijdens [evenement] op [datum] en die gebruikt voor [doelen, bijvoorbeeld de projectwebsite, sociale media en rapporten]. Ik begrijp dat ik mijn toestemming op elk moment kan intrekken door te schrijven naar [e-mail], en dat het materiaal daarna niet meer wordt gebruikt.
+709a23220f	Naam
+31c61d7835	Voor mensen onder de 18 moet ook een ouder of voogd tekenen: ____________________
+6fdd03a1ab	Toestemming voor geluidsopname en publicatie
+49218df960	Ik ga ermee akkoord dat mijn verhaal wordt opgenomen voor [project]. Ik begrijp dat ik de opname kan beluisteren en wijzigingen kan vragen voordat die verschijnt, dat ik kan kiezen hoe ik genoemd word en dat ik mijn toestemming kan intrekken door te schrijven naar [e-mail].
+679854cbf2	Ik wil genoemd worden: &#9744; met mijn voornaam &nbsp; &#9744; met een bijnaam: __________ &nbsp; &#9744; anoniem
+2b714d6665	Toestemming voor contactgegevens
+ea62ad1946	Ik ga ermee akkoord dat [organisatie] mijn e-mailadres gebruikt om me nieuws over [project] en uitnodigingen voor evenementen te sturen. Het wordt niet met anderen gedeeld, en ik kan me op elk moment afmelden.
+ebeaff389c	Bijlage A15
+95fdaa2164	Vul het vóór het evenement met je team in en deel het.
+5a8f23f567	Risico
+ed034a4cf1	Kans
+62036a7016	Impact
+a39b9d3a47	Wat we doen
+def6428174	Weinig of geen lezers
+4eb63743a5	Een boek raakt overweldigd
+d4415c692a	Een lezer gedraagt zich slecht
+e6c6054fd3	Een boek zegt op het laatste moment af
+f133edb79f	Lawaai of een onderbreking
+5c9a871dc6	Technische storing
+31a603205f	Een taalbarrière
+ce2345a376	Scoor kans en impact van 1 (laag) tot 3 (hoog). Plan een reactie voor elk risico met een totaal van 4 of meer.
+924ffafeba	Bijlage A16
+cc710be4de	Gebruikelijke kostenposten voor een eerste Human Library. Veel ervan kunnen gratis zijn met de juiste partner.
+ecdda59aea	Post
+2352230ae4	Schatting
+943c370127	Vaak gratis via een school, bibliotheek of gemeente
+f16eadab2a	Drukwerk
+10eff5c776	Catalogus, posters, flyers, formulieren, badges
+d463ba829e	Borden en banner
+b6f71dc409	Roll-up, papieren pijlen, tafelnummers
+bed30d8182	Eten en drinken
+85b46963e2	Koffie, water en snacks voor boeken, bibliothecarissen en lezers
+f73ea7d897	Meubilair en decoratie
+62750570ee	Papieren tafelkleden, flip-overs, stiften, ballonnen
+550ae25c2e	Promotie
+636efa5b94	Online advertenties zijn optioneel. Posters en persoonlijke uitnodigingen werken het best
+15470fd033	Tolken
+21dd5470c4	Woordenboeken, gebarentaal
+0b73453e9d	Audio en video
+dee7058dd1	Microfoon, koptelefoon, opslag
+5e31748f6e	Verzekering en vergunningen
+28488de59d	Als de locatie of de gemeente dat vereist
+77b4821b67	Bedankjes
+e241a77e19	Kleine attenties voor boeken en partners
+6c003e19eb	Onvoorzien
+7f3483f70d	Tien procent van het totaal
+ff16f58816	Bijlage A17
+aba00a3cce	Teksten die je kunt aanpassen voor posters, sociale media en pers.
+f5263aaa8d	Tekst voor de poster
+46862e6c61	<b>Leen een mens, geen boek.</b><br>Human Library &middot; [datum] &middot; [tijd] &middot; [plaats]<br>Gratis. Geen reservering. Twintig minuten eerlijk gesprek.<br>[logo, QR-code]
+815a1de818	Bericht voor sociale media
+cf991cf4da	Wat gebeurt er als je echt luistert naar iemands verhaal? Op [datum] opent [plaats] een Human Library: mensen zijn de boeken, en je kunt er een lenen voor een gesprek. Kom nieuwsgierig, ga naar huis met een nieuwe blik. Gratis voor iedereen. #HumanLibrary #Eurolibrary
+39bbd0197e	Persbericht, eerste regels
+1e1e9616cb	[Organisatie] opent op [datum] in [plaats] een Human Library, waar bezoekers een mens kunnen lenen voor een gesprek van twintig minuten. Vrijwilligers delen persoonlijke verhalen over [thema], met als doel vooroordelen uit te dagen en empathie op te bouwen. Het evenement is gratis en voor iedereen toegankelijk.
+6354d900c7	Hashtags en tags
+c3d35bfe15	Gebruik een korte hashtag voor het evenement en tag je partners. Voeg de vermeldingen van Erasmus+ en de EU-financiering toe als je evenement door het programma wordt gefinancierd.
+14d65bb167	Bijlage R
+0591e2257d	Waar je meer leert, en wie je kan helpen.
+3a07195c8e	De methode
+021493f340	Bron
+01c1906f4e	Wat het biedt
+410e5c9ab5	De Human Library Organisation: geschiedenis van de methode, advies en een netwerk. Lees hun advies over het gebruik van de naam.
+c4159e5bc4	Raad van Europa, "Don't judge a book by its cover! The Living Library organiser's guide"
+b244a72525	Uitgebreide gids over het organiseren van een Living Library (Raad van Europa, jaren 2000). Zie de site van de Raad van Europa voor de nieuwste editie.
+12d600862f	Erasmus+ en jongerenwerk
+5513b659cb	Erasmus+ programmagids en de Erasmus+ website van de Europese Commissie
+52468d8da9	Financieringsregels en prioriteiten voor projecten zoals Eurolibrary.
+c0f174619e	Het instrument om leren in Erasmus+ projecten te erkennen. Deelnemers maakten er op de laatste dag kennis mee.
+3c28088c72	De vijf mobiliteiten, foto's, resultaten en dit handboek.
+8d49953f77	People of EU, op Spotify
+879f5892aa	De podcast met de verhalen die in het project zijn opgenomen.
+b1f28c86dd	Foto's en video's van de vijf mobiliteiten.
+7427cf697b	Woordenlijst
+770bce19da	Term
+19cd7d185c	Betekenis
+4ef9d76564	Iemand die een deel van zijn of haar verhaal deelt met een lezer.
+d644ab8938	Iemand uit het publiek die een boek leent.
+46eec3cdd4	Een organisator die lezers verwelkomt, boeken voorstelt en de tijd bijhoudt.
+9cbd53c28b	Een tolk die boek en lezer helpt communiceren.
+0140f04dbf	Een vrijwilliger die mensen uitnodigt de bibliotheek binnen te komen.
+5a24102340	Catalogus
+3f055e988a	De lijst met boeken, elk met een titel en een korte flaptekst.
+9c74098556	Reflectiegroep
+1f337e5a76	Een kleine, vaste groep die samen op de ervaring reflecteert.
+8943ac8b96	Open je eigen bibliotheek.
+d46b0fc8ce	Elk verhaal waar je ruimte voor maakt, is een stereotype minder. Ga naar eurolibrary.eu voor de vijf mobiliteiten, luister naar People of EU en volg het project.
+0c298eb510	Dit handboek valt onder de licentie Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0). Je mag het delen en bewerken, ook commercieel, zolang je Eurolibrary vermeldt en aangeeft wat je hebt veranderd. creativecommons.org/licenses/by/4.0
