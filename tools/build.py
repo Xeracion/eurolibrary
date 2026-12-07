@@ -12,6 +12,7 @@ import html
 import os
 import re
 import urllib.parse
+import subprocess
 import sys
 
 import podcast_all  # noqa: E402
@@ -1837,6 +1838,32 @@ def clean_links(doc):
     return re.sub(r'href="([a-z][a-z-]*)\.html(#[^"]*)?"', repl, doc)
 
 
+WEBP_RE = re.compile(r'assets/((?:photos|video|podcast)/[\w/.-]+?)\.jpg')
+
+
+def ensure_webp():
+    """Crea (o pone al día) la copia .webp de cada foto de la web.
+    Los .jpg se quedan como originales para el manual y las tarjetas sociales."""
+    for sub in ("photos", "video", "podcast", "podcast/ep"):
+        d = os.path.join(ROOT, "assets", sub)
+        for n in sorted(os.listdir(d)):
+            if not n.endswith(".jpg"):
+                continue
+            src = os.path.join(d, n)
+            dst = src[:-4] + ".webp"
+            if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
+                continue
+            try:
+                subprocess.run(["convert", src, "-strip", "-quality", "74", "-define", "webp:method=6", dst], check=True)
+            except (OSError, subprocess.CalledProcessError) as err:
+                print("aviso: no se pudo crear", dst, err)
+
+
+def use_webp(doc):
+    return WEBP_RE.sub(lambda m: f"assets/{m.group(1)}.webp"
+                       if os.path.exists(os.path.join(ROOT, "assets", m.group(1) + ".webp")) else m.group(0), doc)
+
+
 def main():
     inline = None
     if "--inline" in sys.argv:
@@ -1844,6 +1871,8 @@ def main():
     css = open(os.path.join(ROOT, "css", "site.css"), encoding="utf8").read()
     out = inline or ROOT
     os.makedirs(out, exist_ok=True)
+    if not inline:
+        ensure_webp()
     for name, fn in PAGES.items():
         doc = fn()
         if inline:
@@ -1854,6 +1883,7 @@ def main():
         else:
             doc = doc.replace("<!--CSS-->", '<link rel="stylesheet" href="css/site.css">')
             doc = clean_links(doc)
+            doc = use_webp(doc)
             if name == "404.html":
                 # se sirve en cualquier ruta: los recursos relativos deben ser absolutos
                 doc = re.sub(r'(href|src)="(?!https?:|/|#|mailto:|tel:|data:)([^"]+)"', r'\1="/\2"', doc)

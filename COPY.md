@@ -396,3 +396,7 @@ Pendiente: revisión nativa de las cinco traducciones del manual, sobre todo los
 ## Ronda 32: fotos de la web más ligeras
 
 Las fotos de `assets/photos` se han recomprimido (calidad 72, progresivas, sin metadatos) y las verticales se han reducido a 1200 px de alto, manteniendo la proporción. Las portadas de episodios del podcast pasan a 240 px (se muestran a 112 px) y `tools/podcast_sync.py` ya las descarga a ese tamaño. Las miniaturas de los vídeos y la portada del podcast solo se han recomprimido. En total las imágenes de la web bajan de 22,7 MB a 15 MB.
+
+## Ronda 33: fotos en WebP
+
+`tools/build.py` crea una copia `.webp` (calidad 74) de cada foto de `assets/photos`, `assets/video` y `assets/podcast` cuando falta o el `.jpg` es más reciente, y las páginas enlazan a la versión WebP. Los `.jpg` se quedan como originales: los usan el manual en PDF y las tarjetas para redes sociales, que siguen en JPG porque Facebook, WhatsApp y LinkedIn los leen mejor. Una foto nueva basta con añadirla en `.jpg` y volver a ejecutar el build. Lo que descarga la web baja de 15 MB a 11,3 MB.
