@@ -267,10 +267,6 @@ def load_from(path):
 
 # ---------------------------------------------------------------- selector y enlaces
 
-GLOBE = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" '
-         'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
-         '<path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg>')
-
 LABEL = {"en": "Language", "es": "Idioma", "pt": "Idioma", "nl": "Taal", "el": "Γλώσσα", "bg": "Език"}
 
 
@@ -292,7 +288,7 @@ def selector(lang, slug):
         f'{cur if code == lang else ""}><span>{name}</span><small>{code.upper()}</small></a>'
         for code, name in LANGS)
     return (f'<li class="lang" translate="no"><button class="lang-btn" type="button" aria-expanded="false" aria-controls="lang-menu" '
-            f'aria-label="{LABEL[lang]}: {dict(LANGS)[lang]}">{GLOBE}<span>{lang.upper()}</span></button>'
+            f'aria-label="{LABEL[lang]}: {dict(LANGS)[lang]}"><span>{lang.upper()}</span></button>'
             f'<div class="lang-menu" id="lang-menu" role="group" aria-label="{LABEL[lang]}">{items}</div></li>')
 
 

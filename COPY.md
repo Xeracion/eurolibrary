@@ -404,3 +404,7 @@ Las fotos de `assets/photos` se han recomprimido (calidad 72, progresivas, sin m
 ## Ronda 34: fuera los JPG de las fotos
 
 Se han borrado los `.jpg` de `assets/photos`, `assets/video`, `assets/podcast` y `assets/podcast/ep` (186 archivos, unos 15 MB): ahora la única copia de cada foto es el `.webp`. El código ya nombra las fotos en `.webp`, y también las usan el manual (`tools/handbook.py` hace con ellas copias JPG reducidas en una carpeta temporal) y las tarjetas sociales. `tools/podcast_sync.py` guarda las portadas nuevas directamente en WebP. Si se añade una foto en `.jpg`, `tools/build.py` la convierte a `.webp` y borra el `.jpg`; luego hay que nombrarla en `.webp` en el código. Siguen en JPG las tarjetas de `assets/social` (para redes sociales) y las portadas del manual en `assets/downloads`.
+
+## Ronda 35: selector de idioma sin globo
+
+El selector de idioma ya no lleva el icono del mundo: en escritorio el botón muestra solo el código del idioma (EN, ES…) con la flecha, y en el menú del móvil queda solo la fila de códigos.
