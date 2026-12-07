@@ -250,7 +250,12 @@ def load(lang):
     if os.path.exists(path):
         for line in open(path, encoding="utf8"):
             line = line.rstrip("\n")
-            if not line or line.startswith("#") or "\t" not in line:
+            if not line or line.startswith("#"):
+                continue
+            if "\t" not in line:
+                # un id solo significa traducción vacía (los editores quitan el tabulador final)
+                if re.fullmatch(r"[0-9a-f]{10}", line.strip()):
+                    out[line.strip()] = ""
                 continue
             k, v = line.split("\t", 1)
             out[k] = v
@@ -326,7 +331,7 @@ def js_strings(doc, tr):
         s = m.group(0)
         for en in sorted(JS, key=len, reverse=True):
             t = tr.get(sid(en))
-            if not t:
+            if t is None:
                 continue
             # los editores suelen quitar los espacios de los bordes: se copian del inglés
             t = en[:len(en) - len(en.lstrip())] + t.strip() + en[len(en.rstrip()):]
