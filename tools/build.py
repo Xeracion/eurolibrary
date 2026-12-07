@@ -715,6 +715,7 @@ def about():
     </div>
   </div>
 
+{film_section('about')}
   <section style="padding-top:32px">
     <div class="wrap">
       <div class="section-head" style="margin-bottom:32px">
@@ -834,6 +835,7 @@ def _snippet(c):
 
 # Películas de cada capítulo en el canal de AltVenturers (youtube.com/@AltVenturers2023)
 FILMS = {
+    "about": ("RQmNf8N4mQ4", "A library on the go: the documentary", ""),
     "bulgaria": ("cK6HWvzQ8pU", "The ultimate Balkan experience on trains", ""),
     "spain": ("mP5j6yOUZos", "Camino de Santiago: discovering our limits", "14:22"),
     "netherlands": ("ouKNXBqEmc8", "Biking 250 km to find an answer", "21:42"),
@@ -842,6 +844,7 @@ FILMS = {
 }
 
 FILM_HOOKS = {
+    "about": "Five countries, five ways to move and one library made of people. Press play and see the whole journey, from the first train in Bulgaria to the last van in Portugal.",
     "bulgaria": "Slow trains, busy platforms and changemakers along the line. Press play and ride the Balkan Express with us.",
     "spain": "Blisters, sunrises and a hundred stories along the way. Press play and walk the Camino with us.",
     "netherlands": "Headwinds, canals and conversations at every stop. Press play and ride across Friesland with us.",
@@ -856,17 +859,18 @@ def film_section(k):
     if k not in FILMS:
         return ""
     vid, title, dur = FILMS[k]
-    c = CH[k]
+    subject = CH[k]["name"] if k in CH else "Eurolibrary"
+    heading = "Watch the documentary" if k == "about" else "Watch the film"
     yt = f"https://www.youtube.com/watch?v={vid}"
     return f"""  <section class="film-sec" id="film">
     <div class="wrap">
       <div class="section-head" style="margin-bottom:32px">
-        <h2 class="display h2">Watch the film</h2>
+        <h2 class="display h2">{heading}</h2>
         <p class="lead muted">{e(FILM_HOOKS[k])}</p>
       </div>
       <figure class="film">
-        <div class="film-screen" data-film="{vid}">
-          <img src="assets/video/{k}.jpg" alt="{e(title)}: cover of the film about {e(c['name'])}" loading="lazy" width="1280" height="720">
+        <div class="film-screen{" film-low" if k == "about" else ""}" data-film="{vid}">
+          <img src="assets/video/{k}.jpg" alt="{e(title)}: cover of the film about {e(subject)}" loading="lazy" width="1280" height="720">
           <a class="film-play" href="{yt}" target="_blank" rel="noopener" aria-label="Play the film {e(title)}">{PLAY_SVG}</a>
         </div>
         <figcaption>
