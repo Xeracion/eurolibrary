@@ -1,0 +1,780 @@
+# Español. Formato: id<TAB>traducción (ver tools/i18n.py)
+# index.html
+940e7ca5a9	Eurolibrary: una biblioteca viva hecha de personas
+224d8405a5	Un proyecto Erasmus+ que llevó a jóvenes por cinco países para construir una biblioteca viva hecha de personas.
+03fc311f9a	Eurolibrary: una biblioteca viva hecha de personas: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+e2d34c0976	Inicio de Eurolibrary
+57f5f5efbc	Menú
+70f8bb9a8a	Inicio
+0e2bf1c6ba	Movilidades
+870d869242	Todas las movilidades
+02f6147656	Balkan Express, Bulgaria
+5d31c50dbd	Buen Camino, España
+00c96a4ad0	The Dutch Way, Países Bajos
+01296bee9a	Waves of Hope, Grecia
+25f79eab4f	Green on Wheels, Portugal
+23d99d7cfe	Biblioteca humana
+6b21fb791a	Sobre nosotros
+249ef76233	Eurolibrary en Instagram
+f188feff4a	5 países, 5 temas,<br>5 formas de moverse.
+58f0af38de	Este proyecto Erasmus+ llevó a jóvenes por Europa en tren, a pie, en bici, en ferry y en autocaravana, y convirtió sus historias en una biblioteca viva. El viaje ha terminado. Las historias siguen.
+7f0289469e	Descubre los cinco capítulos
+e4b753c613	Mira cómo funciona la Biblioteca Humana
+edbb6c419b	La idea
+4f7f34caff	En Eurolibrary apostamos por dos cosas: una historia puede <strong>cambiar una vida</strong> y un viaje puede <strong>unir un continente</strong>. Por eso recorrimos la UE de forma sostenible para construir una <strong>biblioteca viva</strong> hecha de personas, no de libros.
+abbaa8645f	<span>01</span>Voces reales.
+925b3f2fa6	<span>02</span>Experiencias reales.
+9cbe987d32	<span>03</span>Conexiones reales.
+1c4e145b50	Cinco capítulos, cinco formas de viajar
+1699253909	Cada movilidad unió una forma sostenible de moverse con un tema que importa a la juventud europea. Esto es lo que trató cada capítulo.
+f0131bd4e7	Un tren regional azul sobre las vías
+e4850ba447	Capítulo 1
+6a2e962bdd	Bulgaria, en tren
+33d1fc5e4d	The Balkan Express
+7a200d0f63	Del 23 al 30 de junio de 2025
+339b08c413	Más de 500 km en tren con jóvenes emprendedores y agentes de cambio, que contaron sus historias en cuatro Bibliotecas Humanas.
+15e72747c9	Emprendimiento
+f542549a72	Ver los detalles
+9bc07a3558	Tres caminantes con mochila en una carretera rural de Galicia
+8ce3c898ab	Capítulo 2
+99ed196c3f	España, a pie
+d5943d97c8	Del 26 de julio al 2 de agosto de 2025
+0a89ff035b	Recorriendo el Camino Inglés a Santiago para hablar de salud mental, con cuatro Bibliotecas Humanas a lo largo de la ruta.
+d5aac320cb	Salud mental
+80a1275c5f	Todo el grupo reunido alrededor de una mesa, sonriendo a la cámara
+3a4b44ff15	Capítulo 3
+4cac062729	Países Bajos, en bici
+5bdaa466c4	Del 1 al 8 de septiembre de 2025
+2abc8537b3	Más de 150 km en bici por Frisia para compartir historias personales sobre vida saludable en cuatro eventos públicos.
+6fe3285cb9	Vida saludable
+914dbe4ceb	Todo el grupo reunido en la cubierta del ferry con el mar detrás
+a3fb36bdb5	Capítulo 4
+fd72869332	Grecia, en ferry
+fabc26bf00	Del 2 al 9 de octubre de 2025
+ae6c856119	Tres islas de las Cícladas en ferry, con Bibliotecas Humanas para la comunidad local y el alumnado de los institutos, todo en torno a la migración.
+6e458173ee	Migración
+4573f69a99	Autocaravanas recorriendo la costa del sur de Portugal
+e23fd01020	Capítulo 5
+189c15a3bd	Portugal, en autocaravana
+cf2ecb378f	Del 2 al 9 de noviembre de 2025
+f8388494c7	Un viaje en autocaravana por el sur de Portugal, con cuatro Bibliotecas Humanas sobre sostenibilidad y vida ecológica.
+31bc1b17f9	Sostenibilidad
+34e4d2edd4	Portada del podcast People of EU
+5474858a02	¿Prefieres escuchar?
+1b111d0640	People of EU es nuestro podcast: historias personales breves de toda Europa, contadas por quienes las vivieron. Dale al play en cualquier episodio sin salir de la web.
+8f34007c75	Escucha el podcast
+dee270fbb8	¿Quieres saber más?
+94cb6911dd	¿Estás evaluando el proyecto, te interesa nuestro método o piensas en una colaboración? Hablemos.
+c49bb4c242	Contacta con nosotros
+e46322a122	Esto nunca fue solo un proyecto. Fue una aventura y una celebración de la empatía, la sostenibilidad y la identidad europea.
+cd56e0839d	Participantes
+ed7d60b9e4	Vídeos, podcasts y reels
+1e6a8dffbf	Descubrir Europa a lo salvaje
+b7631a2d38	Cinco rincones del continente, cinco intercambios itinerantes intensos. Cada uno usó una forma distinta de viaje sostenible para llevar nuestras historias a las comunidades locales.
+dc5473e9dd	El grupo más internacional
+7cb8aca85b	Cada viaje reunió a jóvenes de cinco países con mucho que decir sobre los grandes retos de Europa.
+828e702b1f	Contenido con chispa
+05f3997d3a	Lo documentamos todo por el camino en vídeos cortos en nuestras redes, y las historias de los participantes encontraron un hogar en nuestro podcast.
+f8117e9321	Financiado por la Unión Europea
+b37456c453	Contacto
+e7d6c07db7	Coordinado por <a href="https://xeracion.org">Asociación Xeración</a>, con <a href="https://altventurers.com/">AltVenturers</a>, <a href="https://www.dekrachtvansport.nl/">De Kracht van Sport</a>, <a href="https://tfn-bg.com/">The Future Now Association</a> y <a href="https://gaiaalentejo.wordpress.com/english/">GAIA Alentejo</a>.
+f2d55ee2ed	Financiado por la Unión Europea. Las opiniones y puntos de vista expresados solo comprometen a su(s) autor(es) y no reflejan necesariamente los de la Unión Europea o los de la Agencia Ejecutiva Europea de Educación y Cultura (EACEA). Ni la Unión Europea ni la EACEA pueden ser consideradas responsables de ellos.
+df4962447e	Copyright © 2026 Eurolibrary
+# about.html
+ffa6566164	Sobre Eurolibrary
+3c70859b5d	La historia de Eurolibrary: una alianza Erasmus+ de cinco ONG que conecta a jóvenes y comunidades a través de historias personales. Contacta aquí con el equipo.
+205401dd73	Sobre Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+7bab79b8dd	Hay muchos proyectos Erasmus+. Ninguno como este.
+b81bf28fed	Eurolibrary tiende puentes entre culturas poniendo a jóvenes cara a cara con las comunidades por las que viajan. El resultado: más comprensión, más empatía y relaciones duraderas, además de herramientas reales para plantar cara a la discriminación y promover la inclusión.
+807e2aaae0	Dos participantes con un roll up de Eurolibrary
+3e95253603	Mira el documental
+a8ee871978	Cinco países, cinco formas de moverse y una biblioteca hecha de personas. Dale al play y vive todo el viaje, desde el primer tren en Bulgaria hasta la última furgoneta en Portugal.
+b4bfc6d7af	A library on the go: the documentary: portada de la película sobre Eurolibrary
+7996199952	Reproducir la película A library on the go: the documentary
+a72a92de28	Ver en YouTube
+ac5f9211a0	Lo que consiguieron las ediciones anteriores
+26d5e49f2d	Datos de la edición de España en 2022 y de la edición de Grecia en 2023.
+cee556fd26	Proyectos con éxito
+490ef5ae1a	+1.500 km
+b54f8a0a14	Por Grecia y España
+0031e11394	Satisfacción de los participantes
+91cf6e7aa0	Cómo ha evolucionado Eurolibrary
+981f5ccc7d	Eurolibrary nació en 2021 de una alianza Erasmus+ entre ONG de España, Portugal, Bulgaria, Países Bajos y Grecia.
+5b46460657	Empezamos con una pregunta: ¿cómo conseguimos que la juventud europea se relacione de verdad? La respuesta se convirtió en una plataforma de intercambio cultural y de conexión con la comunidad, con un impacto real en la vida de los participantes.
+1a0ae78f9c	Una participante presentando ante una clase de estudiantes
+126f9a461f	Dos personas conversando durante una Biblioteca Humana
+011c83c161	Nuestras ediciones hasta ahora
+b7460f67e4	Nace Eurolibrary gracias a una alianza Erasmus+ de cinco ONG.
+0f9372ae4d	Primera edición, en España, en octubre.
+348f9d8418	Segunda edición, en Grecia, en octubre.
+6789b75f22	Cinco capítulos en cinco países, de junio a noviembre.
+fa6b7486f5	Cinco capítulos en cifras
+f7aa192aec	Cifras tomadas de los informes del proyecto. Las cifras digitales son las de octubre de 2025, seis meses después de abrir la cuenta de Instagram.
+469d0c1c32	Movilidades en cinco países
+4860760d47	Jóvenes participantes, 25 por movilidad
+4df8963621	Bibliotecas Humanas, 4 por país
+88d3311abe	De 20 a 30
+5728edf914	Lectores por evento, de media
+10ff5582d9	Visualizaciones de vídeo en todas las plataformas
+96e8f78877	Cuentas alcanzadas en Instagram
+554fd3044b	Seguidores orgánicos, sin promoción de pago
+f43c2a2c2f	Me gusta, comentarios, compartidos y guardados
+8f91ac71ef	Inscripciones de interés en el proyecto
+c13c13b064	Detrás de las cifras: más de 75 publicaciones y reels, con más de 50 vídeos cortos, y varias horas de entrevistas y grabaciones que alimentaron nuestro podcast y nuestros vídeos. Los participantes también dejaron valoraciones por escrito que hablan de una gran satisfacción y de crecimiento personal.
+9cdd4dcc53	El proyecto de un vistazo
+8682d73e62	Programa
+2cd2ea3a68	Erasmus+, Juventud Europea Unida
+071e9649cb	Número de proyecto
+e91506d033	Coordinación
+074dc2cb4c	Asociación Xeración, España
+aa16f0e59d	Socios
+f4df7c81d8	Cinco ONG de Bulgaria, Grecia, Países Bajos, Portugal y España
+a27905d114	Cinco capítulos, de junio a noviembre de 2025
+0dc3d93855	Responsable de difusión
+f9b485a52b	AltVenturers, Grecia
+f75685513f	Cinco ONG, una biblioteca viva
+f3ee790605	Eurolibrary está coordinado por la Asociación Xeración y se desarrolla junto a cuatro organizaciones socias.
+20a8df9b76	España
+2e1f56f571	Visitar la web
+9357e0ad06	Socio
+4902a456ca	Grecia
+79073eaaf2	Países Bajos
+ac7fc474dd	Cómo conecta el proyecto con las prioridades de Erasmus+
+85818a4e67	Cuatro ideas recorren todos los capítulos.
+82010addf9	Inclusión y diversidad
+39d399f039	La Biblioteca Humana da voz a jóvenes marginados e infrarrepresentados, y reúne a participantes de cinco países.
+0863226761	Movilidad sostenible
+b77fccc7da	Tren, a pie, bicis, ferris y una autocaravana compartida. Cómo viajamos también era parte del mensaje.
+0a6caeb632	Participación ciudadana
+10cc9f796a	Eventos públicos en comunidades locales y centros educativos, donde la juventud abre conversaciones que desafían los prejuicios.
+dc10d11671	Narración digital
+1e83ece4c6	Más de 150 vídeos, podcasts y reels llevaron las historias más allá de los lugares que visitamos.
+31765adbe0	Descubre los cinco capítulos
+44f2943999	Cinco países, cinco temas y cinco formas de moverse. Elige un capítulo y sigue la ruta.
+ca5a9c9860	Ver los capítulos
+1f47216f09	¿Estás evaluando el proyecto, te interesa el método o te apetece colaborar? Escríbenos y te responderemos.
+7e568a9022	Nombre
+84add5b295	Correo electrónico
+68f4145fee	Mensaje
+c70a890d14	Enviar mensaje
+7f50526d22	Escríbenos directamente
+855aa05483	El proyecto ha terminado, pero el equipo sigue respondiendo preguntas sobre el método, los resultados y posibles colaboraciones.
+4eaae53e88	Copiar dirección
+# human-library.html
+aa66a52096	Guía de la Biblioteca Humana | Eurolibrary
+fad48e74ab	Una guía del método de la Biblioteca Humana: qué es, los roles y las normas, cómo funciona un préstamo y cómo organizar la tuya, con una lista de comprobación y herramientas.
+a29e5fa928	Guía de la Biblioteca Humana | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+3ba13afcab	Guía de la Biblioteca Humana
+74589d132e	Qué es una Biblioteca Humana, por qué funciona y cómo organizar una, paso a paso. Lo aprendimos organizando veinte en cinco países, y escribimos todo lo que nos habría gustado saber el primer día.
+4c5cfb4c00	Empieza a planificar
+24022b59a7	Descarga el manual (PDF)
+0366135b87	Portada de The Human Library handbook
+1e2d23fe52	El manual completo
+1a3b03a048	Todo lo de esta página y mucho más, en un manual metodológico de 50 páginas para organizadores: el método, la preparación, el día del evento y diecisiete plantillas listas para imprimir, desde la convocatoria de libros hasta los formularios de consentimiento. En inglés.
+4afd7bd5e5	<b>14</b> capítulos
+a892ef8e06	<b>17</b> plantillas
+ec28214889	<b>50</b> páginas, A4
+db2e247298	Contenido de la guía
+fec75f8524	En esta guía
+f8c94a3b4b	Qué es
+91a0df1f0d	Roles y espacios
+1500b359c1	Cómo funciona un préstamo
+b41221f8c4	Organiza la tuya
+726c51937b	Escribe un libro
+9a0b333aea	Un espacio seguro
+80d5eed783	Mide el impacto
+2bd63a5f6d	En Eurolibrary
+9a1fc1731f	Preguntas
+1be18c5553	Te llevas en préstamo a una persona, no un libro
+0edd6896b9	Entras en una biblioteca. En lugar de un libro, te llevas en préstamo a una persona. Te cuenta una historia, su historia: cruda, real y muchas veces malinterpretada.
+c9ec8b81ed	La Biblioteca Humana es un método que crea un espacio seguro de diálogo entre personas que normalmente no se cruzarían. Usa la metáfora de una biblioteca: los libros son personas, los lectores son el público y un préstamo es una conversación. Desafía los prejuicios sustituyendo las suposiciones por una persona real, y a quien lee solo le pide que escuche.
+799d8f14e5	De dónde viene
+51f36a03a6	La primera Biblioteca Humana se celebró en 2000 en un festival de música en Dinamarca, impulsada por una asociación contra la discriminación. El público del festival podía sentarse entre concierto y concierto con personas a las que otros solían etiquetar, y la idea se extendió. En 2003 el Consejo de Europa respaldó el método, y desde entonces se han organizado Bibliotecas Humanas en todos los continentes.
+9d49f2ceba	Para qué sirve
+79f649a39b	Para qué sirve la Biblioteca Humana
+5c234a256d	Crear empatía entre desconocidos.
+cad4fe04ce	Romper estereotipos mediante el contacto y el diálogo.
+261dc9deb5	Dar voz a las personas sobre su propia experiencia.
+c5aa278b1b	Practicar la escucha sin suposiciones.
+806212dc42	«No se trata de estar de acuerdo. Se trata de entender».
+cd41b31bb2	Las normas de la biblioteca
+57e7488713	Se parecen a las de una biblioteca de verdad, y protegen a todo el mundo.
+3224dea347	Préstamos con tiempo
+da23ab49aa	Un préstamo dura entre 20 y 30 minutos, y nunca más de 30. Puede acabar antes.
+384139c541	Primero, el registro
+6cea49bcef	Los lectores se registran en la recepción, reciben las instrucciones y las aceptan de forma explícita.
+e23472029b	Tu propia historia
+4f2fe189ac	Los libros hablan desde el «yo». Sin generalizaciones, sin disculpas y sin intentar convencer.
+217a1764d2	El derecho a decir que no
+274f317eab	Un libro puede saltarse cualquier pregunta y terminar el préstamo si la conversación va por donde no quiere.
+08d6c9fc43	Dos lectores como máximo
+0bcfc15d5e	Para que sea una conversación y no una charla, no más de dos lectores por libro a la vez.
+00ba56ae72	Devuélvelo con cuidado
+1ef4d245f8	Los lectores devuelven el libro tal como lo encontraron: con cortesía, amabilidad y confidencialidad.
+e4d81a4b1c	Toda Biblioteca Humana necesita cinco roles y tres espacios. Elige un rol para ver qué hace.
+47dcc27d6e	Roles
+f69f233005	Libro
+ac5bbe8292	Lector
+cba71e2bf7	Bibliotecario
+860e1f95d3	Diccionario
+db6cd1abc3	Promotor
+b38e5b88df	Una persona que comparte una parte de su vida
+776eab05e3	Un libro es una persona que, por algún motivo, sufre etiquetas o estereotipos en la sociedad y que decide contar su propia historia con honestidad. Los libros hablan en primera persona, sin generalizar y sin intentar convencer a nadie. Cada uno escribe una reseña breve para el catálogo.
+5403dbbea4	<strong>Consejo.</strong> Un libro siempre conserva el derecho a saltarse una pregunta o a terminar un préstamo.
+e9cccac333	Una persona del público con curiosidad
+99c82246f9	Los lectores se registran en la recepción, aceptan las normas y se llevan en préstamo uno o varios libros. Vienen a escuchar y a hacer preguntas sinceras y respetuosas, no a debatir.
+c8f551ffdb	<strong>Consejo.</strong> Ven con curiosidad y deja las discusiones en la puerta.
+dae36c99cb	Quien organiza y conduce el evento
+1ce6db3d91	Los bibliotecarios montan los espacios, reciben a los lectores, explican las normas y reparten el catálogo. Presentan cada lector a un libro, controlan el tiempo de cada préstamo, llevan la cuenta de qué libros se prestan y se aseguran de que todo el mundo esté a gusto.
+5111208de3	<strong>Consejo.</strong> Vigila el espacio de lectura sin escuchar las conversaciones.
+e3119d942e	Un intérprete para la conversación
+7d2ad6f9e2	Cuando un libro y un lector no comparten idioma, o cuando uno de ellos es sordo, se une al préstamo un intérprete. En la Biblioteca Humana se les llama diccionarios.
+b33b029df6	<strong>Consejo.</strong> Si tu público es multilingüe, organiza los diccionarios con tiempo.
+e2c50a5d28	Quienes atraen a los lectores
+2b4594bdff	En un espacio público nadie garantiza que la gente entre. Los promotores invitan a quien pasa y explican la idea de forma original y divertida. También entretienen a niños y niñas, por ejemplo pintándoles la cara, mientras sus familias leen.
+e36b47c71a	<strong>Consejo.</strong> Funcionan los flashmobs, los abrazos gratis y las flechas de papel que marcan el camino.
+9391bd3c76	Tres espacios
+4ae6a2b3f8	Un lector los recorre en orden.
+d928bfee82	Recepción
+aa653f9531	Donde llegan los lectores
+3bfc8470f1	Un mostrador de información atendido por al menos un bibliotecario. Los lectores se registran, aceptan las normas y reciben el catálogo actualizado.
+0d88689cdf	Estantería
+3208c1c0e7	Donde esperan los libros
+7e8e7e7ab3	Un rincón tranquilo y separado donde los libros descansan entre préstamos hasta que un bibliotecario los llama. Que no se oiga desde el espacio de lectura.
+6f53d683a8	Espacio de lectura
+d0401c3516	Donde se hacen los préstamos
+c4749fd648	Mesas o sillones, café y algo de picar para invitar al diálogo, y manteles de papel para notas y dibujos.
+0c71f6900c	Desde que un lector llega hasta que el libro vuelve a la estantería. Recorre los ocho pasos.
+ca4f9dcf20	Bienvenida
+ae5ca8eb1e	Un lector llega a la recepción. El bibliotecario le saluda, le explica las normas y le pide que se registre y las acepte.
+2f3b5c55bc	Elegir
+44a6c8317c	El lector recibe el catálogo: cada libro con un título y una reseña breve. Elige la historia que quiere leer.
+a1317d2a48	Llamar al libro
+6a091bdfce	El bibliotecario va a la estantería y avisa al libro de que un lector le espera.
+e4236127e9	Presentar
+978a03af0b	El bibliotecario presenta al libro y al lector y los acompaña a una mesa libre del espacio de lectura.
+852b438f91	Leer
+925c90fd01	Empieza la conversación. El libro marca los límites y el lector hace preguntas sinceras. No más de dos lectores por libro.
+54b7f365a4	Se acabó el tiempo
+1ffcf84bb4	El bibliotecario avisa cuando termina el préstamo. La conversación puede acabar antes, y el tiempo se puede ajustar por completo.
+24f096b221	Devolver
+3bb0848088	El lector da las gracias al libro. Libro y lector vuelven a estar disponibles, y el lector puede pedir otro préstamo.
+c8d7677e19	Valoración
+394d413e1b	El bibliotecario pide una valoración breve y, con consentimiento, un contacto para los próximos eventos. Se anota cada préstamo.
+933769345c	Paso 1 de 8
+50f94286ba	Anterior
+5500eef9fd	Siguiente paso
+610bf42360	Temporizador de préstamo
+3512b2e349	Los bibliotecarios controlan el tiempo. Elige una duración y pulsa empezar.
+d9d4e8eb1d	Duración del préstamo
+952f375412	Empezar
+44c57abd88	Reiniciar
+84794c8389	Una lista de comprobación basada en cómo preparamos cada movilidad de Eurolibrary. Marca las tareas a medida que avanzas: tu progreso se guarda en este navegador.
+8e214a71f3	<strong id="cl-done">0</strong> de 29 hechas
+98e5ef062b	Descargar PDF
+5b221e9c2a	Imprimir
+d3f60983f9	Progreso de la lista
+0ad9b09de1	Tres semanas antes
+b6aea1da5b	Haz una reunión con todo el grupo de 60 a 90 minutos: dinámicas para romper el hielo, el proyecto, el método, sus roles y principios.
+80f865fab0	Acordad la fecha de cada reunión de equipo antes de terminar la llamada.
+14cc4a13e0	Elige los lugares y pide permiso: plazas, centros educativos, bibliotecas, centros cívicos u otros espacios públicos.
+ab5219fb2b	Decide si cada evento es abierto al público o con invitación.
+1b361ebf3c	Dos semanas antes
+fdae5a5482	Profundiza en el método con cada equipo: ética, estructura de la historia y los roles de libros y lectores.
+19f4581a94	Ayuda a cada participante a elegir su historia y decidir sus límites emocionales.
+55f30822a7	Compartid borradores de las historias y daos comentarios entre iguales.
+0dacba7fc0	Formad los grupos de trabajo: libros, bibliotecarios, promotores y diccionarios.
+a2a6e677a7	Una semana antes
+06fd96f482	Reúne el título y la reseña breve de cada libro.
+ef68de08a3	Monta el catálogo, con al menos seis libros para una biblioteca pequeña.
+93c9fcf647	Prepara una versión digital con un código QR y algunas copias impresas.
+4e2d88818d	Prepara carteles, pósters, folletos y chapas o camisetas para cada rol.
+55927597e3	Haz una formación breve para libros y bibliotecarios.
+9bbe96938e	El día anterior
+38ba86afce	Promociona el evento en internet, en listas de correo y en redes sociales.
+d4cb43dca7	Reúne todo el material en un mismo sitio.
+f044fcc78a	Haz un ensayo general: representa un préstamo completo, de la recepción a la valoración.
+67e5c5a831	Organiza algo de comer y de beber para el espacio de lectura.
+4186cca3a4	Tres horas antes
+06770ff9c8	Monta los tres espacios: recepción, estantería y espacio de lectura.
+348c011223	Empieza la promoción alrededor del lugar.
+63fa0d8b47	Haz una última reunión de equipo para acordar roles, horarios y señales.
+9dfda2ffc9	Comprueba los consentimientos que necesitas para fotos y para recoger correos.
+4104036976	Durante la biblioteca
+91d8aab144	Atiende la recepción: registro, normas y catálogo.
+ed1cd05b1b	Controla el tiempo de cada préstamo y anota quién se llevó cada libro.
+dbc7ed67a0	Deja que los libros descansen entre préstamos.
+b67fe09047	Mantén actividades para quien no está leyendo: juegos para niños, promoción, vídeos cortos.
+778c40bdf4	Después de la biblioteca
+cd7d8d59b7	Da las gracias a libros, lectores y al lugar.
+1b30361184	Recoge las valoraciones de participantes y lectores.
+535e526ee8	Comparte fotos, vídeos y podcasts con los lectores que aceptaron recibirlos.
+026858c92e	Apunta qué funcionó y qué cambiar la próxima vez.
+e8230f708c	Dónde y cuándo
+d33d9b9eeb	Elige un lugar por donde la gente ya pasa: una plaza, un centro educativo, una biblioteca, un centro cívico o una cafetería. Bajo techo es más seguro si el tiempo es incierto. Un evento puede ser abierto al público o con invitación. Calcula unas dos horas de préstamos y empieza a montar al menos tres horas antes.
+f92a011fd1	Lo que necesitas
+2402ea3632	Material
+8a8fd96db9	Papel de colores y papelógrafos
+f7fc1e111e	Rotuladores, bolígrafos, tijeras y cinta adhesiva
+30ca244561	Chapas o camisetas para cada rol
+7b2dccce88	Mesas y sillas
+54828c1cd7	Manteles de papel para escribir
+1626f3e99f	Catálogo impreso y un código QR
+fb2a0e403c	Carteles, pósters o un roll up
+919de3cb32	Algo de comer, café y agua
+9fc728e75f	Un temporizador
+c7add01d40	Una hoja de registro
+852f2b6d16	Una mesa de Biblioteca Humana bajo una carpa azul en una plaza
+1346f45355	Una Biblioteca Humana montada en una plaza
+cfccc3d147	Cada libro tiene un título y una reseña breve, como la contraportada de un libro de verdad. Es el aperitivo que ayuda a los lectores a elegir.
+6c188ac84a	Encuentra tu historia
+544db023f6	No necesitas una historia dramática, solo una que te apetezca compartir. Elige una parte de tu vida, no toda, y decide de antemano de qué no vas a hablar.
+d4750f4f03	Preguntas para encontrar tu historia
+0c80c8ccb0	¿Cómo te defines y qué dicen los demás de ti?
+b97dd079fb	¿De qué parte de tu vida o de tu trabajo quieres hablar?
+1c0854314f	¿Qué retos has superado, en los estudios, en el trabajo o con los demás?
+36c1f7f141	¿Qué has hecho que podría sorprender a la gente?
+1a4fbd526c	Creador de reseñas
+97ac13272f	Escribe tu reseña aquí abajo. Apunta a entre 50 y 150 palabras.
+501c17289a	Tu reseña
+7509e3fa1a	Empieza por cómo te ven los demás y después muestra lo que no ven.
+dbea76d253	<strong id="rev-count">0</strong> palabras
+b0bc1b20ab	Copiar la reseña
+4611e74aad	El método funciona porque la gente se siente segura. La seguridad no es un detalle, es la tarea.
+109e978126	Acordad las normas básicas
+89bfd22e95	Antes de nada, construid acuerdos de grupo: respeto, confidencialidad, puntualidad y apoyo. Lo que se dice en el espacio de lectura se queda ahí.
+766da9e781	Conoce tus límites
+f5974dfd75	Los libros eligen qué compartir y qué guardarse. Practica la historia antes con tus compañeros y acordad qué haréis si una pregunta va demasiado lejos.
+41dda1c5d4	Cuidaos entre vosotros
+656bd982da	Formad pequeños grupos de reflexión de cuatro o cinco personas, una especie de familia del proyecto. Son las personas a las que acudir cuando una historia remueve algo.
+b57441f8a4	Prácticas de seguridad
+2322ca064c	Que haya siempre un bibliotecario a la vista de cada mesa de lectura.
+4ce7719f2c	Ofrece a los libros un lugar tranquilo para descansar y hablar después de un préstamo difícil.
+0bebeced8c	Pide consentimiento antes de hacer fotos o grabaciones, y antes de recoger datos de contacto.
+56d68444b6	Una Biblioteca Humana cambia la forma de pensar sin hacer ruido, así que busca una manera de verlo.
+b47565e21d	Durante
+75d8e45bf0	Lleva la cuenta
+dcade14633	Anota cada préstamo y qué libro era. Muestra qué historias llegan a la gente y cuándo los libros necesitan descansar.
+8376d8f7ca	Con los lectores
+59d61e2089	Pregunta y mantén el contacto
+5fea6fb5b2	Pide una valoración breve. Con consentimiento explícito, recoge un correo para que los lectores puedan seguir el proyecto y recibir después vídeos y podcasts.
+59a69c6835	Con el equipo
+ea9941317e	Reflexionad y mejorad
+6038a265d4	Dedicad el último día a la reflexión y a los formularios de valoración. Apuntad qué cambiar la próxima vez.
+312a720e85	Cada una de las cinco movilidades organizó al menos cuatro Bibliotecas Humanas: en trenes, en ferris, en plazas, en museos, en cafeterías y en centros educativos.
+3d105aede2	Bibliotecas Humanas, 4 por capítulo
+85cc669c5f	Libros humanos en el catálogo
+e47a7b5e82	Países representados
+972aa984b4	Preparada en equipo
+a1e370a633	Una reunión con todo el grupo tres semanas antes, reuniones de equipo dos semanas antes y el catálogo cerrado una semana antes, con un título y un adelanto para cada historia.
+fb354c6745	Construida desde el primer día
+234d082cec	Primero, dinámicas para romper el hielo, acuerdos de grupo y pequeños grupos de reflexión. Las Bibliotecas Humanas llenaron los días dos a cinco.
+4a2352297c	Siempre hay algo que hacer
+cdb89711d9	Mientras unos participantes eran libros, otros organizaban juegos, promocionaban el evento y grababan vídeos cortos, así que todo el mundo tenía un rol.
+9c5ca2ab03	Un círculo de conversación en una sala con cortinas rojas
+8deda66f6e	Una mesa informativa con folletos y un pequeño globo terráqueo
+e6eeac7ff0	Preguntas frecuentes
+87d388d7a6	¿Tengo que pertenecer a una minoría para ser un libro?
+46154e0faa	No. Los libros son personas con una historia que compartir, a menudo porque sufren etiquetas o estereotipos, pero también porque han vivido algo que pocas veces se escucha. Lo importante es que estén dispuestos a hablar con sinceridad de su propia experiencia.
+895d537612	¿Cuánto debe durar un préstamo?
+360c2d97cf	Entre 20 y 30 minutos funciona bien, y nunca debería pasar de 30. Una conversación siempre puede acabar antes. Fija la duración antes del evento y deja que los bibliotecarios controlen el tiempo.
+fa0d2af865	¿Cuántos libros necesitamos?
+988f9166f2	Una biblioteca pequeña necesita al menos seis, para que los lectores puedan elegir de verdad. Con más libros, cada uno tiene tiempo para descansar entre préstamos.
+e4b0c24423	¿Podemos hacer una en un centro educativo?
+639c2011e6	Sí. Eurolibrary organizó sesiones en centros educativos locales, donde el alumnado escuchó las historias de boca de quienes las vivieron. Acordad el formato con el profesorado de antemano, mantened grupos pequeños y aseguraos de que siempre haya un bibliotecario cerca.
+10c9a8bbe5	¿Y si un lector pregunta algo demasiado personal?
+a3ff96f95e	El libro puede no responder o terminar el préstamo en cualquier momento, sin tener que explicar por qué. El bibliotecario puede intervenir y ofrecer otro libro al lector.
+7f41074824	¿Y los idiomas?
+d0e1670f1a	Elige un idioma común para el evento. Si un libro y un lector no comparten ninguno, o uno de ellos es sordo, recurre a un diccionario que interprete.
+d8360fd2e0	¿Podemos hacer fotos o grabaciones?
+ab640cf946	Solo con el consentimiento de todas las personas que aparezcan o hablen. Pídelo en el registro, y no recojas los correos de los lectores sin su permiso.
+5bc0a512aa	¿Por dónde empezamos?
+f409e7c4b5	La Human Library Organisation, que creó el método, comparte recursos y orientaciones en humanlibrary.org. Consulta sus recomendaciones sobre cómo presentar tu evento antes de anunciarlo.
+cdffe18614	¿Lista para abrir tu propia biblioteca?
+4ac5fea704	Empieza con la lista de comprobación o cuéntanos qué estás planeando. Te ayudamos encantados.
+8144a5b7c3	Abrir la lista
+# podcast.html
+9ceace055d	People of EU, el podcast | Eurolibrary
+c8060076a1	Historias personales breves de toda Europa, contadas por quienes las vivieron. Escucha aquí todos los episodios de People of EU, el podcast de Eurolibrary.
+fad72e21b9	People of EU, el podcast | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+0ea73c2491	People of EU, el podcast
+bac216109a	¿Qué pasa cuando escuchas de verdad la historia de alguien? Voces reales, viajes reales y experiencias reales de toda Europa, contadas por quienes las vivieron. Sin titulares, sin estereotipos. Solo historias humanas.
+b3af6b41bc	Dale al play
+24ff4a40a2	Ver los episodios
+5f089525f2	Portada del podcast People of EU: una cinta de casete naranja y las palabras 100 stories worth sharing from all over Europe
+f52862f662	Escucha toda la serie
+32decdec5a	La Biblioteca Humana pone las historias en boca de la gente. Este podcast las lleva más lejos. Cada episodio es una historia personal breve: superar la ansiedad, empezar de cero en otro país, elegir una vida sostenible o encontrar la identidad a través del deporte. Los episodios están en inglés.
+3a6778bcc1	<strong>100</strong> episodios
+1103990378	<strong>De febrero a mayo</strong> de 2026
+117632283b	Historias personales <strong>breves</strong>
+ba1496b144	Cargar el reproductor de Spotify
+c8ea0c8216	El contenido se carga desde Spotify, que puede instalar cookies.
+82a6b594e2	Elige una historia
+8982409c53	Los 100 episodios. Filtra por tema, busca por palabra o deja que elijamos por ti. Dale al play y el episodio se abre aquí mismo.
+0968210bf4	Filtrar por tema
+10c927f299	Todos los episodios
+991ccf919a	Identidad y pertenencia
+137fd0ed72	Viajes y fronteras
+ff9fa7d9d6	Salud y mente
+1855c2e357	Deporte
+bddc7adb12	Naturaleza
+6a957aad1c	Trabajo e ideas
+53e727c89a	Buscar episodios
+adc4e96a47	Ordenar
+f5ec7772ca	Más recientes primero
+6a99c65c33	Más antiguos primero
+92898d554d	Sorpréndeme
+1608e43561	Mostrando 100 de 100 episodios
+49df29fca7	Escuchar aquí
+05e16782dd	Abrir en Spotify
+f3f614aafa	Buscar en Spotify
+4e14eaf334	Ningún episodio coincide con esa búsqueda. Prueba otra palabra o quita los filtros.
+c71177b42d	Ver más historias
+5217e76e8a	Sigue escuchando
+8a9a406876	Sigue a People of EU en Spotify para que la próxima historia te encuentre, o conoce el método que lo inspiró.
+24fd85e368	Seguir en Spotify
+af05e60d02	Descubre la Biblioteca Humana
+# bulgaria.html
+91ce0d0ed9	The Balkan Express, Bulgaria | Eurolibrary
+853abe94da	Un viaje en tren entre historias y startups en Bulgaria, del 23 al 30 de junio de 2025. Capítulo 1 del proyecto Erasmus+ Eurolibrary.
+8a06f8a499	The Balkan Express, Bulgaria | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+092b034eb8	Capítulo 1 de 5
+a94b7c2c3d	Como un Interrail, pero para emprendedores.
+eb1b4c2822	Un viaje en tren entre historias y startups, Bulgaria.
+842b7b5d71	Fechas
+22fb76e46f	Viaje
+f278167c3c	Más de 500 km en tren
+7e13bd176f	Tema
+041a5dec48	Formato
+7834821986	4 Bibliotecas Humanas
+dbab4c5e3a	Cruzamos Bulgaria en tren con jóvenes emprendedores que querían contar lo que cuesta construir algo propio. Por el camino compartieron sus historias con la gente del lugar en cuatro Bibliotecas Humanas.
+5019c65213	De punta a punta del país
+3c9948be08	Más de 500 km en tren con el equipo internacional de Eurolibrary, con paradas en cuatro ciudades.
+ad420d7d9e	23 y 24 de junio
+dc81691d3f	Sofía
+803c8f8073	Historia romana, iglesias ortodoxas y arte urbano atrevido, con vistas a la montaña y una energía joven y animada.
+3f2e544fc9	Panorámica de Sofía al atardecer
+b5fa1e4635	25 de junio
+2c04bb78b7	La ciudad habitada sin interrupción más antigua de Europa, donde los antiguos teatros romanos se encuentran con barrios creativos llenos de color.
+010f66bf0a	Una calle empedrada de Plovdiv
+43c76e6f98	26 de junio
+3a1443ea60	Moderna y verde con raíces antiguas: ruinas romanas, el Museo Neolítico y el encanto tranquilo del centro de Bulgaria.
+39e29effce	Vista sobre Stara Zagora
+e02cb49a75	Del 27 al 29 de junio
+e0977c87a5	La perla del mar Negro, con playas doradas, termas romanas y noches animadas. Verano, cultura y mar en un solo lugar.
+c57ebe8ace	La playa de Varna
+393a56e455	Mira la película
+b3fc2199a4	Trenes lentos, andenes llenos y agentes de cambio a lo largo de la vía. Dale al play y súbete con nosotros al Balkan Express.
+0b111df305	The ultimate Balkan experience on trains: portada de la película sobre The Balkan Express
+2da7cc7db5	Reproducir la película The ultimate Balkan experience on trains
+ee029b5242	Lo que dejó este capítulo
+08b67503f5	Jóvenes participantes
+ce15cb2c0a	Bibliotecas Humanas
+1b414e66d5	4,2 de 5
+cdbdfde429	Valoración media de 9 respuestas de participantes
+98ffbb8d44	4 de 5
+9c9c61a9b0	Personas encuestadas que eligieron una Biblioteca Humana como su actividad favorita
+6bd819033c	Las valoraciones y la actividad favorita proceden de dos formularios de valoración de los participantes.
+4f7696c892	Lo que funcionó
+85b625b5fa	La Biblioteca Humana en el tren, que los participantes destacaron como uno de los mejores momentos.
+bbb5c4cdf8	La mezcla de orígenes y profesiones del grupo, y la conexión que creó.
+be0fa391c6	Cantar y bailar juntos en Varna, y una última escapada a la playa.
+805742e3a2	Lo que aprendimos
+a19e9ddbdc	Una ola de calor hizo duro el programa. Los participantes propusieron empezar los eventos más tarde, más descansos y más agua y comida.
+b593f5ff88	También pidieron más tiempo en cada ciudad y al principio para conocer las historias de los demás, y una ayuda de viaje mayor para quienes venían de lejos.
+a439863012	Inspirador.
+87e26c9135	Gui, participante
+bac323d705	Una experiencia humana poderosa de conexión, crecimiento y vulnerabilidad compartida.
+b171e33052	Beatriz, participante
+e7ddca05f4	Fue un viaje divertido y dinámico centrado en la conexión.
+1cbac6df1d	Rashel, participante
+330e6b957b	Los participantes, con sus propias palabras.
+b9da90e5f6	Una biblioteca donde los libros son personas
+7b53468199	Imagina una biblioteca donde los libros son jóvenes emprendedores. Eliges un título, te sientas a una conversación con tiempo y escuchas cómo alguien construyó algo desde cero, incluidos los tropiezos que nadie publica. En el Balkan Express esa biblioteca nunca se quedó quieta. Abrió en plazas y parques, e incluso en un tren en marcha entre ciudades.
+a681e05513	¿Cómo funciona? Los lectores eligen un libro del catálogo y se lo llevan en préstamo para una conversación con tiempo. Primero va el respeto, los libros deciden qué comparten y nadie tiene que estar de acuerdo. Se trata de entender.
+153dd67e32	Capítulo siguiente
+# spain.html
+fa21ffea4e	Buen Camino, España | Eurolibrary
+4407fb449d	Un viaje intenso sobre salud mental en España, del 26 de julio al 2 de agosto de 2025. Capítulo 2 del proyecto Erasmus+ Eurolibrary.
+958ba3430f	Buen Camino, España | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+c8c150bbc7	Capítulo 2 de 5
+ed1ddea678	Una peregrinación hacia el interior.
+e6cf552e8e	Un viaje intenso sobre salud mental, España.
+821840d274	A pie, más de 20 km al día
+d6c0fef148	Recorrimos el Camino Inglés a Santiago, una ruta milenaria, para hablar de salud mental con la gente de España. Los participantes compartieron sus historias personales en cuatro Bibliotecas Humanas a lo largo de la ruta.
+72a11fb2d3	Cinco paradas en el Camino Inglés
+0c43af826c	De la costa atlántica a Santiago de Compostela, etapa a etapa.
+cf9344c374	26 y 27 de julio
+259259ee88	Un precioso pueblo medieval para prepararse, cabeza y piernas, antes de los primeros pasos lejos del Atlántico.
+dfb77ae11e	El grupo sentado en una calle de Pontedeume
+1e97bae49f	28 de julio
+16efbbbbd9	Muchos dicen que aquí se sirve la mejor tortilla del mundo. La probamos con gente del lugar mientras celebrábamos el primer evento público en sus calles de piedra.
+e6bd0bdda2	Dos personas conversando durante una Biblioteca Humana en una plaza
+2260e6c6a0	29 de julio
+25871824a8	Una villa moderna a mitad de ruta, y el lugar para descansar, reflexionar y recargar fuerzas para los últimos kilómetros.
+a793c7858d	Una capilla de piedra con campanario en el campo gallego
+7b4bf38529	30 de julio
+cd9fadb69f	La última parada antes de Santiago, con parques, bosque y un río, y vecinos amables con ganas de escuchar las historias.
+fdf0859553	Tres caminantes descansando y sonriendo al borde del camino
+4b4a8b41c7	Del 31 de julio al 2 de agosto
+7bb3c42dc5	La ciudad mágica acogió la última y más importante parte del viaje: tiempo para digerir todo lo recogido en el Camino.
+eca8a2deec	Peregrinos abrazándose frente a la catedral de Santiago
+b7db8a21da	Ampollas, amaneceres y cien historias por el camino. Dale al play y haz el Camino con nosotros.
+7746cf21b7	Camino de Santiago: discovering our limits: portada de la película sobre Buen Camino
+06d71fc24d	Reproducir la película Camino de Santiago: discovering our limits
+5fc7b8df78	Fotos del camino
+50c184b13a	De los primeros kilómetros a la plaza del Obradoiro. Toca una foto para verla más grande.
+ff6e8616f6	Abrir foto: Un caminante de pie sobre una roca ante un paisaje gallego
+8c6b4dc207	Un caminante de pie sobre una roca ante un paisaje gallego
+410c35fecd	Abrir foto: Un valle con un río bajo un cielo nublado visto desde el Camino
+b14255f9bb	Un valle con un río bajo un cielo nublado visto desde el Camino
+c7ccec3181	Abrir foto: Un pueblo gallego de galerías blancas en una colina
+a687e42fa6	Un pueblo gallego de galerías blancas en una colina
+3f67b93f4a	Abrir foto: Una voluntaria en la mesa de registro de la Biblioteca Humana
+1bec3e91d6	Una voluntaria en la mesa de registro de la Biblioteca Humana
+11e44e5a00	Abrir foto: Una lectora y un libro humano conversando durante una Biblioteca Humana
+e625566c77	Una lectora y un libro humano conversando durante una Biblioteca Humana
+95c7c309fb	Abrir foto: Una mesa de Biblioteca Humana bajo una carpa azul en una plaza
+4b8d0a7a58	Abrir foto: Colinas verdes bajo un cielo inmenso
+0d6697b1e6	Colinas verdes bajo un cielo inmenso
+cc8e93f987	Abrir foto: Una caminante sonriente con sombrero haciéndose un selfie en la carretera
+726420192b	Una caminante sonriente con sombrero haciéndose un selfie en la carretera
+a7bcc86aab	Abrir foto: Tres caminantes bajando por una calle de pueblo
+8c50d677cd	Tres caminantes bajando por una calle de pueblo
+68f3f35047	Abrir foto: Caminantes levantando los brazos en un camino con árboles
+5506057370	Caminantes levantando los brazos en un camino con árboles
+7dd6d8cec2	Abrir foto: El grupo descansando junto en un sofá tras un día de camino
+479937e51c	El grupo descansando junto en un sofá tras un día de camino
+9e49cb3fe7	Abrir foto: Caminantes con mochila en un sendero entre campos
+40057ffbe0	Caminantes con mochila en un sendero entre campos
+0645d54141	Abrir foto: Dos peregrinos abrazándose frente a la catedral de Santiago
+392f09770b	Dos peregrinos abrazándose frente a la catedral de Santiago
+a3bde5ad23	Abrir foto: El grupo llegando a la plaza del Obradoiro
+3dd23b37a1	El grupo llegando a la plaza del Obradoiro
+53c890b878	Abrir foto: La fachada de la catedral de Santiago vista desde abajo
+51dabd921f	La fachada de la catedral de Santiago vista desde abajo
+588834dffb	Fotos anteriores
+4ef28ae965	Fotos siguientes
+1df014d689	Ver el álbum completo
+ba776aad83	Visor de fotos
+8d1d66af38	Cerrar el visor de fotos
+09972524c1	Foto anterior
+fe66878201	Foto siguiente
+da1fa4194c	4,7 de 5
+2152ad3e1c	Valoración media de 3 respuestas de participantes
+5589477283	Las valoraciones proceden del formulario de valoración de los participantes.
+9cc8361ac0	Un catálogo compartido de historias personales sobre salud mental, creado por los participantes antes de caminar y usado para preparar cada Biblioteca Humana.
+5725d0b66e	Las historias compartidas en el Camino, y amistades que duraron mucho después de la caminata.
+f29191b95c	A los participantes les habría gustado tener más días en el Camino.
+832211f180	¡Escuchar tantas historias de superación de grandes problemas fue muy inspirador!
+39cc6c9a07	Alessandro, participante
+0a0c841696	La gente merece ser escuchada.
+e4cdde7e4e	Óscar, participante
+cebf90282d	La amistad continuó y la conexión que tuvimos ha sido increíble.
+0954b9b3d7	Christian, participante
+4dab035b79	En esta biblioteca cada libro es una historia sobre salud mental. Los participantes escribieron un título y un resumen breve para un catálogo compartido, y los lectores eligieron a quién llevarse en préstamo. A lo largo del Camino Inglés la biblioteca abrió en plazas, donde personas desconocidas se sentaron en un banco a escuchar experiencias que pocas veces se cuentan en voz alta.
+878f952115	Capítulo anterior
+# netherlands.html
+ea16f72b82	The Dutch Way, Países Bajos | Eurolibrary
+c07dc7f007	Un viaje en bici entre historias sobre vida saludable en los Países Bajos, del 1 al 8 de septiembre de 2025. Capítulo 3 del proyecto Erasmus+ Eurolibrary.
+dd3f904bcd	The Dutch Way, Países Bajos | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+0eb4a459f8	Capítulo 3 de 5
+9c736e4ae2	Pedalea por Frisia, inspira con tu estilo de vida.
+270e1d3cfe	Un viaje en bici entre historias sobre vida saludable, Países Bajos.
+465d8a89be	Más de 150 km en bici
+906c48aef4	4 eventos públicos
+e66b9e1061	Recorrimos en bici los paisajes del norte de los Países Bajos con jóvenes a quienes les encanta la vida saludable. Unos habían creado una marca de bienestar, otros promovían la salud mental, otros entrenaban a otras personas y otros simplemente vivían con pasión el equilibrio.
+e7a952924c	Cuatro eventos únicos les permitieron contar sus historias, conocer a las comunidades locales y mostrar lo que puede significar vivir de forma saludable: movimiento, alimentación, descanso y conexión.
+853a698dca	Tres participantes sonriendo en sus bicis
+617c4bbf96	Capítulo 4 de 5
+d66530dfe7	Por toda la provincia
+98774595ef	Más de 150 km en bici por Frisia con el equipo internacional de Eurolibrary.
+c6405ed156	1 de septiembre
+2eae8c82b7	Canales históricos, arte urbano atrevido y orgullo frisón. Cielos abiertos, cafés acogedores y un ambiente creativo y cercano.
+663c5a925e	Participantes posando juntos en una calle de un pueblo neerlandés
+ba8439c772	Del 1 al 3 de septiembre
+cde0db77ab	Un pueblo tranquilo con grandes historias: paisajes poéticos, orgullo local y las raíces de la historia de amor de Rembrandt. La calma se encuentra con la curiosidad.
+551e93e2ec	Participantes agachados y sonriendo sobre un dique de hierba
+27cfbea2ab	Del 3 al 5 de septiembre
+758249d05e	Donde el mar se junta con el cielo: playas azotadas por el viento, carriles bici infinitos y un ritmo hecho de naturaleza, libertad e inspiración.
+3e1df46974	Dos participantes riéndose en la cubierta de un ferry
+d79fe53e7f	Del 5 al 8 de septiembre
+5146a76de2	Escondido entre lagos y prados, un lugar para bajar el ritmo y descubrir Frisia desde el agua. Una joya escondida para amantes de la naturaleza y la vela.
+b33e8d1a90	Participantes riéndose con chalecos salvavidas en un velero
+11a74da447	Viento de cara, canales y conversaciones en cada parada. Dale al play y pedalea con nosotros por Frisia.
+6a4e5e0415	Biking 250 km to find an answer: portada de la película sobre The Dutch Way
+04d75f3c7a	Reproducir la película Biking 250 km to find an answer
+1497863df6	Fotos de la ruta
+6c7d6cd2d5	Bicis, ferris, veleros y cenas largas. Toca una foto para verla más grande.
+bec4d4cfe3	Abrir foto: Dos participantes sonriendo mientras pedalean por un camino rural
+677c36344e	Dos participantes sonriendo mientras pedalean por un camino rural
+47088f3055	Abrir foto: Ciclistas pedaleando juntos por el campo de Frisia
+72acb28bbe	Ciclistas pedaleando juntos por el campo de Frisia
+8ade779c92	Abrir foto: Dos participantes en un tándem en la cubierta de un ferry
+cb7da45a6b	Dos participantes en un tándem en la cubierta de un ferry
+6ad9c79828	Abrir foto: Dos participantes abrazándose en un pasillo del ferry
+1abf6f8384	Dos participantes abrazándose en un pasillo del ferry
+6712b7983c	Abrir foto: Participantes charlando en un barco bajo un cielo nublado
+3d7f8a5ab3	Participantes charlando en un barco bajo un cielo nublado
+949d6f3a9d	Abrir foto: Participantes navegando juntos en un lago de Frisia
+3b6d67f34d	Participantes navegando juntos en un lago de Frisia
+dd6f4054b0	Abrir foto: Un velero blanco con el casco de rayas azules en un lago
+40fa6143be	Un velero blanco con el casco de rayas azules en un lago
+02d58f9a60	Abrir foto: Una larga mesa de cena a la luz de las velas
+f781b0d71e	Una larga mesa de cena a la luz de las velas
+1354f4f236	Abrir foto: Dos cocineros con delantal sonriendo a la cámara
+a9c56e416a	Dos cocineros con delantal sonriendo a la cámara
+b8b201c30e	Abrir foto: Dos participantes con delantal pidiendo silencio
+d638c8277c	Dos participantes con delantal pidiendo silencio
+e1adc05f98	Abrir foto: Participantes hablando alrededor de una mesa
+d3f300b4f3	Participantes hablando alrededor de una mesa
+071f773587	Abrir foto: Dos participantes conversando sobre la hierba
+ad50da1220	Dos participantes conversando sobre la hierba
+116567d633	Abrir foto: Tres participantes riéndose juntos sobre la hierba
+741eb145e4	Tres participantes riéndose juntos sobre la hierba
+a54781d8e5	Abrir foto: Un participante saltando un canal con pértiga
+63afb382b9	Un participante saltando un canal con pértiga
+aebb82883a	Abrir foto: Dos participantes sonriendo y abrazándose
+79033126dd	Dos participantes sonriendo y abrazándose
+96759430df	5,0 de 5
+862ce5ad54	Valoración media de 4 respuestas de participantes
+af4960bf3a	Cuatro eventos públicos a lo largo de toda la ruta por Frisia.
+f6b7c70231	Las rutas en bici por el paisaje, la vela, el ferry y las noches juntos.
+4d2084c7a8	La lluvia y el viento complicaron la logística. El equipo encontró alternativas que mantuvieron a los participantes seguros y los eventos con impacto.
+d8219f806f	Los participantes pidieron mejor comida y una ayuda de viaje mayor, y sugirieron anunciar los eventos públicos con antelación para que más gente se pare a escuchar.
+f52a5b35a5	Que puedo hacer más de lo que creo, y que mi cuerpo es más fuerte de lo que pensaba.
+6abed6c9bf	Inés, participante
+86a0e8302a	Recordaré la aventura del ferry y las noches bailando.
+457a0e0d8e	Javier, participante
+829107dda4	Es más fácil hablar de vida saludable cuando la estás practicando. Pedaleando por Frisia, los libros eran entrenadores, creadores y personas buscando su propio equilibrio, y los lectores eran vecinos que se paraban a hacer preguntas sinceras sobre movimiento, comida, descanso y conexión. La lluvia y el viento obligaron a hacer cambios, y el equipo encontró alternativas para que los eventos siguieran adelante.
+# greece.html
+e97fc7b822	Waves of Hope, Grecia | Eurolibrary
+7264c96ec9	Un viaje en ferry entre historias sobre migración en Grecia, del 2 al 9 de octubre de 2025. Capítulo 4 del proyecto Erasmus+ Eurolibrary.
+599d4c4ab6	Waves of Hope, Grecia | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+3463f786fb	Sin fronteras. Solo islas.
+ea102ca5ca	Un viaje en ferry entre historias sobre migración, Grecia.
+7074d6bd11	Ferris por 3 islas de las Cícladas
+526e6f55fd	4 Bibliotecas Humanas, con centros educativos locales
+36fca86080	Saltamos entre tres islas de las Cícladas, compartiendo nuestras historias con la gente de las islas y, sobre todo, con el alumnado de los institutos locales.
+0e8eb641ea	Cuatro Bibliotecas Humanas dieron a los participantes la oportunidad de hablar con desconocidos, conocer a las comunidades locales e inspirar a otras personas con sus historias de vida sobre la migración.
+fb05ca67ac	Participantes sonriendo juntos en la cubierta del ferry
+b3f3350d38	De isla en isla, paso a paso
+45e1ec53a2	El proyecto terminó donde empezó, en el puerto del Pireo.
+99d1d65b76	2 de octubre
+20efb38c21	El Pireo, Atenas
+fe7b6f6568	Una noche en un hotel cerca del puerto, y después un madrugón para coger el ferry a Ios.
+d31848c27e	Participantes con mochilas embarcando en el ferry en el puerto del Pireo
+b5f9218f8e	Del 3 al 5 de octubre
+f190585413	Tras ocho horas de ferry, la primera isla. El grupo se conoció, presentó el proyecto y organizó la primera Biblioteca Humana.
+7003b44e1b	El grupo en lo alto de una colina sobre el pueblo blanco de Ios
+1a2806bd6d	Del 5 al 7 de octubre
+50da03954a	Tiempo para preparar y visitar un instituto local, y para organizar la segunda Biblioteca Humana en la Chora, la plaza principal.
+489c2b7edd	Participantes reunidos en la Chora de Folegandros para la Biblioteca Humana
+401f3590c9	7 y 8 de octubre
+e899918e83	Tres horas de ferry para compartir historias a bordo, y después una segunda visita a un instituto y el último evento local.
+3823325083	Participantes junto al mar turquesa en Sifnos
+c4f5683db4	8 y 9 de octubre
+65af462159	El último ferry desde Sifnos devolvió al grupo al puerto y al mismo alojamiento de la primera noche. El 9 de octubre fue el día de las despedidas.
+17c7d474a6	Participantes esperando con su equipaje en el puerto
+5e22942934	Ferris, plazas de isla e historias que cruzan fronteras. Dale al play y recorre las Cícladas con nosotros.
+b10022ea46	Island hopping to cross borders: portada de la película sobre Waves of Hope
+97281f410a	Reproducir la película Island hopping to cross borders
+9c1760df20	Fotos de las islas
+a17aa503e2	Ferris, plazas encaladas, patios de instituto y atardeceres. Toca una foto para verla más grande.
+3ffccecec6	Abrir foto: Participantes sentados en círculo en el ferry
+d835f98e74	Participantes sentados en círculo en el ferry
+7aef5c5da9	Abrir foto: Un abrazo de grupo en el ferry
+a2550379b2	Un abrazo de grupo en el ferry
+4082700cf4	Abrir foto: Participantes riéndose en corro a bordo
+a945200d56	Participantes riéndose en corro a bordo
+dfae952a5f	Abrir foto: El grupo posando al atardecer con un dinosaurio verde de peluche
+134ea3ee9e	El grupo posando al atardecer con un dinosaurio verde de peluche
+362f352f0a	Abrir foto: Participantes actuando ante el público
+7dc2bff6b1	Participantes actuando ante el público
+08c4a245a1	Abrir foto: Una foto de grupo en la colina sobre Ios
+588e3c3b9c	Una foto de grupo en la colina sobre Ios
+6e037b28b0	Abrir foto: Participantes reunidos en una ladera de Folegandros
+821f5def63	Participantes reunidos en una ladera de Folegandros
+843cd8b602	Abrir foto: Una larga comida al aire libre en una plaza de pueblo
+68bc41a92d	Una larga comida al aire libre en una plaza de pueblo
+64de7ab573	Abrir foto: Un círculo de conversación en una sala con cortinas rojas
+228d33a771	Abrir foto: Participantes junto a los roll ups de Eurolibrary en un instituto
+25ffcc455d	Participantes junto a los roll ups de Eurolibrary en un instituto
+6ae09b1fd5	Abrir foto: Todo el grupo en una carretera de montaña
+647248160d	Todo el grupo en una carretera de montaña
+d5f7262f48	Abrir foto: Estudiantes y participantes bailando en círculo
+0ffe680eee	Estudiantes y participantes bailando en círculo
+6349b016e4	Abrir foto: Una gran foto de grupo con el alumnado de Sifnos
+d6ec0d687a	Una gran foto de grupo con el alumnado de Sifnos
+b65b5fa09c	Abrir foto: Dos participantes charlando junto al puerto con un gato
+4c65e6452b	Dos participantes charlando junto al puerto con un gato
+cf8e39be52	Abrir foto: Participantes descansando junto al mar en Sifnos
+4bc5ec02e8	Participantes descansando junto al mar en Sifnos
+02f0e5ce9b	Valoración media de 5 respuestas de participantes
+6475aef951	Bibliotecas Humanas en lugares poco habituales, incluso a bordo de un ferry, y en institutos locales.
+c348d876e1	Organizar los eventos juntos, hablar con la gente del lugar y explorar cada isla, con un grupo que se sentía como una familia.
+bb35c6e70c	Visitar varias islas en una semana dejó poco tiempo para descansar. Los participantes propusieron menos traslados o más días.
+4216f8ca27	He aprendido que cada historia es única y valiosa, y que en lugar de buscar diferencias deberíamos intentar ver lo que tenemos en común.
+42ea03d4a0	Estefanía, participante
+67de65fa50	Nos convertimos de verdad en una familia y nos sentimos muy seguros compartiendo nuestras historias.
+8615d0b6f1	Victoria, participante
+eeb7ee217a	Aquí los libros eran historias de migración, y la biblioteca viajaba en ferry. Abrió en islas de las Cícladas, en una plaza de pueblo y en institutos locales, donde el alumnado escuchó estas historias de boca de quienes las vivieron. Incluso se instaló a bordo de un ferry.
+# portugal.html
+eeb05da395	Green on Wheels, Portugal | Eurolibrary
+0bad2b75b1	Un viaje en autocaravana entre historias sobre estilos de vida ecológicos en Portugal, del 2 al 9 de noviembre de 2025. Capítulo 5 del proyecto Erasmus+ Eurolibrary.
+ec5965ffc9	Green on Wheels, Portugal | Eurolibrary: foto y título sobre una tarjeta oscura con el logo de Eurolibrary
+ff86028b98	Capítulo 5 de 5
+0accd8932f	Vida en furgoneta para estilos de vida respetuosos con el medio ambiente.
+d06338bbd9	Un viaje en autocaravana entre historias sobre estilos de vida ecológicos, Portugal.
+5bd1f19f22	Viaje en autocaravana
+680d8231a0	Sostenibilidad y vida ecológica
+8fc9fadbbe	Hicimos un viaje en autocaravana por el sur de Portugal. Cuatro paradas, cuatro Bibliotecas Humanas y un gran tema: historias sobre proteger el medio ambiente y vivir de forma ecológica y minimalista.
+6cf6dcea55	Una persona asomada a una autocaravana antigua
+62f4a37197	De Faro a la costa oeste y vuelta
+d28002d826	Una ruta por el sur de Portugal, de la costa del Algarve hacia el interior y subiendo por la costa suroeste.
+a1c13612f8	2 y 3 de noviembre
+c53167c49a	Un albergue juvenil en el centro de la ciudad para conocernos y prepararnos para la carretera, y la primera Biblioteca Humana al arrancar el viaje.
+adc869efa1	El puerto deportivo de Faro al anochecer
+18a53d4ccf	4 y 5 de noviembre
+82f8431e95	De la costa sur hacia el interior, a un pueblo con una gran riqueza cultural y paisajes preciosos. La primera noche en ruta y la segunda Biblioteca Humana.
+0bb118d491	Vista sobre Santa Clara a Velha
+1c83e9b396	5 y 6 de noviembre
+f103b27f67	La costa suroeste, la visita a un proyecto agroecológico y el tercer evento.
+44d3a38dda	Una playa cerca de Odemira
+725f939091	6 y 7 de noviembre
+426f546f7b	Un pueblo animado donde crecen proyectos sociales y ecológicos, y el escenario del último evento y de la celebración del viaje.
+f95c510a81	Colinas alrededor de São Luís
+46c47c24cb	8 y 9 de noviembre
+b991ba7abe	El proyecto terminó donde empezó, con tiempo para reflexionar y celebrar toda la experiencia.
+8a0c251701	Furgonetas, caminos de tierra y una comunidad construida kilómetro a kilómetro. Dale al play y súmate al viaje.
+89691b54c9	When van life builds a community: portada de la película sobre Green on Wheels
+b43acfb8ac	Reproducir la película When van life builds a community
+c76e63c982	Cuatro Bibliotecas Humanas repartidas a lo largo de una ruta en autocaravana por el sur de Portugal.
+a6ebec9725	Un día de surf y cocinar en la cocina de la furgoneta para 25 personas, que los participantes recordaron como lo mejor.
+e89ac95f49	La logística sanitaria en ruta, sobre todo los baños, fue lo principal a mejorar, y los participantes dijeron que fue llevadera.
+0306a4dd7b	A veces, viajar ligero y tener un sitio donde dormir es todo lo que necesitamos.
+99f116c79e	David, participante
+28141c697d	Día de surf, charlas profundas, momentos divertidos en la furgo.
+e87ff1dc04	Raquel, participante
+0d6208425d	Una autocaravana se convirtió en una biblioteca itinerante sobre vivir con poco y cuidar el planeta. Por el sur de Portugal, cada una de las cuatro paradas abrió una Biblioteca Humana donde los lectores se llevaron en préstamo historias sobre estilos de vida ecológicos y minimalistas, y preguntaron cómo funcionan esas decisiones en el día a día.
+# scripts
+76d0b94811	Tu aplicación de correo debería abrirse con el mensaje listo. Si no, escribe a info@xeracion.org.
+65448cedad	Mensaje desde la web de Eurolibrary
+8e3df45a49	Copiado
+a40f5b84f3	Cerrar el reproductor
+781961bc81	Pausa
+5d12bd5355	Reproducir
+1ad08a39c5	Avanzar
+6ff42b75c9	Velocidad de reproducción
+d483d03247	No se ha podido cargar el audio. Abre el episodio en Spotify.
+85a4af0072	Mostrando
+607f2de6ce	 de
+9f9fc20863	 episodios
+1f54487203	Reproductor de Spotify
+37d11c8190	Paso
+1c18358f5e	Perfecto.
+a6ec6d8df2	Queda un minuto.
+9004d3ad29	Se acabó el tiempo. Da las gracias al libro y devuélvelo a la estantería.
+45ef53114d	Un poco corta. Intenta llegar al menos a 50 palabras.
+1f511f19c9	Un poco larga. Recórtala a 150 palabras o menos.
+24c308e3be	Reproducir la película

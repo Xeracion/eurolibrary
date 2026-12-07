@@ -433,6 +433,7 @@ def nav(active):
       <li><a href="human-library.html"{cur("hl")}>Human library</a></li>
       <li><a href="about.html"{cur("about")}>About</a></li>
       <li><a class="icon-link" href="https://www.instagram.com/eurolibrary" target="_blank" rel="noopener" aria-label="Eurolibrary on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg><span class="icon-label">Instagram</span></a></li>
+      <!--LANG-->
       <li><a class="btn btn-dark" href="podcast.html"{cur("podcast")}>Podcast</a></li>
     </ul>
   </div>
@@ -458,6 +459,14 @@ def footer():
 
 
 SCRIPT = """<script>
+(function(){
+  /* selector de idioma */
+  var lb=document.querySelector('.lang-btn');if(!lb)return;var li=lb.parentNode;
+  function set(o){li.classList.toggle('open',o);lb.setAttribute('aria-expanded',o)}
+  lb.addEventListener('click',function(){set(!li.classList.contains('open'))});
+  document.addEventListener('click',function(e){if(!li.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&li.classList.contains('open')){set(false);lb.focus()}});
+})();
   var nav=document.getElementById('nav'),t=nav.querySelector('.menu-toggle'),mq=matchMedia('(max-width: 960px)');
   function setMenu(o){nav.classList.toggle('open',o);t.setAttribute('aria-expanded',o);document.body.classList.toggle('menu-open',o)}
   t.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
@@ -1563,9 +1572,9 @@ def podcast():
           <div class="ep-main">
             <img src="assets/podcast/ep/{x['cover']}" alt="" width="112" height="112" loading="lazy">
             <div class="ep-body">
-              <p class="ep-meta">{no}{e(pod_date(x['date']))} · {x['secs'] // 60} min</p>
-              <h3 class="display h3">{e(x['title'])}</h3>
-              <p>{e(x['text'])}</p>
+              <p class="ep-meta" translate="no">{no}{e(pod_date(x['date']))} · {x['secs'] // 60} min</p>
+              <h3 class="display h3" translate="no" lang="en">{e(x['title'])}</h3>
+              <p translate="no" lang="en">{e(x['text'])}</p>
               <p class="ep-tags">{tagline}</p>
             </div>
           </div>
@@ -1851,6 +1860,11 @@ def main():
         with open(os.path.join(out, name), "w", encoding="utf8") as f:
             f.write(doc)
         print("escrito", os.path.join(out, name))
+    if not inline:
+        # versiones traducidas en /es, /pt, /nl, /el y /bg
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import i18n
+        i18n.main()
 
 
 if __name__ == "__main__":
