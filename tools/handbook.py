@@ -272,7 +272,27 @@ def build(pages):
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>The Human Library handbook</title><style>{CSS}</style></head><body>{"".join(parts)}</body></html>'
 
 
+PHOTO_CACHE = {}
+
+
+def light_photos(html):
+    """Copias reducidas de las fotos solo para el PDF (las de la web no se tocan).
+    Las de portada y contraportada ocupan la página entera y se dejan algo más grandes."""
+    src = f"file://{ROOT}/assets/photos/"
+    if "dir" not in PHOTO_CACHE:
+        PHOTO_CACHE["dir"] = tempfile.mkdtemp(prefix="hb-photos-")
+    d = PHOTO_CACHE["dir"]
+    for name in set(re.findall(re.escape(src) + r"([\w.-]+\.jpg)", html)):
+        dst = os.path.join(d, name)
+        if not os.path.exists(dst):
+            size = "1300x1300>" if name in ("spain-hl-conversation.jpg", "greece-hillside.jpg") else "800x800>"
+            subprocess.run(["convert", os.path.join(ROOT, "assets", "photos", name), "-resize", size,
+                            "-strip", "-sampling-factor", "4:2:0", "-quality", "66", "-interlace", "JPEG", dst], check=True)
+    return html.replace(src, f"file://{d}/")
+
+
 def render(html, out):
+    html = light_photos(html)
     chromium = os.environ.get("CHROMIUM", "/opt/pw-browsers/chromium")
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf8") as f:
         f.write(html)

@@ -388,3 +388,7 @@ Pendiente: revisión nativa de las cinco traducciones del manual, sobre todo los
 ## Ronda 30: lista de comprobación en seis idiomas
 
 `tools/checklist_pdf.py --all` genera la lista en inglés y en los cinco idiomas (`eurolibrary-human-library-checklist-<idioma>.pdf`), y cada versión de la guía enlaza a la suya. Casi todo el texto se toma de las traducciones de la web; lo propio de la lista está en `tools/i18n/checklist/<idioma>.txt`. Debe caber en una página: en las traducciones el cuerpo baja lo necesario (neerlandés 8,5 pt, español y portugués 8,2, búlgaro 7,9, griego 7,6).
+
+## Ronda 31: manuales más ligeros
+
+`tools/handbook.py` usa para el PDF copias reducidas de las fotos (800 px, calidad 66; portada y contraportada a 1300 px), creadas en una carpeta temporal. Las fotos de la web no cambian. Cada manual pasa de unos 7 MB a unos 3 MB.
