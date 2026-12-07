@@ -353,4 +353,4 @@ Para comprobar el resultado hay que compartir la dirección de producción, no u
 
 ## Ronda 27: películas de cada capítulo
 
-Sección "Watch the film" en Spain, Netherlands, Greece y Portugal, entre la idea del capítulo y la ruta. Vídeos del canal de AltVenturers (`FILMS` en `tools/build.py`). Portada local en `assets/video/`; el reproductor de YouTube (dominio youtube-nocookie) solo se carga al pulsar play, sin cookies antes del clic. Bulgaria no tiene película publicada todavía: cuando exista, añadir su id a `FILMS` y su portada a `assets/video/bulgaria.jpg`.
+Sección "Watch the film" en Spain, Netherlands, Greece y Portugal, entre la idea del capítulo y la ruta. Vídeos del canal de AltVenturers (`FILMS` en `tools/build.py`). Portada local en `assets/video/`; el reproductor de YouTube (dominio youtube-nocookie) solo se carga al pulsar play, sin cookies antes del clic. Bulgaria añadida después (cK6HWvzQ8pU). Cada película tiene su frase de invitación en `FILM_HOOKS`; ya no se muestran duración ni canal.

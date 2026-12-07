@@ -112,6 +112,40 @@
     </div>
   </section>
 
+  <section class="film-sec" id="film">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:32px">
+        <h2 class="display h2">Watch the film</h2>
+        <p class="lead muted">Slow trains, busy platforms and changemakers along the line. Press play and ride the Balkan Express with us.</p>
+      </div>
+      <figure class="film">
+        <div class="film-screen" data-film="cK6HWvzQ8pU">
+          <img src="assets/video/bulgaria.jpg" alt="The ultimate Balkan experience on trains: cover of the film about The Balkan Express" loading="lazy" width="1280" height="720">
+          <a class="film-play" href="https://www.youtube.com/watch?v=cK6HWvzQ8pU" target="_blank" rel="noopener" aria-label="Play the film The ultimate Balkan experience on trains"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></a>
+        </div>
+        <figcaption>
+          <span class="film-meta"><strong>The ultimate Balkan experience on trains</strong></span>
+          <a class="film-yt" href="https://www.youtube.com/watch?v=cK6HWvzQ8pU" target="_blank" rel="noopener">Watch on YouTube<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+<script>
+document.querySelectorAll('[data-film]').forEach(function(box){
+  var a=box.querySelector('.film-play');
+  a.addEventListener('click',function(ev){
+    ev.preventDefault();
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+box.dataset.film+'?autoplay=1&rel=0&modestbranding=1';
+    f.title=a.getAttribute('aria-label').replace('Play the film ','');
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen=true;
+    box.classList.add('playing');
+    box.appendChild(f);
+    f.focus();
+  });
+});
+</script>
 
 
   <section id="results" style="padding-top:0">

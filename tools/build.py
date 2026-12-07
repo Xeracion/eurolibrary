@@ -834,6 +834,7 @@ def _snippet(c):
 
 # Películas de cada capítulo en el canal de AltVenturers (youtube.com/@AltVenturers2023)
 FILMS = {
+    "bulgaria": ("cK6HWvzQ8pU", "The ultimate Balkan experience on trains", ""),
     "spain": ("mP5j6yOUZos", "Camino de Santiago: discovering our limits", "14:22"),
     "netherlands": ("ouKNXBqEmc8", "Biking 250 km to find an answer", "21:42"),
     "greece": ("GI1Jg1oFhfE", "Island hopping to cross borders", "19:00"),
@@ -841,6 +842,7 @@ FILMS = {
 }
 
 FILM_HOOKS = {
+    "bulgaria": "Slow trains, busy platforms and changemakers along the line. Press play and ride the Balkan Express with us.",
     "spain": "Blisters, sunrises and a hundred stories along the way. Press play and walk the Camino with us.",
     "netherlands": "Headwinds, canals and conversations at every stop. Press play and ride across Friesland with us.",
     "greece": "Ferries, island squares and stories that cross borders. Press play and hop the Cyclades with us.",
